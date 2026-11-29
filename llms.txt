@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (901 records as of 2026-11-28).
+newest first (899 records as of 2026-11-28).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -368,16 +368,6 @@ What technology: The system runs on Lenovo Wen Tian AI infrastructure and the Wa
 Sources:
 - The Frontline | Lenovo Qitian Launches Dunhuang Urban Super Intelligent Agent: Featuring a Unified Multimodal Interaction Portal — https://eu.36kr.com/en/p/4083749704116616
 
-### Jongno AI Pedestrian Crossing Signal System (South Korea, 2026-11-24)
-Organisation: Jongno District Government
-Layer: Service design & UX, Tech stack
-Type: Deployment
-Summary: The Jongno District in Seoul has deployed an AI-powered traffic signal system at pedestrian crossings that uses image recognition to detect pedestrians still crossing when the green light is about to expire, automatically extending the crossing time by up to 10 seconds. A two-week pilot conducted in June automatically extended the green light 6,147 times, and the district plans to install LED surface lights at 123 road points and voice signaling devices at 97 locations. The system prioritizes high-traffic and high-risk accident areas to improve safety for vulnerable road users.
-Why it matters: The system autonomously adjusts traffic signal timing in real time based on computer vision analysis of pedestrian movement rather than relying on fixed intervals. It specifically targets vulnerable road users by dynamically extending crossing windows, representing a shift from static infrastructure to adaptive, AI-driven public safety equipment. The AI uses image recognition to detect pedestrians still crossing when the green light is about to expire and autonomously extends the crossing time by up to 10 seconds without a human operator initiating each extension. During the June pilot, the system performed this extension automatically 6,147 times.
-What technology: The system integrates AI-powered image recognition with infrared sensors, LED surface lights installed at 123 points, and voice signaling devices at 97 points to detect pedestrians and adjust signal timing dynamically.
-Sources:
-- La Corea del Sud ha installato semafori controllati dall'intelligenza artificiale. — https://www.vietnam.vn/it/han-quoc-trien-khai-den-giao-thong-do-ai-dieu-khien
-
 ### 009 Agent Twin platform (Saudi Arabia, 2026-11-24)
 Organisation: Saudi government entities (unspecified)
 Layer: Government workflows, Public procurement
@@ -441,13 +431,14 @@ Sources:
 
 ### Jongno AI Traffic Light System (South Korea, 2026-11-24)
 Organisation: Jongno District Government
-Layer: Service design & UX
+Layer: Service design & UX, Tech stack
 Type: Deployment
 Summary: Jongno District is deploying AI-powered LED traffic lights and vocal warning devices at high-risk intersections. The system uses image recognition to detect pedestrians still crossing when the green light is about to expire and automatically extends crossing time by up to 10 seconds. During a two-week trial in June, the system automatically extended the green light 6,147 times.
 Why it matters: It autonomously adjusts traffic signal timing in real time using computer vision to accommodate vulnerable pedestrians, extending crossing durations without manual intervention. The AI system uses image recognition technology to detect pedestrians still crossing when the green light is about to expire and automatically extends the crossing time by up to 10 seconds; during a June trial it automatically extended the green light 6,147 times.
 What technology: LED lights, infrared sensors, and image recognition technology integrated into traffic signals.
 Sources:
 - La Corée du Sud déploie des feux de circulation contrôlés par intelligence artificielle. — https://www.vietnam.vn/fr/han-quoc-trien-khai-den-giao-thong-do-ai-dieu-khien
+- La Corea del Sud ha installato semafori controllati dall'intelligenza artificiale. — https://www.vietnam.vn/it/han-quoc-trien-khai-den-giao-thong-do-ai-dieu-khien
 
 ### Vietnam AI Agent Government Transition (Vietnam, 2026-11-23)
 Organisation: Government of Vietnam
@@ -515,16 +506,6 @@ Why it matters: It deploys a mobile quadruped robot for autonomous, real-time co
 What technology: The source describes an AI robot dog ('KI-Roboterhund') that uses artificial intelligence to check safety helmets, recognize hazards, and measure excavations on a construction site. No specific hardware manufacturer, software platform, or model is named in the article.
 Sources:
 - Künstliche Intelligenz: Dieser Roboterhund kontrolliert jetzt eine Baustelle in Meßstetten — https://www.lr-online.de/nachrichten/wirtschaft/moderne-technik-in-messstetten-ki-roboterhund-ueberwacht-baustelle-79753414.html
-
-### UK Cyber Security and Resilience Bill AI agent amendment (United Kingdom, 2026-11-23)
-Organisation: UK Government
-Layer: Agent governance, Cyber security
-Type: Regulation
-Summary: The amendment to the UK Cyber Security and Resilience (Network and Information Systems) Bill addresses security or operational compromises attributable to a loss of oversight or control of AI agents. It extends the Bill’s regulation-making powers so that future regulations may require regulated operators of essential services and critical suppliers to identify, investigate, test remedies for, and mitigate AI-related compromises and loss-of-control incidents, alongside enforcement measures.
-Why it matters: It explicitly introduces AI agent 'loss of control' into UK critical infrastructure cybersecurity legislation, recognising risks where autonomous AI systems act beyond operator oversight. The amendment creates a forward-looking framework for incident investigation and remedy verification specifically targeting AI-driven security compromises. The amendment covers incidents where operators cannot adequately monitor or control AI agents, addressing 'loss of control' risk where AI systems are becoming increasingly powerful and capable of acting autonomously. It enables future regulations to require regulated persons to identify, investigate, and test mitigations for compromises attributable to a loss of oversight or control of an AI agent.
-What technology: The amendment extends the existing NIS Regulations 2018 framework and does not itself impose new duties but expands regulation-making powers to prescribe requirements, appoint inspectors, grant powers of entry and inspection, and impose financial penalties. It also allows functions to be conferred on the Secretary of State for information disclosure, guidance, recordkeeping, and reviews.
-Sources:
-- Neural Network – November 2026 — https://www.stephensonharwood.com/insights/neural-network-november-2026/
 
 ### Cohere Oil and Gas AI Solutions (Canada, 2026-11-23)
 Organisation: Cohere (private company, with Canadian government investment)
@@ -1502,6 +1483,7 @@ Why it matters: It specifically extends cybersecurity regulation to address agen
 What technology: Applies to AI agents deployed by NIS-regulated operators across essential services sectors; specific technical architectures or models not detailed in the amendment.
 Sources:
 - UK Government Tables Amendment on Regulating Runaway AI Agents — https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures
+- Neural Network – November 2026 — https://www.stephensonharwood.com/insights/neural-network-november-2026/
 
 ### Agent Chat and GENAI Workbench (Japan, 2026-11-08)
 Organisation: Digital Agency (Japan)
