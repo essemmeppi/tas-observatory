@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (907 records as of 2026-11-28).
+newest first (901 records as of 2026-11-28).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -31,16 +31,6 @@ Why it matters: Among the first national cybersecurity directives to explicitly 
 What technology: The guidelines target risks from multi-agent toolkits and swarms operating across cloud services, APIs and public code repositories using exposed credentials; they require regulated entities to preserve information about how AI agents could have caused an incident to enable auditor reconstruction.
 Sources:
 - Agentic AI: The Threat Is More Real Than We Think! — https://www.deccanchronicle.com/amp/opinion/columnists/agentic-ai-the-threat-is-more-real-than-we-think-2008871
-
-### AI Agent for Anime and Manga Piracy Detection (Japan, 2026-11-28)
-Organisation: Agency for Cultural Affairs, Japan
-Layer: Compliance & supervision
-Type: Deployment
-Summary: The Japanese Agency for Cultural Affairs is developing an AI agent trained on anime and manga images and dialogues to automatically detect copyright-infringing content online. Pilot investigations in fiscal year 2025 achieved high accuracy, confirming infringements in 84% of flagged cases on X, 94% on manga websites and 89% on anime websites. The system is now being expanded to foreign platforms in fiscal year 2026, with practical deployment planned after further improvements.
-Why it matters: Unlike manual searches by rights holders, the system autonomously scouts the internet for pirated anime and manga using specialized training data, and the agency is exploring whether it can automatically issue takedown requests, significantly accelerating enforcement. The source describes the system as a 'KI-Agenten' that can 'eigenständig das Internet nach potenziell rechtswidrig verbreiteten Inhalten durchsuchen'. Additionally, the agency is examining whether 'Aufforderungen zur Entfernung urheberrechtsverletzender Inhalte automatisch versenden lassen'.
-What technology: The AI is trained on image material and dialogues from anime and manga, and its training was expanded in fiscal year 2026 to include typical domain characteristics of known piracy websites in order to improve detection accuracy on foreign platforms.
-Sources:
-- Japan entwickelt KI zur Bekämpfung von Anime- und Manga-Piraterie — https://www.anime2you.de/news/1076828/japan-ki-gegen-anime-und-manga-piraterie/
 
 ### Authority for Artificial Intelligence and Data (United Arab Emirates, 2026-11-28)
 Organisation: Authority for Artificial Intelligence and Data, United Arab Emirates
@@ -74,16 +64,6 @@ What technology: Nvidia's government AI factory reference architecture integrate
 Sources:
 - Jensen Huang's Congressional Grilling Collides With GTC as Nvidia Moves Flagship Event to Washington in Policy Push — https://finance.biggo.com/news/4533f86a-74bd-403e-8c41-6206545c5220
 
-### Artificial Intelligence and Data Authority (United Arab Emirates, 2026-11-28)
-Organisation: Government of the United Arab Emirates
-Layer: Government workflows, Service design & UX
-Type: Strategy, Regulation
-Summary: The UAE approved the creation of the Artificial Intelligence and Data Authority to unify public data, artificial intelligence and digital government capabilities under a single national management structure reporting directly to the Cabinet. It consolidates three predecessor bodies—the Office of AI, Digital Economy and Remote Work Applications; the Digital Government Unit; and the UAE Data Office—to reduce fragmentation and oversee the development of a unified digital government system operating with agent-based AI, national data platforms and integrated proactive digital services.
-Why it matters: The initiative merges three previously separate government entities into one authority directly under the Cabinet, creating a unified institutional ecosystem for data, AI and digital governance rather than fragmented management. This restructuring treats data, AI and digital government as a single integrated domain with a mandate to design proactive, citizen-centred services. The source states the authority will support the development of a unified digital government system that operates with agent-based artificial intelligence, and will oversee the operation and development of AI-based national data platforms to support evidence-based decision-making and increase governmental efficiency.
-What technology: The authority will oversee a unified digital government system built on agent-based artificial intelligence and AI-based national data platforms. No specific models, providers or additional technical architecture are named in the source.
-Sources:
-- Do modelo dos Emirados Árabes Unidos ao desafio do governo digital no Vietnã. — https://www.vietnam.vn/pt/tu-mo-hinh-cua-uae-den-bai-toan-chinh-phu-so-cua-viet-nam
-
 ### DesafIA Madrid AI Pilot Programme (Spain, 2026-11-28)
 Organisation: Ayuntamiento de Madrid
 Layer: Government workflows
@@ -93,16 +73,6 @@ Why it matters: The programme embeds agentic AI into municipal operations throug
 What technology: ViaCiudad is built on IBM watsonx technology; other pilots combine mobile network mobility data with demographic and sports facility data for territorial analytics, apply predictive maintenance to bottling lines, and use computer vision for hospitality terrace inspections.
 Sources:
 - DesafIA Madrid presenta ocho pilotos de IA aplicada — https://www.laecuaciondigital.com/empresas/emprendimiento/desafia-madrid-pilotos-inteligencia-artificial/
-
-### China AI Plus Initiative (China, 2026-11-28)
-Organisation: Government of China
-Layer: Policy & rule-making, People & culture
-Type: Strategy, Regulation
-Summary: China's national 'AI plus' initiative aims to raise the adoption rate of AI agents and next-generation smart terminals to over 90 percent by 2030. Complementary guidelines issued last month direct AI to be used to create jobs and improve employment opportunities while mitigating displacement, reflecting a state-level effort to balance productivity gains with labor market stability.
-Why it matters: The strategy sets a quantitative national adoption target specifically for AI agents and smart terminals, explicitly coupling the push for autonomous automation with concurrent employment guidelines to cushion labor market impacts. The initiative governs AI agents that autonomously decide 'which box should be delivered to which point on the production line, and when' through multi-agent collaboration, and warehouse-optimization agents that independently 'identifies which materials will be needed most and arranges for them to be moved closer to the production lines before the morning shift begins.'
-What technology: The article does not specify technical architecture for the government policy itself; private-sector implementations mentioned rely on Chinese foundation models from DeepSeek, Zhipu and MiniMax, and enterprise platforms such as Tencent's WorkBuddy.
-Sources:
-- AI agents clock in at Chinese farms, factories, firms — https://www.indiagazette.com/news/279470669/ai-agents-clock-in-at-chinese-farms-factories-firms
 
 ### Puramithra (India, 2026-11-28)
 Organisation: Government of Andhra Pradesh
@@ -301,30 +271,6 @@ Sources:
 - Artefact unveils AI sovereignty framework as UAE moves half of government services to Agentic AI — https://www.zawya.com/en/press-release/artefact-unveils-ai-sovereignty-framework-as-uae-moves-half-of-government-services-to-agentic-ai-2505563
 - UAE Cabinet Approves AI Procurement Policy and Agentic AI Strategy — https://x.com/redrock_uae/status/2125899281785557204
 
-### AI Copyright Enforcement Agents for Manga and Anime (Japan, 2026-11-25)
-Organisation: Agency for Cultural Affairs, Japan
-Layer: Compliance & supervision
-Type: Deployment
-Summary: The Agency for Cultural Affairs developed a system using AI agents to autonomously detect illegal online distribution of manga and anime. In tests, the system accurately identified copyright violations on social media platform X and on thousands of suspected piracy websites, with hit rates of 84 to 94 percent. The agency is now expanding the search to foreign websites and evaluating whether the system can automatically file deletion requests against piracy sites.
-Why it matters: It deploys AI agents trained on manga images and dialogues to independently scour domestic and international websites and social media for pirated content. The system is being designed to potentially evolve from autonomous detection toward autonomous enforcement by automatically submitting takedown requests. The system uses so-called AI agents to independently take over the search for illegally distributed manga and anime on websites and social media, replacing the manual monitoring previously done by publishers. The agency is also examining whether the system can automatically submit deletion requests for piracy sites, enabling autonomous enforcement actions.
-What technology: The AI is trained on images and dialogues from manga and anime, and was further trained to recognize typical internet addresses of piracy sites when scanning foreign websites. The system was developed by the agency with funding from supplementary budgets in fiscal years 2024 and 2025.
-Sources:
-- Japan will mit KI-Agenten gegen Raubkopien von Manga und Anime vorgehen — https://sumikai.com/nachrichten-aus-japan/japan-will-mit-ki-agenten-gegen-raubkopien-von-manga-und-anime-vorgehen-383235/
-
-### Mira - UAE Government Concierge Agent (United Arab Emirates, 2026-11-25)
-Organisation: UAE Government
-Layer: Service design & UX, Tech stack, Government workflows
-Type: Strategy, Deployment
-Summary: The UAE Cabinet approved a national Agentic AI strategy and Mira, a smartphone-based government concierge agent that will provide a unified natural-language interface for federal services from March 2027, with full integration targeted by year-end. Mira is designed to complete end-to-end transactions—such as renewing passports, Emirates IDs and work permits, filing customs exemptions, checking school grades, booking medical appointments and handling university applications—on users' phones by pulling state records and autofilling forms, while the strategy targets Agentic AI support for 50% of government operations, training for 80,000 federal employees, cutting processing times by at least 50% and boosting accuracy by 90% on the FedAI platform.
-Why it matters: It is the first national government strategy explicitly built around Agentic AI, aiming to redesign government operations rather than simply digitise them. Mira represents a unified sovereign concierge agent—demonstrated in languages including Tagalog—that autonomously orchestrates end-to-end transactions across federal and local departments through natural-language conversation, replacing conventional chatbots, multiple portals and physical agency visits with a single platform featuring a digital wallet and unified payment facility, with binding Cabinet timelines requiring all entities to integrate. Mira is described as an 'agentic concierge' that lets residents handle government paperwork 'from start to finish' on their phones, autonomously pulling state records to renew passports, work permits and Emirates IDs, file customs exemptions, check school grades and book medical visits after a user asks in their own language. During demonstrations it autonomously rescheduled a child’s vaccination, updated a personal calendar and arranged a virtual pediatrician consultation across separate systems without manual user navigation, replacing ten separate agency visits with a single conversation, while the Cabinet mandates that half of all government services be delivered by AI agents within two years to reduce operation times by at least 50%.
-What technology: The initiative centres on FedAI, a unified sovereign federal platform providing a National AI Gateway as a single secure access point to prevent siloed ministry-specific bots and enable shared Agentic AI solutions, with at least 90% of models required to run on the platform. Mira is accessible via mobile phone through written or voice conversation, integrates UAE Pass, includes a digital wallet and unified payment facility for government fees (with payments requiring prior user approval), and leverages existing government records to autofill forms and send proactive reminders, with all federal and local entities required to connect their services by the end of 2027.
-Sources:
-- UAE Cabinet, chaired by Mohammed bin Rashid, approves the UAE Government Concierge Agent 'Mira' — https://gulfnews.com/uae/government/uae-cabinet-chaired-by-mohammed-bin-rashid-approves-the-uae-government-concierge-agent-mira-1.500760957
-- UAE Cabinet approves sovereign FedAI platform to power its Mira AI concierge — https://enterpriseam.com/ai/2026/11/26/uae-cabinet-approves-sovereign-fedai-platform-to-power-its-mira-ai-concierge/
-- From Mira AI assistant to Dh177bn investments: UAE Cabinet announces major national initiatives — https://www.travelsdubai.com/25-Nov-2026/mira-ai-assistant-dh177bn-investments-uae-cabinet-announces-major-national-initiatives
-- All You Need to Know About UAE Government’s New AI Assistant Mira — https://propakistani.pk/?p=1124305
-- UAE’s Mira AI assistant: How to access government services, who can use it and when it launches — https://www.travelsdubai.com/26-Nov-2026/emirates-id-renewals-university-applications-everything-need-know-uae-s-mira-ai-assistant
-
 ### GovHarness and ARC Framework (Singapore, 2026-11-25)
 Organisation: Government Technology Agency (GovTech)
 Layer: Government workflows, Agent governance
@@ -356,6 +302,8 @@ Sources:
 - Japan's Agency for Cultural Affairs Deploys AI Agent to Combat Anime/Manga Piracy — https://x.com/animeupdates/status/2125459031791710518
 - Japan agency finds over 80% of X posts lagged by government AI system infringed copyright — https://asianews.network/japan-agency-finds-over-80-of-x-posts-lagged-by-government-ai-system-infringed-copyright/
 - Japan verschärft Kampf gegen weltweite Manga- und Anime-Piraterie — https://winfuture.de/news,162966.html
+- Japan will mit KI-Agenten gegen Raubkopien von Manga und Anime vorgehen — https://sumikai.com/nachrichten-aus-japan/japan-will-mit-ki-agenten-gegen-raubkopien-von-manga-und-anime-vorgehen-383235/
+- Japan entwickelt KI zur Bekämpfung von Anime- und Manga-Piraterie — https://www.anime2you.de/news/1076828/japan-ki-gegen-anime-und-manga-piraterie/
 
 ### Brity Works Cowork AI Agent (OnAI Platform) (South Korea, 2026-11-25)
 Organisation: Ministry of the Interior and Safety
@@ -536,7 +484,7 @@ Sources:
 
 ### Mira (United Arab Emirates, 2026-11-23)
 Organisation: United Arab Emirates federal government
-Layer: Service design & UX, Government workflows
+Layer: Service design & UX, Government workflows, Tech stack
 Type: Deployment, Strategy
 Summary: Mira is an AI-powered mobile concierge unveiled by the UAE federal government to serve as a single interface for all federal services, launching in March 2027 with an initial 15 priority services and a phased rollout completing by end of 2027. It lets citizens, residents, businesses, and visitors complete transactions—including identity and passport renewals, work permits, medical appointments, and school records—through natural-language voice, text, or video conversation, securely accessing cross-agency data to cut some processing times from five days to five minutes and save 14,600 working hours. The education component alone covers more than 530 public schools serving about 280,000 students, drawing on classroom observations, project results, and benchmark assessments, with the platform operating 24/7 in languages including English, Arabic, and Tagalog.
 Why it matters: The initiative is the UAE’s first major project under its National Committee for Agentic AI, consolidating the entire federal government behind one centralized assistant that replaces fragmented department-specific interactions with a unified model autonomously executing end-to-end transactions across agencies. It proactively anticipates needs—alerting users to expiring documents, pre-filling applications, collapsing multi-step processes such as Emirati passport renewal into a single interaction, and integrating previously underutilised school records to give parents early visibility into learning gaps. Mira checks document validity, alerts users to expired passports, submits renewal applications, books and reschedules appointments, adds them to personal calendars, identifies permits nearing expiry, retrieves employee information, arranges virtual consultations, and follows up on applications until completion without users switching between systems. In education, it analyses student records across more than 530 schools using classroom observations, project results, and benchmark assessments to flag learning problems early, answer parent questions about why a child is falling behind, and provide focused recommendations, while in healthcare it prepares structured medical pre-consultation summaries via video conversation—coordinating across relevant authorities to complete transactions without users needing to know which government entity is responsible.
@@ -546,7 +494,7 @@ Sources:
 - Meet Mira: UAE's AI concierge agent that renews passport, Emirates ID, books doctors and handles school affairs in one chat — https://gulfnews.com/uae/meet-mira-uaes-ai-concierge-agent-that-renews-passport-emirates-id-books-doctors-and-handles-school-affairs-in-one-chat-1.500758308
 - Sheikh Mohammed says UAE government’s new AI assistant mira will eliminate need for multiple platforms — https://gulfnews.com/uae/sheikh-mohammed-says-uae-governments-new-ai-assistant-mira-will-eliminate-need-for-multiple-platforms-1.500758155
 - UAE launches mira, AI assistant for government services; available from March 2027 — https://gulfnews.com/uae/dubai/uae-launches-mira-ai-assistant-for-government-services-1.500757702
-- Sheikh Mohammed launches the new look of government services in UAE — https://www.gulftoday.ae/news/2026/11/23/sheikh-mohammed-launches-the-new-look-of-government-services-in-uae
+- UAE Cabinet, chaired by Mohammed bin Rashid, approves the UAE Government Concierge Agent 'Mira' — https://gulfnews.com/uae/government/uae-cabinet-chaired-by-mohammed-bin-rashid-approves-the-uae-government-concierge-agent-mira-1.500760957
 
 ### UK AI Security Institute frontier AI agent safety testing (United Kingdom, 2026-11-23)
 Organisation: UK AI Security Institute
@@ -702,17 +650,6 @@ Why it matters: The hearing marks one of the first times a senior Treasury nomin
 What technology: The article mentions agents using LLM models trained to resist prompt injection attacks, but notes these defenses are currently insufficient. The Trump administration refers to AI as "super intelligence" in this context.
 Sources:
 - Treasury nominee noncommittal on responsibility for rogue AI agents in accounts — https://fedscoop.com/treasury-nominee-ai-agents-bank-accounts/
-
-### China AI Plus National Integration Initiative (China, 2026-11-20)
-Organisation: Government of China
-Layer: Government workflows, Policy & rule-making, People & culture
-Type: Strategy, Deployment
-Summary: China's national 'AI Plus' strategy targets embedding AI in 70% of smart devices by 2027 and raising adoption of AI agents and next-generation smart terminals to over 90% by 2030, aiming for an intelligent economy by 2035. The government has issued employment-protection guidelines requiring companies in key sectors to obtain approval for AI deployments and prove they will not cut jobs, while state institutions have sharply increased procurement of humanoid robots and State Grid announced a $1 billion investment in AI-powered robots for power infrastructure maintenance.
-Why it matters: The initiative sets quantitative national adoption targets for both smart devices and AI agents while uniquely coupling aggressive state subsidies and public procurement of embodied AI with regulatory guardrails that mandate companies prove AI rollouts will not eliminate jobs before receiving deployment approval. AI agents autonomously decide 'which box should be delivered to which point on the production line, and when' through multi-agent collaboration, while warehouse-optimization agents independently 'identifies which materials will be needed most and arranges for them to be moved closer to the production lines before the morning shift begins.' Humanoid robots autonomously prepared Cappuccino and Latte Macchiato for guests at the APEC summit in Shenzhen, and State Grid plans to deploy AI-supported humanoids and robot dogs to perform autonomous power grid maintenance and substation inspection, projecting annual personnel cost savings of $74,000–$119,000 per unit.
-What technology: The strategy promotes domestic generative AI models including Alibaba's Qwen, ByteDance's Doubao, Moonshot's Kimi, DeepSeek's R1, Zhipu and MiniMax, alongside over 400 humanoid robot models from more than 150 domestic manufacturers intended for deployment in factories, agriculture, and offices, with enterprise platforms such as Tencent's WorkBuddy also referenced.
-Sources:
-- "Ganz vorne mitspielen": Wie China zur KI-Weltmacht werden will — https://newstime.joyn.de/themen/asien/china-ki-kuenstliche-intelligenz-roboter-deepseek-218948
-- AI agents clock in at Chinese farms, factories, firms — https://www.indiagazette.com/news/279470669/ai-agents-clock-in-at-chinese-farms-factories-firms
 
 ### GAO Generative AI Cyber Capabilities Assessment (United States, 2026-11-20)
 Organisation: U.S. Government Accountability Office
@@ -4877,13 +4814,15 @@ Sources:
 
 ### AI Plus Initiative and National AI Diffusion Strategy (China, 2026-09-19)
 Organisation: Government of China
-Layer: Policy & rule-making
-Type: Strategy
+Layer: Policy & rule-making, Government workflows, People & culture
+Type: Strategy, Deployment
 Summary: China's central government is driving economy-wide AI adoption through its "AI Plus" initiative and a five-year plan to 2030, aiming to embed artificial intelligence deeply into the country's industrial base and outpace the United States in the global tech race. The push has rapidly accelerated enterprise use of AI models and agents from 9.6% in 2024 to 47.5% in 2025, with humanoid robots deployed for postal sorting, traffic control, and autonomous food delivery, while contributing to significant job displacement among young workers.
 Why it matters: The novelty lies in the explicitly state-directed, sweeping diffusion of AI agents and autonomous robots across nearly every economic sector as a matter of national industrial policy, with official strategy prioritizing speed of embedding over gradual adoption. This has produced a surge in automation of roles—from coding to parcel sorting and traffic management—that is unusually rapid and centrally orchestrated. Humanoid robots have begun taking on parcel-sorting duties at postal facilities and are being deployed for tasks once handled exclusively by people, including traffic control, while autonomous food delivery robots spread across China; IDC also reports that industrial enterprises rapidly adopted "AI models and agents" to perform tasks previously done by humans.
 What technology: The source cites IDC market intelligence on Chinese industrial enterprises adopting AI models and agents, and describes the deployment of humanoid robots and autonomous delivery robots, without specifying underlying models, platforms, or architectures.
 Sources:
 - China workers face job losses as AI adoption accelerates — https://qz.com/china-workers-ai-job-displacement-youth-unemployment-091826
+- "Ganz vorne mitspielen": Wie China zur KI-Weltmacht werden will — https://newstime.joyn.de/themen/asien/china-ki-kuenstliche-intelligenz-roboter-deepseek-218948
+- AI agents clock in at Chinese farms, factories, firms — https://www.indiagazette.com/news/279470669/ai-agents-clock-in-at-chinese-farms-factories-firms
 
 ### Nexwise AI Patrol Robot Dog Pro deployment (China, 2026-09-19)
 Organisation: China's public security authorities (Ministry of Public Security and local public security bureaus)
