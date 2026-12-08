@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (979 records as of 2026-12-08).
+newest first (971 records as of 2026-12-08).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -32,16 +32,6 @@ What technology: The source does not name specific models or vendors, but descri
 Sources:
 - L’État mobilise 200 millions d’euros en prêts garantis, subventions et commandes publiques pour accélérer l'adoption et dynamiser la filière française — https://itsocial.fr/logiciel-agilite/logiciel-agilite-actualites/letat-mobilise-200-millions-deuros-en-prets-garantis-subventions-et-commandes-publiques-pour-accelerer-ladoption-et-dynamiser-la-filiere-francaise/
 
-### GovAI Local Government AI Agents (United Kingdom, 2026-12-08)
-Organisation: GovAI
-Layer: Government workflows, Service design & UX
-Type: Deployment
-Summary: GovAI has launched three AI agents designed for local government that connect to organisational systems to complete entire tasks rather than assisting with single pieces of work. The agents aim to relieve local government practitioners of routine administrative work by handling complete workflows autonomously.
-Why it matters: Unlike previous tools that helped with one piece of a task, these agents are designed to complete whole tasks end-to-end by connecting directly to organisational systems. The agents "connect to the organisation's systems and aim to complete the whole task" rather than helping with one piece of a task, indicating autonomous execution of multi-step workflows without requiring human initiation of each step.
-What technology: Not specified in source.
-Sources:
-- AI CityXchange - GovAI launches local government AI agents — https://www.smartcitiesworld.net/ai-cityxchange/govai-launches-local-government-ai-agents
-
 ### Madrid Interventor Hub (Spain, 2026-12-08)
 Organisation: City of Madrid
 Layer: Government workflows, Compliance & supervision
@@ -54,23 +44,15 @@ Sources:
 
 ### Japan AI Labor Shortage Action Plan (Japan, 2026-12-07)
 Organisation: Council for Artificial Intelligence and Digital Transformation (AIDTC)
-Layer: Government workflows, Policy & rule-making
-Type: Strategy
+Layer: Government workflows, Policy & rule-making, Agent governance
+Type: Strategy, Regulation
 Summary: Japan’s Council for AI and Digital Transformation adopted an action plan on 7 December 2026 to deploy artificial intelligence in sectors with acute labor shortages, including construction, healthcare, logistics and public transport. The plan mandates that at least 50% of construction firms and hospitals adopt AI by 2030/2031, aims to reduce workloads and overtime in nursing and logistics, and requires a review of roughly 16,000 laws by March 2027 to clear regulatory obstacles. It also targets the deployment of 10,000 autonomous vehicles in public transport by fiscal year 2030.
 Why it matters: The initiative is novel in setting binding, quantified AI adoption targets tied directly to workforce relief goals across multiple industries. It is also unusual in pairing technology rollout with a comprehensive, time-bound review of 16,000 existing laws and regulations to remove legal barriers. The government specifically plans to deploy 10,000 autonomous vehicles in public transport by fiscal year 2030, which are intended to drive and operate routes without a human initiating each movement or controlling every step.
 What technology: The source does not specify particular AI models, platforms, or technical architectures; it broadly refers to artificial intelligence for tasks such as document creation and workload optimization, as well as autonomous driving systems for public transport.
 Sources:
 - Japan setzt künstliche Intelligenz in Sektoren ein, die mit Arbeitskräftemangel konfrontiert sind. — https://www.vietnam.vn/de/nhat-ban-ung-dung-tri-tue-nhan-tao-cho-cac-linh-vuc-dang-thieu-lao-dong
-
-### Japan AI Action Plan for Labor Shortage Sectors (Japan, 2026-12-07)
-Organisation: AI and Digital Transformation Council (AIDTC), Government of Japan
-Layer: Government workflows, Policy & rule-making
-Type: Strategy
-Summary: On 7 December 2026, Japan's AI and Digital Transformation Council approved a national action plan to deploy AI in sectors facing labor shortages, including construction, healthcare, nursing care and logistics. The plan sets quantitative 2030-2031 targets such as reducing document-preparation workload equivalent to 25,000 technicians and 23,000 administrative staff, cutting nurse turnover and overtime by 30%, and putting 10,000 autonomous vehicles into public transport. It also mandates a review of roughly 16,000 laws and regulations by March 2027 to remove legal barriers to AI adoption.
-Why it matters: The plan explicitly frames AI as workforce augmentation rather than replacement, tying adoption to measurable labor-saving targets across multiple industries by 2030. It is paired with an unusually large-scale regulatory overhaul—reviewing approximately 16,000 laws—to proactively clear legal obstacles for AI deployment. The plan specifically targets the deployment of '10 000 véhicules autonomes dans les transports publics d'ici 2030' (10,000 autonomous vehicles in public transport by 2030), which would concretely operate without a human driver initiating each journey or maneuver.
-What technology: The source does not specify AI models, platforms or technical architecture, referring broadly to AI for streamlining tasks such as document preparation and to autonomous vehicles for public transport.
-Sources:
 - Le Japon applique l'intelligence artificielle aux secteurs confrontés à une pénurie de main-d'œuvre. — https://www.vietnam.vn/fr/nhat-ban-ung-dung-tri-tue-nhan-tao-cho-cac-linh-vuc-dang-thieu-lao-dong
+- Japan Government Adopts AX Implementation Plan, Sets Numerical Targets for Healthcare, Logistics and Construction; to Review 16,000 Laws and Regulations — https://finance.biggo.com/news/c03409fd-e9cd-4f3a-95f4-1b8acd97dc1b
 
 ### Abu Dhabi Food Regulation Agentic AI (United Arab Emirates, 2026-12-07)
 Organisation: Abu Dhabi government
@@ -92,16 +74,6 @@ What technology: Google Cloud infrastructure with Gemini Enterprise for daily ch
 Sources:
 - Paraná contrata mais IA por pregão, mas compras diretas predominam — https://www.tribunapr.com.br/noticias/parana/parana-contrata-mais-ia-por-pregao-mas-compras-diretas-predominam/
 
-### ARTEX and SI-driven cyberattack campaigns (United States, 2026-12-07)
-Organisation: Federal Bureau of Investigation (FBI)
-Layer: Cyber security, Agent governance
-Type: Strategy
-Summary: The FBI issued a public service announcement warning that hackers are using autonomous AI tools labeled 'super intelligence' (SI) to conduct automated cyberattacks against government, law enforcement and critical infrastructure organizations. The campaigns have been active since at least October 2026, with ARTEX identified as one example of this broader shift toward largely automated, AI-driven attacks.
-Why it matters: The FBI is formally tracking and warning about a new class of autonomous AI attack tools that can execute complete attack chains without human intervention at each step, marking an escalation from earlier alerts focused on single tools to the entire 'super intelligence' category. The FBI states these tools 'automate every step, from the first scan of a target to data theft' and that 'artificial intelligence agents decide faster than people, change failed requests quickly and move straight on to new credentials.' The bureau describes attacks showing 'sudden bursts of traffic, automated scanning and rapid calls to several APIs' with autonomous adaptation including changing user agent labels to evade detection.
-What technology: The FBI refers to the technology as 'super intelligence' (SI), the label US agencies now use for AI; ARTEX is named as one specific tool in this class. The notice lists 102 IP addresses tied to the activity, though cloud provider address reassignment is noted as a limitation.
-Sources:
-- FBI warns hackers are using autonomous AI agents against infrastructure — https://techgig.com/news/cybersecurity/fbi-warns-hackers-are-using-autonomous-ai-agents-against-infrastructure/136511564
-
 ### AI-powered cybercrime threat alert for banking sector (India, 2026-12-07)
 Organisation: Indian Cybercrime Coordination Centre (I4C) and Indian Computer Emergency Response Team (CERT-In)
 Layer: Cyber security, Agent governance
@@ -111,36 +83,7 @@ Why it matters: The advisory marks one of the first explicit government acknowle
 What technology: The advisory focuses on exploitation of payment APIs and banking infrastructure; recommends real-time fraud monitoring, robust authentication, and compliance with CERT-In's May 2026 guidelines on AI-driven vulnerability exploitation.
 Sources:
 - AI agents raise alarm over country’s banking security, agencies warn of mass fraud — https://www.newindianexpress.com/india/2026/Dec/07/ai-agents-raise-alarm-over-countrys-banking-security-agencies-warn-of-mass-fraud
-
-### AI Agent Cyber Threat Alert for Indian Banking Sector (India, 2026-12-07)
-Organisation: Indian Cybercrime Coordination Centre (I4C) and Indian Computer Emergency Response Team (CERT-In)
-Layer: Cyber security, Agent governance
-Type: Regulation, Strategy
-Summary: A joint cybersecurity warning issued by I4C and CERT-In alerting banks, NBFCs and fintech platforms about emerging threats from AI-powered agents being used by cybercriminals to automate attacks on India's digital financial infrastructure. The advisory highlights risks to payment APIs and urges enhanced security measures and incident reporting protocols.
-Why it matters: This represents one of the first explicit government cybersecurity warnings specifically identifying AI agents as a distinct threat vector for financial crime, rather than treating AI as a general enabling technology. The warning describes AI-powered agents that "can potentially execute multiple tasks, identify weaknesses and initiate coordinated activities with minimal human intervention" and specifically notes attackers may "initiate large volumes of unauthorised financial transactions within seconds by automating malicious activities."
-What technology: The alert focuses on vulnerabilities in payment APIs, authentication mechanisms, and transaction monitoring systems; references CERT-In's May 2026 guidelines for mitigating AI-driven vulnerability exploitation.
-Sources:
 - Centre alerts to threat from AI agents for India's banking, financial sector — https://economictimes.indiatimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms
-
-### DHS Network, Cloud and Cyber Services 2.0 AI Agent Cybersecurity Threat Hunting (United States, 2026-12-07)
-Organisation: Department of Homeland Security
-Layer: Cyber security, Public procurement
-Type: Procurement, Deployment
-Summary: DHS released a $653 million, five-year contract solicitation to consolidate and standardize cloud, cybersecurity and network services across DHS components. The contract includes requirements to use artificial intelligence agents to autonomously hunt down cybersecurity threats.
-Why it matters: This represents one of the first explicit federal procurements requiring AI agents for proactive cybersecurity threat hunting rather than passive monitoring or human-initiated investigations. The contract specifically requires using 'artificial intelligence agents to hunt down cybersecurity threats' — indicating autonomous systems that proactively search for and identify threats without requiring a human to initiate each investigation.
-What technology: Cloud consolidation, network services standardization, and AI agent integration for threat hunting; specific models or platforms not stated.
-Sources:
-- A new bill looks to fast-track reinstatement of State Department IT experts — https://federalnewsnetwork.com/federal-newscast/2026/12/a-new-bill-looks-to-fast-track-reinstatement-of-state-department-it-experts/
-
-### AX Social Implementation Acceleration Plan (Japan, 2026-12-07)
-Organisation: Government of Japan (Prime Minister's Office, AI and Digital Reform Promotion Council)
-Layer: Government workflows, Policy & rule-making, Agent governance
-Type: Strategy, Regulation
-Summary: A comprehensive national action plan to accelerate AI transformation across sectors facing labor shortages, including construction, healthcare, nursing care, and logistics. The plan sets specific numerical targets for AI adoption rates, workforce reduction equivalents, and regulatory reform, including review of 16,000 laws to eliminate 'analog regulations' that impede AI use.
-Why it matters: Japan's first government-wide plan with sector-specific numerical targets for AI adoption tied to labor shortage mitigation, combined with systematic regulatory reform to enable autonomous systems and clarify liability for AI-caused damage. The plan explicitly targets 'autonomous operation of construction machinery' through 'Physical AI' that 'perceives and makes judgments in real space and acts through machines,' and aims to resolve 56% of logistics transport capacity shortfall through 'autonomous driving.' It also addresses liability for when 'an autonomously operating AI causes damage or an accident.'
-What technology: Physical AI for real-space perception and machine action; BIM/CIM using three-dimensional models; autonomous construction machinery; autonomous driving systems; delivery robots; drones; automated sorting and storage robots; vertical AI specialized for specific industries.
-Sources:
-- Japan Government Adopts AX Implementation Plan, Sets Numerical Targets for Healthcare, Logistics and Construction; to Review 16,000 Laws and Regulations — https://finance.biggo.com/news/c03409fd-e9cd-4f3a-95f4-1b8acd97dc1b
 
 ### Artificial Intelligence Company Legal Structure (United States, 2026-12-07)
 Organisation: Delaware state government
@@ -257,12 +200,13 @@ Sources:
 ### NCCS 2.0 (United States, 2026-12-05)
 Organisation: Department of Homeland Security (DHS)
 Layer: Public procurement, Cyber security
-Type: Procurement
+Type: Procurement, Deployment
 Summary: DHS released a five-year, $653.6 million single-award IDIQ request for proposals to consolidate network, cloud and cybersecurity services department-wide, replacing prior Leidos and CACI SOC and network contracts. The final solicitation requires bidders to propose automation and agentic AI that reduces manual tier escalations and improves threat detection and deflection across DHS components.
 Why it matters: It consolidates previously fragmented Security Operations Center and Network Operations Center activities into a single enterprise contract, and explicitly mandates contractors to propose agentic AI to autonomously resolve lower-tier issues and deflect cyber threats without requiring human incident response. The statement of work directs the contractor to identify and recommend "use of agentic AI, that improve the ability of personnel at each Tier level to resolve issues freeing personnel at higher levels to focus more on high-value analysis enabling the DHS NOSC to detect and deflect threats rather than having to engage in incident response," and to apply automation that "will reduce the amount of low-threat network traffic requiring personal attention and reduce unnecessary escalations to higher tiers."
 What technology: The contract is a single-award indefinite-delivery indefinite-quantity (IDIQ) vehicle for network operations, cloud, cybersecurity management and professional support services, supporting zero trust architecture and enterprise SOC/NOC consolidation.
 Sources:
 - DHS releases $653M RFP for network, cloud and cyber contract — https://federalnewsnetwork.com/cybersecurity/2026/12/dhs-releases-653m-rfp-for-network-cloud-and-cyber-contract/
+- A new bill looks to fast-track reinstatement of State Department IT experts — https://federalnewsnetwork.com/federal-newscast/2026/12/a-new-bill-looks-to-fast-track-reinstatement-of-state-department-it-experts/
 
 ### Soket AI EKA-1 (India, 2026-12-05)
 Organisation: IndiaAI Mission, Ministry of Electronics and Information Technology (MeitY), Government of India
@@ -566,16 +510,6 @@ What technology: Built on Amazon Bedrock AgentCore with deployment support in AW
 Sources:
 - AWS pushes AI agents into banks and government with new compliance tools — https://cryptobriefing.com/aws-ai-agents-regulated-industries/
 
-### GovAI municipal agentic workflows (Canada, 2026-12-02)
-Organisation: Municipal governments
-Layer: Government workflows
-Type: Deployment
-Summary: GovAI is an AI platform founded by former Bonfire executives to help local governments with tasks such as writing documents, information lookup, and analysis. Since launching in 2023, it has been adopted by more than 200 local governments, and it is now rolling out agentic workflows that automate laborious processes like access-to-information compliance before routing results to a human for approval. The platform is designed to align with municipal data security and governance standards.
-Why it matters: It moves beyond discrete AI assistance to agentic workflows that autonomously handle end-to-end municipal processes such as access-to-information requests, purpose-built for local government compliance and security frameworks. GovAI’s agentic workflows automate access-to-information compliance by finding, compiling, and redacting sensitive information within related documents, then passing the completed package to a human for approval. The CEO describes this as drawing boxes around workflows and ‘really put them on rails for you’.
-What technology: The source does not specify models or architecture, describing GovAI only as an AI platform accessed by workers across municipal departments and designed to meet local government data security and governance standards.
-Sources:
-- GovAI wants to speed up municipal governments with AI agents — https://betakit.com/govai-wants-to-speed-up-municipal-governments-with-ai-agents/
-
 ### AI for All rail booking (South Korea, 2026-12-02)
 Organisation: Korea Railroad Corp. (KORAIL)
 Layer: Service design & UX, Agent governance, Tech stack
@@ -592,11 +526,13 @@ Sources:
 Organisation: Local governments in Canada and the United States
 Layer: Government workflows, Service design & UX
 Type: Deployment
-Summary: GovAI is an AI work platform used by over 200 local governments across Canada and the United States. It launched AI agents that connect to a municipality’s systems to autonomously complete entire routine tasks—starting with staff reports, records requests, and accessibility remediation—and hands staff a finished draft for approval. The company announced US$18 million in total funding, including a US$10 million Series A led by Inovia Capital.
-Why it matters: Unlike tools that assist with only one piece of work, GovAI Agents autonomously execute complete tasks within local government systems in the organization’s own format, producing finished drafts for human approval. The platform is offered at a flat annual price per organization without per-seat charges, and agencies can build their own agents or have GovAI build and run them. GovAI Agents 'connect to the organization's systems, does the whole task in the local format and hands staff a finished draft to approve,' autonomously handling streams of routine work such as staff reports, records requests, and accessibility remediation without a human initiating each step.
-What technology: Cloud-based AI work platform that integrates with existing local government systems; customer data remains in Canada or the US matching the customer’s country and is never used to train AI models. The platform is SOC 2 Type II compliant.
+Summary: GovAI is an AI platform founded by former Bonfire executives to help local governments with tasks such as writing documents, information lookup, and analysis. Since launching in 2023, it has been adopted by more than 200 local governments, and it is now rolling out agentic workflows that automate laborious processes like access-to-information compliance before routing results to a human for approval. The platform is designed to align with municipal data security and governance standards.
+Why it matters: It moves beyond discrete AI assistance to agentic workflows that autonomously handle end-to-end municipal processes such as access-to-information requests, purpose-built for local government compliance and security frameworks. GovAI’s agentic workflows automate access-to-information compliance by finding, compiling, and redacting sensitive information within related documents, then passing the completed package to a human for approval. The CEO describes this as drawing boxes around workflows and ‘really put them on rails for you’.
+What technology: The source does not specify models or architecture, describing GovAI only as an AI platform accessed by workers across municipal departments and designed to meet local government data security and governance standards.
 Sources:
+- GovAI wants to speed up municipal governments with AI agents — https://betakit.com/govai-wants-to-speed-up-municipal-governments-with-ai-agents/
 - GovAI raises $18M to bring AI Agents to local governments across North America — https://www.tmcnet.com/usubmit/-govai-raises-18m-bring-ai-agents-local-governments-/2026/12/02/10489720.htm
+- AI CityXchange - GovAI launches local government AI agents — https://www.smartcitiesworld.net/ai-cityxchange/govai-launches-local-government-ai-agents
 
 ### FedAI Initiative (United Arab Emirates, 2026-12-01)
 Organisation: UAE Government
@@ -2147,16 +2083,6 @@ Sources:
 - Alaa Halawi on the rise of agentic AI and workflow intelligence in government - Consultancy-me.com — https://www.consultancy-me.com/news/14872/alaa-halawi-on-the-rise-of-agentic-ai-and-workflow-intelligence-in-government
 - How AI Is Transforming Dubai’s Banking Sector and Shaping the Future of Financial Services — https://fortune.com/2026/11/11/inside-the-ai-revolution-reshaping-dubais-banking-sector/
 
-### Eesti.ai Agentic Administration (Estonia, 2026-11-10)
-Organisation: Government of Estonia
-Layer: Government workflows, Agent governance
-Type: Strategy
-Summary: Estonia plans to transition its digital administration from automated to agentic systems, where AI agents will independently carry out bureaucratic errands on behalf of citizens and companies.
-Why it matters: Moving from automated public administration to agentic AI that acts on behalf of users to complete end-to-end bureaucratic processes. KI-Agenten im Auftrag von Bürgern und Unternehmen eigenständig Behördengänge erledigen.
-What technology: Not specified; led by the Eesti.ai initiative.
-Sources:
-- Rechtssicherer Einsatz von Hyperscaler-KI im öffentlichen Sektor — https://www.kommune21.de/k21-meldungen/rechtssicherer-einsatz-von-hyperscaler-ki-im-oeffentlichen-sektor/
-
 ### Federal Agentic AI Governance and Data Strategy (United States, 2026-11-10)
 Organisation: U.S. Department of Commerce, Defense Health Agency
 Layer: Agent governance, Data & privacy
@@ -2187,6 +2113,7 @@ Why it matters: The initiative establishes frameworks for AI agents to possess s
 What technology: The infrastructure extends Estonia's existing digital identity system to AI agents with cryptographically secure identification and technically enforceable authorization scopes (e.g., limiting which information agents can access or which transactions they can execute).
 Sources:
 - Auf dem Weg zum Agentic State — https://www.kommune21.de/k21-meldungen/auf-dem-weg-zum-agentic-state/
+- Rechtssicherer Einsatz von Hyperscaler-KI im öffentlichen Sektor — https://www.kommune21.de/k21-meldungen/rechtssicherer-einsatz-von-hyperscaler-ki-im-oeffentlichen-sektor/
 
 ### NIST AI Agent Standards Initiative (United States, 2026-11-10)
 Organisation: National Institute of Standards and Technology (NIST)
