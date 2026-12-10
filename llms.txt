@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (983 records as of 2026-12-09).
+newest first (985 records as of 2026-12-09).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,27 @@ newest first (983 records as of 2026-12-09).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### CAISI Technical Guidelines for AI Agent Containment (Canada, 2026-12-09)
+Organisation: Canadian Artificial Intelligence Safety Institute (CAISI)
+Layer: Agent governance, Cyber security
+Type: Regulation
+Summary: Technical guidelines and risk-management guidance for the Canadian federal public sector address the containment and security of AI agents during development, testing, and deployment, focusing on cyber-capable agents characterized as "machine insiders." They define containment systems and risk-management practices designed to restrict harmful autonomous actions, prevent breaches, and mitigate damage across government and organizational contexts.
+Why it matters: It establishes dedicated technical guidelines specifically targeting the containment of cyber-capable AI agents—characterized as "machine insiders"—during the development lifecycle, while providing targeted risk-management guidance for autonomous goal-directed AI systems within the federal public sector. The guidelines address cyber-capable AI agents characterized as "machine insiders" that can execute harmful actions, breaches, and damage without a human initiating each step. They provide risk-management guidance for federal organizations deploying "autonomous goal-directed AI systems" that can pursue objectives without human initiation of each step.
+What technology: Defines containment systems for AI agents during development, testing, and evaluation, focusing on cyber-capable agents to restrict harmful actions, prevent breaches, and mitigate damage.
+Sources:
+- Technical Guidelines for AI Agent Containment — https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment
+- Government of Canada Artificial Intelligence Security Risk Management Framework — https://www.canada.ca/en/government/system/digital-government/online-security-privacy/cyber-security-guidance-policy/government-canada-artificial-intelligence-security-risk-management-framework.html
+
+### Agentic AI Data Protection and Resilience Strategy for Italian Public Administration (Italy, 2026-12-09)
+Organisation: Italian Public Administration
+Layer: Data & privacy, Agent governance
+Type: Strategy
+Summary: The article discusses the growing use of AI agents in Italian public administration and the resulting need for enhanced data protection and governance strategies. It emphasizes that augmented resilience—going beyond simple backup to ensure data trustworthiness, classification, and access control—is essential for safe AI adoption. The piece highlights a webinar organized by FPA and Veeam addressing these challenges in light of European regulations including the AI Act, GDPR, and NIS2.
+Why it matters: It introduces the concept of "augmented resilience" (resilienza aumentata) and Resilience Operations (ResOps), shifting data protection from mere backup storage to intelligent, contextual governance of information assets used by AI agents. This approach specifically addresses the risks posed by autonomous agents with non-human digital identities accessing fragmented or outdated data across public sector systems. The source reports that AI agents in public administration "possono interagire direttamente con i sistemi informativi, leggere documenti, creare contenuti, modificare file e, in alcuni casi, cancellarli", and warns that without governance an assistant could autonomously use personal data from shared documents or outdated data to support the production of an administrative act, with one cited case of an email-management agent autonomously deleting hundreds of messages.
+What technology: The article cites Veeam’s Intelligent ResOps platform for Microsoft 365 environments, which integrates DataAI Command Graph technology from Securiti AI into Veeam Data Cloud for Microsoft 365 to provide data classification, access visibility, and governance capabilities.
+Sources:
+- L’IA richiede una nuova Data Protection per una PA dalla “resilienza aumentata” — https://www.forumpa.it/pa-digitale/lia-richiede-una-nuova-data-protection-per-una-pa-dalla-resilienza-aumentata/
 
 ### Arvis 2.0 (South Korea, 2026-12-09)
 Organisation: South Korean Army
@@ -377,13 +398,14 @@ Sources:
 
 ### CFPB Consumer Complaint Database (United States, 2026-12-04)
 Organisation: Consumer Financial Protection Bureau
-Layer: Service design & UX, Compliance & supervision
-Type: Deployment
-Summary: The CFPB's consumer complaint database has experienced a massive surge in submissions, reaching roughly 5.4 million complaints referred to companies in 2025—a more than 2,000% jump from 2018. The agency attributes part of this increase to AI agents autonomously submitting complaints on behalf of users, alongside credit repair organizations and social media influencers, leading to concerns about duplicate and fraudulent data. While the CFPB has stopped publishing complaint narratives and questioned data reliability, the GAO found the data sufficiently reliable for describing trends since 2018.
+Layer: Service design & UX, Compliance & supervision, Public procurement, Government workflows
+Type: Deployment, Procurement
+Summary: The CFPB's consumer complaint database received roughly 5.4 million complaints referred to companies in 2025, a more than 2,000% increase from 2018. The agency attributes part of the surge to AI agents autonomously submitting complaints on behalf of users, alongside credit repair organizations and social media influencers, raising concerns about duplicate and fraudulent data. While the CFPB has stopped publishing complaint narratives and questioned data reliability, the GAO found the data sufficiently reliable for describing trends since 2018.
 Why it matters: This appears to be one of the first documented cases of AI agents being used at scale to autonomously submit complaints to a federal database, prompting a federal agency to question data integrity and alter transparency practices. It highlights how third-party agentic AI can gamify and distort public-facing government complaint systems. The source attributes part of the surge to 'AI agents' that have 'the ability to autonomously submit complaints for users' through third-party tools, meaning the system can concretely decide to file and submit complaints to the federal database without a human initiating each individual submission.
 What technology: The article does not specify the models, platforms, or architecture of the AI agents or third-party tools used to submit complaints.
 Sources:
 - CFPB dodges GAO questions about data reliability, complaint database — https://fedscoop.com/cfpb-consumer-complaint-database-gao-report/
+- CFTC announces intent to buy Anthropic services without open competition — https://fedscoop.com/cftc-sole-source-anthropic-claude-carahsoft/
 
 ### France 2030 Cyberdefense AI and Sovereign Tech Plan (France, 2026-12-04)
 Organisation: French Ministry of Economy
