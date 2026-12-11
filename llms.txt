@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (985 records as of 2026-12-09).
+newest first (1001 records as of 2026-12-11).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,170 @@ newest first (985 records as of 2026-12-09).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Guangzhou AI Waste Sorting Shame Board (China, 2026-12-11)
+Organisation: Guangzhou Municipal Government
+Layer: Compliance & supervision
+Type: Deployment
+Summary: The Guangzhou municipal government uses artificial intelligence to identify residents who fail to separate organic waste from unsorted rubbish and automatically publishes their photographs on a public digital screen, known as the 'shame board', next to dumpsters. The system is presented as part of a broader state effort to use technology to enforce civic behaviour and discipline.
+Why it matters: It automates public naming and shaming for environmental violations by linking AI-powered identification directly to a public digital display, creating an immediate social consequence without human enforcement officers reviewing each case. The AI autonomously identifies residents who do not separate organic waste and publishes their photographs on a digital 'shame board' next to dumpsters, disciplining violators without a human initiating each enforcement step.
+What technology: The article only mentions the use of artificial intelligence for identification and a digital screen placed beside waste bins; no further technical architecture or models are specified.
+Sources:
+- Il futuro, made in China — https://www.internazionale.it/magazine/evan-osnos/2026/12/10/il-futuro-made-in-china
+
+### UAE Agentic AI Adoption Target and Annual Challenge (United Arab Emirates, 2026-12-11)
+Organisation: UAE Government
+Layer: Government workflows, Service design & UX, Tech stack
+Type: Strategy, Deployment
+Summary: The UAE Government has set a target for 50% of government sectors, services, and operations to adopt Agentic AI models within two years, supported by the Annual Government Challenge launched during UAE Innovation Month and offering AED 9 million in prizes. Huawei Cloud’s AgentArts platform, launched at GITEX Global 2026, supports this national framework by enabling governments and enterprises to build, run and govern AI agents in production, with agents already handling tasks in banking, retail and media across the region.
+Why it matters: This is one of the first national-level quantitative targets explicitly framed around Agentic AI adoption across government operations and services, coupling a top-down mandate with a prize-backed challenge. The enterprise platform supporting it covers the full agent lifecycle on an open-source core, combining distributed swarm architecture for cross-department management with Agent Identity governance and self-improving agents that refine prompts and skills from real task results. Agents operate around the clock on tasks lasting hours or days, recover automatically from faults, and act on real systems and data without a human initiating each step; the platform learns from real task results to refine its prompts and skills, while recording every step so organizations can intervene when needed.
+What technology: AgentArts is the agent layer of Huawei Cloud’s open Agentic Cloud, paired with Agentic Infra for AI compute and Agentic MaaS providing one-click access to models including GLM and DeepSeek with intelligent task routing. It supports multiple models and compute environments, deploys alongside existing IT systems, and shares its core with the open-source openJiuwen platform.
+Sources:
+- UAE Government Targets 50% Agentic AI Adoption in Government Sectors Within Two Years — https://x.com/MENABCW/status/2131315836090552508
+- Huawei Cloud launches AgentArts at GITEX Global 2026 to help governments and enterprises build, run and govern AI agents — https://www.zawya.com/en/press-release/events-conferences/huawei-cloud-launches-agentarts-at-gitex-global-2026-to-help-governments-and-enterprises-build-run-and-govern-ai-agents-2909523
+
+### Agentic AI Cybersecurity and Infrastructure Protection (Hong Kong, 2026-12-11)
+Organisation: Hong Kong Government
+Layer: Cyber security, Government workflows, Crisis response
+Type: Deployment
+Summary: The Hong Kong government has urgently deployed agentic AI to defend public-sector systems and critical infrastructure, particularly the banking sector, against AI-powered cyberattacks. Secretary for Innovation, Technology and Industry Sun Dong announced the reassignment of existing AI agents to protective missions following a 51% year-on-year surge in personal data breach reports through November 2026, aiming to enhance cybersecurity and operational resilience across government operations.
+Why it matters: It marks an explicit public-sector adoption of agentic AI specifically for active cybersecurity and critical infrastructure protection, distinguishing it from generic automation efforts. It also represents a strategic shift to autonomous systems that independently plan and execute protective tasks, reflecting an official assessment that offensive capabilities now outpace traditional defenses. The source defines the deployed systems as "agentic AI" that "independently establishes plans and executes multi-step tasks to achieve given goals," and reports that existing AI agents were reassigned to protecting banking and critical infrastructure without specifying human initiation of each step.
+What technology: The sources state that existing AI agents were reassigned to defensive missions but do not specify models, platforms, architecture, or integration details.
+Sources:
+- Hong Kong Government Adopts Agentic AI to Protect Systems and Critical Infrastructure — https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure
+- Hong Kong Urgently Deploys 'AI Agents' to Combat AI-Powered Hacking — https://news.sbs.co.kr/english/article.do?news_id=N1008889023
+
+### Sharjah Digital Department Catalyst AI Agents (United Arab Emirates, 2026-12-11)
+Organisation: Sharjah Digital Department
+Layer: Government workflows, Service design & UX
+Type: Deployment
+Summary: Inception42 signed an agreement with Sharjah Digital Department and Microsoft to deploy AI agents built on its Catalyst platform across Sharjah's government services, back-office operations and leadership decision support, with human oversight throughout. The partnership was announced at GITEX Global 2026 alongside the launch of Catalyst and the Arabic voice AI product Bayan.
+Why it matters: It marks an emirate-level deployment of a dedicated agentic transformation platform into core government operations spanning citizen-facing services, back-office workflows and leadership decision support, explicitly framed as governed and auditable agents. The agreement will bring AI agents built on Catalyst into Sharjah's government services, back-office operations and leadership decision support, with human oversight throughout. Inception42's CEO stated its agents are 'already doing real work inside some of the UAE's most trusted organizations' and are designed as 'governed, auditable agents'.
+What technology: The agents are built on Inception42's Catalyst platform and deployed in partnership with Microsoft; the system is described as governed and auditable with human oversight throughout.
+Sources:
+- Inception42 deepens agentic push at GITEX Global 2026 — https://www.zawya.com/en/press-release/events-conferences/inception42-deepens-agentic-push-at-gitex-global-2026-2909466
+
+### AI Document Attestation Service (United Arab Emirates, 2026-12-11)
+Organisation: UAE Ministry of Foreign Affairs
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: The UAE Ministry of Foreign Affairs has launched an AI-powered document attestation service, first deployed at the UAE embassy in Nepal. An AI assistant autonomously receives documents, verifies their authenticity, reviews their contents and completes attestation in an average of a few seconds each, attesting about 4,200 documents within two days of launch. The ministry plans a phased rollout to additional diplomatic missions worldwide based on demand volume.
+Why it matters: It replaces manual attestation with an AI assistant that autonomously handles end-to-end verification and certification while recording every decision for official traceability. The launch also marks the first step toward a proactive government operating model where AI assistants anticipate customer needs and complete transactions on their behalf without waiting for a request. The AI assistant autonomously 'receives each document, checks that it is genuine, reads through the contents and then completes the attestation steps,' with every decision logged for later official review. The ministry is also redesigning services around AI assistants that 'understand what each customer needs, interact accordingly and complete transactions on their behalf.'
+What technology: The sources do not specify models, platforms or technical architecture; they describe an agentic AI system with built-in decision-logging capabilities deployed at the UAE embassy in Nepal.
+Sources:
+- UAE Ministry of Foreign Affairs launches AI-powered document attesting service — https://www.thenationalnews.com/news/uae/2026/12/10/uae-ministry-of-foreign-affairs-launches-ai-powered-document-attesting-service/
+- UAE Launches AI-Powered Document Attestation Service For Faster Certificate Processing — https://curlytales.com/middle-east/travel/uae-launches-ai-powered-document-attestation-service-for-faster-certificate-processing/
+
+### DFSA Agentic AI Supervisory Agents (United Arab Emirates, 2026-12-11)
+Organisation: Dubai Financial Services Authority (DFSA)
+Layer: Compliance & supervision, Government workflows
+Type: Deployment
+Summary: The DFSA has deployed three purpose-built AI agents across its core supervisory and regulatory operations: a Rulebook Agent for natural-language navigation of regulatory requirements, a Fit & Proper Screening Agent for sanctions screening, and a Regulatory Risk Assessment Agent for structured assessments of firms, risks and controls. The deployment aims to augment human expertise and marks a shift from experimentation to operationalising agentic AI at enterprise scale within a financial regulator, supporting the DIFC’s ambition to become the world’s first AI-native financial centre while maintaining human oversight.
+Why it matters: It is among the first financial regulators globally to move from pilots to live deployment of agentic AI at enterprise scale across core regulatory and supervisory functions, embedding strong governance and human oversight. Each agent links outputs back to DFSA-controlled source regulatory material, demonstrating how a watchdog can embed autonomous task-support into oversight without ceding professional judgement. The Rulebook Agent searches and interprets regulatory requirements using everyday language; the Fit & Proper Screening Agent checks individuals against available sanctions data; and the Regulatory Risk Assessment Agent structures evaluations of firms, their risks and controls. The chief operating officer said the DFSA is harnessing AI that has evolved ‘from tools that assist people to agents that can help them navigate information, complete tasks and work more effectively,’ while maintaining appropriate human oversight.
+What technology: The agents operate within a defined governance framework, draw information only from DFSA-controlled sources, and provide direct references to the relevant regulatory material that supports their outputs.
+Sources:
+- DFSA puts Agentic AI to work at the heart of regulation — https://fintech.global/2026/12/11/dfsa-puts-agentic-ai-to-work-at-the-heart-of-regulation/
+- DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions — https://www.zawya.com/en/press-release/government-news/dfsa-advances-ai-enabled-regulation-with-deployment-of-agentic-ai-across-regulatory-functions-2909316
+
+### Bayaan 5.0 and Tbyaan 2.0 (United Arab Emirates, 2026-12-11)
+Organisation: Statistics Centre – Abu Dhabi (SCAD)
+Layer: Government workflows, Policy & rule-making
+Type: Deployment
+Summary: Statistics Centre – Abu Dhabi is modernising official statistics through Bayaan 5.0, an agentic AI-powered platform that delivers personalised executive briefings and real-time observatories for decision-making, and Tbyaan 2.0, a system integrating the statistical production lifecycle with AI-enabled automation and quality controls. The solutions aim to enable evidence-based decisions, support Abu Dhabi’s AI-native government ambitions, and strengthen economic resilience and community wellbeing. SCAD plans to introduce 30 AI-enabled features by 2027.
+Why it matters: The initiative explicitly applies agentic AI to official statistics, enabling proactive, personalised executive briefings and real-time observatories for consumer prices and crisis intelligence rather than passive statistical reporting. Powered by agentic AI, Bayaan 5.0 proactively identifies relevant developments and delivers personalised executive briefings to decision-makers, while its Crisis Intelligence Observatory identifies emerging risks and assesses the impact of disruptions and monitors the pace of recovery across sectors.
+What technology: Bayaan 5.0 uses agentic AI and natural language interactions to generate personalised briefings and scenario assessments, while Tbyaan 2.0 integrates the statistical production lifecycle with common standards, embedded quality controls and AI-enabled automation.
+Sources:
+- Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making — https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/
+
+### AI-Enabled Ground Robots for Battlefield Logistics (Ukraine, 2026-12-11)
+Organisation: Ukraine Ministry of Defense
+Layer: Government workflows, Crisis response
+Type: Deployment
+Summary: Ukraine’s Defense Forces have deployed AI-enabled unmanned ground vehicles (UGVs) for autonomous combat and logistics missions on the frontline, with robotic platforms independently navigating obstacles along routes up to 20 kilometers and lasting up to 17 hours without continuous operator control. The systems currently carry out tens of thousands of missions each month, transporting hundreds of metric tons of cargo to frontline positions, and are intended to reduce equipment losses from communication disruptions, ease operator workload, and shorten delivery times for ammunition and essential supplies.
+Why it matters: This marks the first claimed operational use of AI-enabled ground robots successfully conducting autonomous combat and logistics missions in an active battlefield environment. The platforms can independently execute over 90 percent of routes across challenging terrain and in electronic warfare conditions where remote control is limited or unstable. The AI-enabled platforms independently navigate obstacles and traverse routes lasting up to 17 hours and covering up to 20 kilometers without continuous operator control, with one platform independently covering more than 90% of a 20-kilometer route during an autonomous logistics operation. They autonomously execute cargo transport missions and navigate challenging terrain even in areas where remote control is limited or unstable due to electronic warfare interference.
+What technology: The initiative involves AI-enabled unmanned ground vehicles and ground robotic platforms developed by the Brave1 defense innovation cluster with Ministry of Defense support, integrating autonomous navigation technology to operate in challenging terrain and communications-limited environments affected by electronic warfare. Specific AI models or technical architectures are not stated.
+Sources:
+- Ukraine Claims World First With AI-Powered Ground Robots Successfully Carrying Out Battlefield Missions — https://united24media.com/defense-tech/ukraine-claims-world-first-with-ai-powered-ground-robots-successfully-carrying-out-battlefield-missions-25146
+
+### NIC AI and Technology Sovereignty Roadmap (India, 2026-12-11)
+Organisation: National Informatics Centre (NIC)
+Layer: Government workflows, Tech stack
+Type: Strategy
+Summary: As it approaches its 50th anniversary, the National Informatics Centre is shifting from digital governance enablement to building an intelligent, secure and sovereign technological architecture for the Indian government. It is incorporating generative AI and agentic AI into government solutions while maintaining end-to-end control over data centres, networks and applications, and is undertaking data cataloguing and developing a unified consent management framework to comply with the Digital Personal Data Protection Act.
+Why it matters: NIC operates across all three fundamental layers of digital infrastructure—computing and storage, communication networks and applications—providing India with institutional independence from foreign technology providers. Its planned adoption of agentic AI to orchestrate multi-task government workflows and its sovereign end-to-end infrastructure model distinguish it from conventional technology service providers. The source states that AI agents can potentially bring together multiple tasks within a single workflow, reducing the administrative burden on government departments.
+What technology: NIC owns and operates sovereign data centres, nationwide digital networks and citizen-centric applications, and is incorporating generative AI and agentic AI into its solutions while deploying zero-trust network access, endpoint detection and response, and security monitoring mechanisms.
+Sources:
+- NIC’s 50-year journey and the road ahead: From digital transformation to AI and technology sovereignty — https://government.economictimes.indiatimes.com/news/digital-india/nics-50-year-journey-and-the-road-ahead-from-digital-transformation-to-ai-and-technology-sovereignty/136640948
+
+### Agentic AI for ICT Research Administration (South Korea, 2026-12-11)
+Organisation: Institute for Information and Communications Technology Planning and Evaluation (IITP)
+Layer: Government workflows
+Type: Deployment
+Summary: IITP is introducing agentic AI to automate complex and repetitive research administration tasks, including drafting and reviewing Hangul-format documents, eligibility checks, and attendance management via voice or chat. The system runs on-premise to prevent leakage of sensitive research data and will be verified internally before expanding to researchers and research-performing institutions.
+Why it matters: It overcomes long-standing structural limitations of Hangul (HWP/HWPX) documents that previously blocked AI adoption in the Korean public sector. It also establishes a human-in-the-loop workflow where AI handles initial drafting and first-round review while staff verify rationale and make final decisions. The AI autonomously drafts Hangul-format government budget reports and R&D project planning documents, conducts first-round reviews of eligibility and accounting/expenditure documents while presenting results and reasoning, and processes leave requests and business trip applications through voice or chat commands without users navigating complex system inputs.
+What technology: The system is deployed in an on-premise environment to keep data internal, handles HWP and HWPX formats, supports voice and chat interfaces, and enables "vibe coding" so staff can build tools via natural-language commands.
+Sources:
+- 'Leave admin to AI, focus on research': IITP kicks off R&D innovation drive — https://mbiz.heraldcorp.com/article/10967208
+
+### AI agent call center guidelines (South Korea, 2026-12-11)
+Organisation: South Korean presidential office (Blue House)
+Layer: Agent governance, Service design & UX
+Type: Regulation
+Summary: The South Korean government is drafting interim guidelines for public sector call centers on handling inbound calls from AI agents. The rules, expected by end of December 2026, will require AI callers to disclose their identity and set criteria to limit or terminate excessive calls to protect human workers. A comprehensive policy and regulatory framework is planned by the first quarter of 2027.
+Why it matters: This appears to be one of the first regulatory efforts specifically targeting AI agents that autonomously phone public call centers, with concrete measures to shield human operators from excessive automated calls. The source reports that AI agents such as Pickle "can perform real-world tasks on behalf of users, from booking reservations and purchasing products to making phone calls" and notes concerns about "when AI agents perform tasks autonomously", specifically making inquiries over the phone without a human initiating each step.
+What technology: The article does not specify technical architectures or models for the government guidelines; it cites Pickle as an example of a consumer AI agent capable of autonomous phone calls.
+Sources:
+- When AI comes calling: Blue House to draw up rules to protect public call center workers — https://www.koreajoongangdaily.com/korea/when-ai-comes-calling-blue-house-to-draw-up-rules-to-protect-public-call-center-workers/13019456
+
+### UK National Cyber Action Plan (United Kingdom, 2026-12-11)
+Organisation: British government
+Layer: Cyber security, Agent governance
+Type: Deployment, Strategy
+Summary: The UK government announced a £194 million National Cyber Action Plan on 9 December 2026 to build a national cyber defence network using AI agents through 2028. Core components include the Cyber Shield project to develop AI agent-based threat detection and response, the new National Agentic Security Unit to handle incidents from unsafe AI agents, and the NERV centre to identify critical infrastructure vulnerabilities using AI and national security data.
+Why it matters: It creates a dedicated National Agentic Security Unit specifically to detect, investigate and respond to incidents caused by out-of-control or unsafe AI agents, institutionalising national oversight of autonomous AI risks. The plan also couples autonomous AI agent cyber defences with a regulatory sandbox and legislative reforms including ransomware payment bans. Cyber Shield will 'develop AI agent-based technologies for threat detection, analysis and response', enabling AI to detect and respond to cyber attacks without human initiation of each step. The National Agentic Security Unit is specifically tasked with 'detecting, investigating and responding to incidents linked to out-of-control or unsafe AI agent systems'.
+What technology: The plan will develop AI agent-based technologies for threat detection, analysis and response under Cyber Shield, and use AI combined with national-level security information in the NERV centre to identify vulnerabilities across energy, telecommunications and other critical infrastructure.
+Sources:
+- UK to build national defence network against AI hacking with 330.1 billion won investment — https://www.digitaltoday.co.kr/en/view/138180/uk-to-build-national-defence-network-against-ai-hacking-with-330-1-billion-won-investment
+
+### Civic AI Professional Credential (CAIP) (United States, 2026-12-10)
+Organisation: San José State University
+Layer: People & culture, Agent governance
+Type: Strategy
+Summary: San José State University and the GovAI Coalition are introducing a 12-week online credential program for public-sector employees to build practical skills in responsible AI use for government work. Participants progress from foundational AI literacy to developing AI agents that address real municipal workflows, with emphasis on privacy, security, equity, accessibility, transparency and human oversight. The program evolves from a pilot AI upskilling initiative that has trained more than 1,000 municipal employees since 2024, and the inaugural CAIP cohort will comprise 150 public-sector workers.
+Why it matters: It is the first and only credential offered by the GovAI Coalition and likely the first AI credential specifically targeting public-sector professionals. The program is distinguished by its practicum-driven approach requiring participants to design and demonstrate a functional AI agent addressing a real government workflow, grounded in responsible governance and human oversight. The program teaches participants to develop an AI agent that addresses a real government or public-serving workflow, and learners receive support from assistants with expertise in agentic design. The culminating evaluation requires participants to demonstrate their AI agents to GovAI professionals in a live, graded session.
+What technology: The source does not name specific models, platforms or technical architecture; coursework emphasizes privacy-aware tool selection, secure implementation, hands-on practicum-driven experiences and workplace scenarios drawn from municipal workflows.
+Sources:
+- SJSU and GovAI Coalition Launch First-of-Its Kind Civic AI Credential | SJSU NewsCenter | SJSU — https://blogs.sjsu.edu/newsroom/2026/civic-ai-credential-2026/
+
+### Cetedex AI Center and Test Field (Spain, 2026-12-10)
+Organisation: Ministry of Defense (Cetedex)
+Layer: Tech stack
+Type: Deployment
+Summary: The Spanish Council of Ministers approved approximately €120 million for the Cetedex defense technology center in Jaén, comprising a 640-hectare advanced test field (€71 million) and a data processing center for an AI hub (€50 million). The facility will develop, test and certify dual-use technologies including autonomous military vehicles, anti-drone systems, and AI-driven predictive maintenance for weapons platforms. Construction is expected to take 18–24 months.
+Why it matters: It establishes one of the few large-scale physical environments specifically designed to certify autonomous off-road military vehicle mobility and AI-managed counter-drone systems. The initiative also explicitly integrates regional industrial firms into a southern Spanish defense innovation corridor. The center will prototype and validate autonomous mobility for military vehicles operating off-road across all circulation scenarios without human initiation of each maneuver, and develop AI algorithms that autonomously coordinate detection and neutralization of drones by fusing visible/infrared sensors, radar, passive radiofrequency and command-and-control systems.
+What technology: The infrastructure centers on a 640-hectare test field for autonomous ground platforms and a dedicated AI data processing center for massive data processing and predictive maintenance. Specific sensor suites include visible and infrared imaging, radar, passive RF systems and advanced driver-support systems integrated with command-and-control architectures.
+Sources:
+- El Gobierno aprueba 120 millones para el campo de pruebas y el centro de IA del Cetedex de Jaén — https://www.elconciso.es/empresas/gobierno-millones-campo-pruebas-ia-cetedex-jaen_0_2008706946.html
+
+### UK MoD 'Seven-Minute War' Agentic AI Warning (United Kingdom, 2026-12-10)
+Organisation: Ministry of Defence
+Layer: Cyber security, Crisis response
+Type: Strategy
+Summary: The Ministry of Defence's first director general of innovation, Anthony Reeves, warned that agentic AI could coordinate simultaneous cyberattacks on British power, transport, financial, communication and water networks, causing national paralysis within seven minutes. The warning accompanies a £3.7 billion four-year defence innovation and science budget, plus £2.5 billion for military cyber capabilities and £194 million for national cyber defences.
+Why it matters: The warning introduces a concrete 'seven-minute war' scenario quantifying how agentic AI could bring an advanced economy to its knees through synchronized critical infrastructure attacks, and it is the first high-level public articulation of such a timeline by the UK's new defence innovation chief. The source states that agentic AI can 'execute tasks with minimal human supervision' and 'do the work of a thousand hackers in seconds rather than months,' specifically coordinating simultaneous attacks on power, transport, financial, communication and water networks to create cascading paralysis without a human initiating each individual step.
+What technology: The article notes that a foreign probing attack used Anthropic's Claude model, bypassing its safety features, but does not detail the technical architecture of the UK's defensive programmes beyond aggregated budget figures.
+Sources:
+- AI cyberattack could paralyse Britain in seven minutes, MoD technology chief warns — https://www.insurancebusinessmag.com/uk/news/cyber/ai-cyberattack-could-paralyse-britain-in-seven-minutes-mod-technology-chief-warns-600667.aspx
+
+### Ministry for Regulation Ad Hoc AI Agents (New Zealand, 2026-12-10)
+Organisation: Ministry for Regulation
+Layer: Government workflows, Agent governance
+Type: Deployment
+Summary: The Ministry for Regulation in New Zealand has deployed 20–30 AI agents, roughly half created ad hoc by staff using Microsoft Copilot and half provided by Microsoft, to assist with tasks such as evaluating policy significance in Cabinet papers, drafting internal communications in the chief executive’s voice, and reviewing ministerial briefings. The ministry acknowledges that these staff-created agents have not undergone individual risk or security assessments, describing their use as limited and experimental while monitoring broader Copilot usage via the Microsoft 365 Admin Centre. The deployment supports Minister David Seymour’s push to raise productivity and reduce public sector headcount, even as the ministry’s own AI guidance advises other agencies to complete risk assessments.
+Why it matters: This is a rare documented case of a government ministry allowing public servants to build and deploy their own 'extra-autonomous' agentic AI tools for core policy and regulatory tasks without formal individual risk assessments or security reviews. It highlights a striking tension between the ministry’s advice to other agencies to conduct risk assessments and its own ungoverned experimentation with agents that draft executive communications and evaluate legislative material. The ministry describes them as 'extra-autonomous artificial intelligence agents' that independently perform tasks such as evaluating 'the significance of a policy in Cabinet papers or draft legislation material for a potential team review', drafting a weekly internal newsletter introduction in 'Grainne’s voice', and reviewing briefings for the minister using 'David Seymour - Wikipedia' as a knowledge source, executing these analytical and drafting steps without step-by-step human direction once invoked.
+What technology: About half the agents are built by staff on Microsoft Copilot AI within the Microsoft 365 ecosystem, while the remainder are Microsoft-made agents available to all licensed users; the ministry monitors usage through monthly reporting from the Microsoft 365 Admin Centre and prohibits uploading data to non-Copilot models.
+Sources:
+- Ad hoc AI agents did not get risk assessments, Seymour's ministry says — https://www.rnz.co.nz/news/science-and-technology/3159228/ad-hoc-ai-agents-did-not-get-risk-assessments-seymour-s-ministry-says
 
 ### CAISI Technical Guidelines for AI Agent Containment (Canada, 2026-12-09)
 Organisation: Canadian Artificial Intelligence Safety Institute (CAISI)
@@ -969,13 +1133,14 @@ Sources:
 
 ### Administrative Procedures Act Amendment for AI-enabled automated administration (Germany, 2026-11-27)
 Organisation: German Federal Ministry of the Interior (BMI)
-Layer: Policy & rule-making, Agent governance
+Layer: Policy & rule-making, Agent governance, Government workflows, Service design & UX
 Type: Regulation
-Summary: The German Federal Ministry of the Interior published a draft bill (Referentenentwurf) to amend the Administrative Procedures Act (VwVfG). The amendment aims to enable fully automated administrative actions using AI systems and update the legal rules governing AI in administrative procedures (Verwaltungsverfahren). It seeks to modernize the statutory framework so that public authorities can delegate binding decision-making to autonomous systems.
-Why it matters: It is one of the first major German legislative efforts to explicitly authorize fully automated administrative actions by AI systems within administrative procedures. The draft moves beyond existing rule-based automation to create a legal basis for autonomous AI-driven public decision-making. The draft law explicitly aims to enable 'fully automated administrative actions including AI systems', meaning AI systems would autonomously issue binding administrative decisions and conduct procedural steps without a human initiating each individual action.
-What technology: The source mentions AI systems generally in the context of administrative procedures but does not specify particular models, platforms, or technical architectures.
+Summary: The German federal cabinet approved a draft law to amend the Administrative Procedures Act (VwVfG) that establishes a broad legal basis for fully automated administrative decisions by AI in standardised mass proceedings. It introduces an approval fiction deeming applications granted after three months if the authority does not respond, prioritises electronic delivery via digital postboxes, relaxes national data-protection-officer requirements for smaller companies, and modernises the statutory framework for AI-driven public decision-making.
+Why it matters: It is one of the first major German legislative efforts to explicitly authorize fully automated administrative actions by AI, creating a comprehensive federal framework for the autonomous issuance of favourable administrative acts in mass proceedings without requiring a specific sectoral law for each case type. Notably, it permits such automation even where bounded administrative discretion applies, provided risk-management controls and explicit labelling are in place. The draft law explicitly permits the ‘vollständig automatisierte Erlass begünstigender Verwaltungsakte in gleichartigen Massenverfahren’ and ‘vollautomatische Entscheidung’, meaning AI systems can autonomously decide and issue favourable administrative acts and conduct procedural steps for individual applications—even within bounded discretionary leeway—without a human caseworker initiating each step.
+What technology: The law refers generally to KI-Systeme and automatic equipment (‘automatische Einrichtungen’) and mandates appropriate control measures such as risk-management systems and explicit labelling, but does not specify particular models, platforms, or technical architectures.
 Sources:
 - Entwurf eines Gesetzes zur Fortentwicklung des Verwaltungsverfahrensgesetzes und zur Änderung weiterer Vorschriften — https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/VII1/fortentwicklung-VwVfG.html
+- KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben — https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html
 
 ### Muse (United Kingdom, 2026-11-27)
 Organisation: Financial Conduct Authority (FCA)
@@ -1103,13 +1268,14 @@ Sources:
 Organisation: National IT Industry Promotion Agency (NIPA)
 Layer: Service design & UX, Government workflows, Agent governance, Tech stack
 Type: Deployment
-Summary: NIPA will launch 'Everyone's AI' on 15 December 2026 as a free public AI service providing AI assistants to the entire population, initially centered on chatbots from three selected consortiums. The platform targets 10 million daily users next year and plans to integrate AI agents that autonomously execute real-world tasks—including reservations, applications, and payments across finance, healthcare, tax, employment, real estate, and shopping—as well as personalized public benefits guidance using data from the 'Benefits Notifier' service. Before launch, the initiative is undergoing final security inspections to address AI-specific threats such as prompt injection and unauthorized payments, and the platform is intended to open to small businesses and startups while linking with public-sector AI transformation projects.
-Why it matters: The initiative is designed to serve as both a citizen-facing AI platform and a growth ecosystem for domestic AI companies, backed by major public investment in high-end GPU infrastructure to support multi-step agentic workloads. South Korea also aims to pioneer global standards for AI assistant access rights, security governance, and agent identity verification and liability, with an explicit roadmap to evolve from basic chatbots to AI agents that perform practical tasks autonomously. The AI agents are planned to perform multi-step tasks by calling large language models multiple times per task to understand context, search for information, and connect to external services across finance, healthcare, tax, employment, real estate, and shopping. This includes making KTX ticket reservations and public benefits notifications on users' behalf, as well as summarizing emails and messages to organize schedules and handling product searches, restaurant reservations, and purchases autonomously.
-What technology: The initial launch uses chatbots from three selected consortiums, with plans to integrate AI agents and link the service with the 'Benefits Notifier' data service and public-sector AI transformation projects such as the '10 Livelihood Projects.' The Ministry of Science and ICT will provide 512 Nvidia B200 GPUs this year and fund GPU rental costs equivalent to roughly 2,000 B200 units next year, while operators plan to supplement resources with domestically made neural processing units, model routing, prefix caching, batching, and model lightweighting; security preparations include penetration testing, identity verification, data encryption, and access control by the SK Telecom consortium, and an AI guardrail model with embedded safety guidelines and abnormal-request detection by the Kakao consortium.
+Summary: NIPA will launch 'Everyone's AI' on 15 December 2026 as a free public AI service providing AI assistants to the entire population through interfaces such as A.ll, Ieum Cube, and Toktok Doctor operated by three selected consortiums. The platform targets 10 million daily users next year and plans to integrate AI agents that autonomously execute real-world tasks—including reservations, applications, and payments across finance, healthcare, tax, employment, real estate, and shopping—via legal APIs such as Korail's ticket-booking API, as well as personalized public benefits guidance using data from the 'Benefits Notifier' service. Before launch, the initiative is undergoing final security inspections to address AI-specific threats such as prompt injection and unauthorized payments, and the platform is intended to open to small businesses and startups while linking with public-sector AI transformation projects such as the '10 Livelihood Projects.'
+Why it matters: The initiative is designed to serve as both a citizen-facing AI platform and a growth ecosystem for domestic AI companies, backed by major public investment in high-end GPU infrastructure to support multi-step agentic workloads. South Korea also aims to pioneer global standards for AI assistant access rights, security governance, and agent identity verification and liability, with an explicit roadmap to evolve from basic chatbots to AI agents that perform practical tasks autonomously through legal APIs rather than screen-manipulating automation, using safety and personal data protection as a core market differentiator. The AI agents are planned to perform multi-step tasks by calling large language models multiple times per task to understand context, search for information, and connect to external services across finance, healthcare, tax, employment, real estate, and shopping. This includes autonomously authenticating users and booking train tickets through Korail's official API, handling various application procedures via KakaoTalk chat through Kakao's Toktok Doctor without requiring users to manually complete each step, and summarizing emails and messages to organize schedules, as well as managing product searches, restaurant reservations, and purchases.
+What technology: The service uses a consortium architecture where SK Telecom, KT, and Kakao each build front-ends accessible via app, web, phone, SMS, TV, and KakaoTalk, integrating backend services through official APIs such as Korail's. The Ministry of Science and ICT will provide 512 Nvidia B200 GPUs this year and fund GPU rental costs equivalent to roughly 2,000 B200 units next year, while operators supplement with domestically made neural processing units, model routing, prefix caching, batching, and lightweighting; security preparations include penetration testing, identity verification, data encryption, and access control by the SK Telecom consortium, and an AI guardrail model with embedded safety guidelines and abnormal-request detection by the Kakao consortium.
 Sources:
 - NIPA to launch public AI chatbot in December, plan KTX booking integration — https://biz.chosun.com/en/en-it/2026/11/26/QD5RWSJERZFV5NJBD2TYYOYYDU/
 - Everyone's AI launch nears, infrastructure stability a variable for 10 million users — https://www.digitaltoday.co.kr/en/view/136953/everyones-ai-launch-nears-infrastructure-stability-variable-10-million-users
 - South Korea's Nationwide AI Assistant 'Everyone's AI' Launch a Week Away: Security and Access Credentials Are the Key Hurdles — https://finance.biggo.com/news/a9e93680-6234-481b-bb84-231307b8e68f
+- Meta's Muse Lands in South Korea as Government's 'Everyone's AI' Launches on the 15th, Igniting AI Assistant Race — https://finance.biggo.com/news/e987ff05-9e77-49f2-bc1e-b29875431c64
 
 ### Naver Cloud Cross-Government AI Platform Upgrade (South Korea, 2026-11-26)
 Organisation: Ministry of the Interior and Safety, South Korea
@@ -1793,12 +1959,13 @@ Sources:
 ### Sharjah Agentic AI Challenge (United Arab Emirates, 2026-11-17)
 Organisation: Sharjah Digital Department
 Layer: Government workflows, Service design & UX
-Type: Strategy
-Summary: The Sharjah Agentic AI Challenge is a three-day event organised by the Sharjah Digital Department with Inception42 and Microsoft to develop prototype AI agents for government operations. Taking place from 8 to 10 December 2026, it will bring together 30 participants in mixed teams of IT specialists and government operations staff to build solutions that automate procedures, reduce transaction processing times and improve service delivery.
-Why it matters: The challenge pairs IT specialists with government operations staff in mixed teams to co-design practical agentic AI prototypes, translating the emirate’s strategic ambitions into hands-on applications. It uses a design-thinking approach with specialised trainers to guide working prototype development in just three days. Participants will develop intelligent AI agents designed to automate repetitive government procedures, reduce transaction processing times and improve customer experience without requiring human initiation of each step. The challenge explicitly targets agentic AI solutions that streamline operational workflows across government institutions.
-What technology: The initiative is run in partnership with Microsoft and Inception42, using a hands-on learning and design thinking methodology with specialised trainers guiding participants through prototype development. Specific models, platforms or technical architectures are not detailed in the announcement.
+Type: Strategy, Deployment
+Summary: The Sharjah Digital Department concluded a three-day Agentic AI Challenge from 8 to 10 December 2026 in which mixed teams of IT specialists and government operations staff built prototype AI agents to automate government procedures, reduce transaction processing times and improve service delivery. Alongside the event, the department signed an MoU with Microsoft UAE and Inception42 to identify high-value use cases for assistive AI across government services and assess opportunities to integrate and scale the proposed solutions across the emirate’s government bodies.
+Why it matters: The challenge pairs IT specialists with government operations staff in mixed teams to co-design practical agentic AI prototypes using a design-thinking approach in just three days, while tightly coupling the event with a formal MoU to move winning solutions from prototype to cross-government adoption. Prototypes were explicitly judged on the ability of AI agents to perform tasks in practice, designing systems that autonomously execute repetitive government procedures and streamline operational workflows without requiring human initiation of each step.
+What technology: The challenge used a hands-on design-thinking methodology with specialised trainers guiding participants through prototype development. A subsequent MoU with Microsoft UAE and Inception42 will assess feasibility and potential integration of the assistive AI solutions with existing government digital systems.
 Sources:
 - Sharjah Launches Agentic AI Challenge to Advance Government Automation — https://techafricanews.com/2026/11/17/sharjah-launches-agentic-ai-challenge-to-advance-government-automation/
+- Sharjah recognises winning teams in Agentic AI Challenge at GITEX — https://sharjah24.ae/en/Articles/2026/12/10/a11
 
 ### Government AI Agent Adoption (IDC Context Gap Survey) (United States, United Kingdom, 2026-11-17)
 Organisation: Government agencies in the United States and United Kingdom
