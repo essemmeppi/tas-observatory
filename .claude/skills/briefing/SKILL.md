@@ -36,7 +36,11 @@ links the Observatory, and stop.
 
 ## 2. Select the initiatives
 
-Target: **5–7 bullets weekly, 8–10 monthly.** A bullet can be a cluster.
+Target: **6 bullets weekly (5–7 at most), 6–8 theme bullets monthly.**
+
+The readers are executives. They scan the list by country. Each weekly bullet
+is about **one country** (see section 5). The monthly bullets are themes (see
+section 5).
 
 Favour, in this order:
 1. **Public-sector agency.** A government body designs, buys, regulates, or
@@ -58,27 +62,30 @@ Exclude or push down:
   support an emerging topic.
 
 Diversity rules for the final list:
-- **Geography:** no more than one bullet per country (clusters excepted). Try to
+- **Geography:** one bullet per country, and no country twice. Try to
   include more than one continent. Include the Global South when the data has it.
   Mention first-time countries from `stats.first_time_countries` when they are
   worth it.
 - **Topic:** no two single-item bullets with the same main layer, if a good
   alternative exists. Mix types (deployment, strategy, regulation, procurement).
 
-**Clustering.** When two or more records describe the same kind of move (for
-example, three tax authorities deploy filing agents), merge them into one bullet.
-Name every country and link every card. A cluster is often stronger than any one
-item in it.
+**Clustering.** Weekly: do not put two countries in one bullet. When two or
+more records from different countries describe the same kind of move, pick the
+strongest one for a bullet. Name the others, with links, in the reflection.
+Two records from the same country can share a bullet when they are the same
+story (for example, Milan and Porcia in Italy). Monthly: the theme bullets are
+clusters by design (see section 5).
 
 ## 3. Find what is changing
 
-This becomes the **reflection** that follows the list: normal prose that
-explains what is happening globally and why. Do this step before you finalise
+This becomes the **reflection** that follows the list: short prose that
+explains what is happening and why. Keep it short: executives read the bullets
+first and the reflection only if it is fast. Do this step before you finalise
 the list, because the themes you find can change which items earn a bullet. Use two
 kinds of evidence:
 
 - **Emerging topics (the main part).** Read the descriptions and novelty fields.
-  Find themes that come up again and again in this window, more than in
+  Find the one theme (two at most) that comes up again and again in this window, more than in
   `baseline_records`. For example: AI-driven cyber attacks on public bodies and
   agent-based defence; citizen-facing agents that act, not only answer;
   liability rules for agent errors; agents in procurement. These themes do not
@@ -120,36 +127,75 @@ LinkedIn post. No emoji, no exclamation marks.
 
 ## 5. Shape
 
+This is the format the editor sends. Copy it exactly. Do not add headings.
+
+### Weekly
+
 ```
-Subject: <specific, ≤ 9 words, names the strongest item or theme>
+Subject: The Agentic State: <the main theme or strongest item, ≤ 9 words>
 
-<Intro: one simple sentence, e.g. "Here is what happened in the agentic state
-around the world last week." (monthly: "…last month."). Vary the wording a
-little from week to week. No analysis here.>
+Hi {{First name}},
 
-• <Initiative or cluster> (<Country>) — <what was done, by whom, 1–3 sentences.> <card link>
-• …
+[Optional personal line]
 
-<Reflection: 2–3 paragraphs weekly, 3–4 monthly. Normal prose, no bullets, no
-sub-headings. The analysis from step 3: why this is happening (for example, an
-incident that triggered responses), how the themes connect, and the supporting
-numbers ("half of this week's records deal with agent governance, up from…").
-It can refer back to items in the list, but it must not re-summarise the
-bullets one by one.>
+This week the Observatory collected <N> new initiatives from <M> countries. Here are the most interesting ones:
 
-<One closing line: explore the Observatory + "Know an initiative we're missing? Share it with us.">
+- *<Country>* — <what was done, by whom, 2–3 short sentences, with a link on the initiative words.>
+- …
+
+<Reflection: 1–2 short paragraphs, about 60–120 words in total.>
+
+You can explore all <N> new initiatives on the [Observatory](https://observatory.agenticstate.org). If you know an initiative we're missing, [share it](https://docs.google.com/forms/d/e/1FAIpQLSczJv31D_EVUrYIFAdkywg1SqzevayWAPUIYa8dynKtbw6nrg/viewform) with us.
+
+Have a good weekend,
+Simone
 ```
 
-No section headings anywhere (no "What happened", no "What we see"), and only
-one set of bullets. The analysis lives in the reflection only.
+Rules:
+- Keep `{{First name}}` and `[Optional personal line]` as they are. The editor
+  fills them in. Do not write a personal line yourself.
+- `<N>` is the number of `records`. `<M>` is the number of distinct countries in
+  `records`.
+- Each bullet starts with the country name in italics, then an em dash. Use the
+  country, not the city or the agency: *Brazil*, not *Paraná*. For the EU, use
+  *European Union*. A US state goes under *United States*.
+- After the dash, lead with the actor and the action: "The Public Procurement
+  Service built 10 AI agents…". Put the link on the words that name the
+  initiative, in the first sentence. One link per bullet, two only when the
+  same country has a second record on the same story.
+- Give a concrete number when the record has one (users, hours, cases, money,
+  dates).
+- Reflection: one theme, with the links to other-country records that support
+  it. It can end with one open question. It must not repeat the bullets.
 
-Monthly differs only in scale: more bullets and a longer reflection.
+### Monthly
 
-Bullet rule: lead with the actor and the action, not the product name. Write
-"Uganda's revenue authority started a pilot…", not "TaxBot: Uganda's…". Link the
-**name** to its `card`. Do not link raw news sources.
+```
+Subject: The Agentic State: <Month> Brief
 
-Target length: weekly about 350–450 words; monthly about 600–750 words.
+Hi {{First name}},
+
+Here is our monthly digest from the Observatory. In <Month> we collected <N> initiatives from <M> countries, <K> of them for the first time. Here are the most important ones.
+
+- *<Theme in a few words>* — <Country A> <link> did X. <Country B> <link> did Y. <Country C> <link> did Z.
+- …
+
+<Paragraph 1: numbers. Compare the main layer or type shares with the previous month, for example "In October, 25% of records were regulation. In November, this share fell to 17%.">
+
+<Paragraph 2: the one change of the month that is easy to miss, with 2–3 linked examples and the next problem it creates.>
+
+You can explore all <N> new initiatives on the [Observatory](https://observatory.agenticstate.org). If you know an initiative we're missing, [share it](https://docs.google.com/forms/d/e/1FAIpQLSczJv31D_EVUrYIFAdkywg1SqzevayWAPUIYa8dynKtbw6nrg/viewform) with us.
+
+Simone
+```
+
+Rules:
+- 6–8 theme bullets. Each theme has 2–4 countries, one sentence each.
+- In the theme bullets, the link goes on the country name.
+- `<K>` comes from `stats.first_time_countries`. Leave the clause out if it is 0.
+- The editor adds any PS. Do not write one.
+
+Target length: weekly about 300–400 words; monthly about 500–650 words.
 
 ## 6. Check before you finish
 
@@ -157,8 +203,10 @@ Go through the draft again:
 - Every bullet traces to a record in `records`. Every number traces to `stats`
   or a count you made from `records`.
 - No vendor-led item in the bullets.
+- Weekly: each bullet starts with *Country* —, and no country appears twice.
 - Country and layer diversity rules hold.
-- The reflection and the bullets do not repeat each other. If a sentence in the
+- The frame (greeting, count sentence, closing, sign-off) matches section 5 word for word.
+- The reflection is 1–2 short paragraphs (weekly) and does not repeat the bullets. If a sentence in the
   reflection only restates a bullet, cut it or make it a broader point.
 - Every sentence has 20 words or fewer. Fix the long ones.
 - Look for any banned words or passive voice. Fix them.
