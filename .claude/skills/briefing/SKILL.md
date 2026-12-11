@@ -92,7 +92,20 @@ kinds of evidence:
   have to match a taxonomy value. Name the theme in plain words, say how many
   records show it and where, and give one concrete example. If
   `previous_briefings` already named the theme, say whether it is growing,
-  stable, or fading. Connect the themes to each other — the reflection is one
+  stable, or fading.
+- **Watchlist: agentic flooding (always check).** Agents that act for citizens
+  or firms send large volumes of requests, complaints, applications or
+  comments to public systems. Examples: the US CFPB complaint surge (2025),
+  partly from agents filing for users. Look for it in every window: records
+  on volume spikes, duplicate or fake submissions, identity checks for
+  agents, or bodies that close or restrict a channel. When a record shows it,
+  give it priority in the reflection, even if it is a single record and
+  outside the bullets. The editor calls it "agentic flooding" and links
+  https://arxiv.org/abs/2608.16603 on the term the first time it appears.
+- **Prefer the signal to the summary.** The best reflection names one
+  development that readers should worry about or watch, with a concrete
+  number and one open question. Do not write a paragraph that only groups
+  the bullets. Connect the themes to each other — the reflection is one
   argument about the period, not a list of observations.
 - **Numbers (supporting).** Use `stats` only when a shift is large and makes
   sense, for example "half of this week's records deal with agent governance, up
@@ -134,7 +147,7 @@ This is the format the editor sends. Copy it exactly. Do not add headings.
 ```
 Subject: The Agentic State: <the main theme or strongest item, ≤ 9 words>
 
-Hi {{First name}},
+Hi @name ,
 
 [Optional personal line]
 
@@ -152,7 +165,7 @@ Simone
 ```
 
 Rules:
-- Keep `{{First name}}` and `[Optional personal line]` as they are. The editor
+- Keep `@name` (the mail-merge tag) and `[Optional personal line]` as they are. The editor
   fills them in. Do not write a personal line yourself.
 - `<N>` is the number of `records`. `<M>` is the number of distinct countries in
   `records`.
@@ -173,7 +186,7 @@ Rules:
 ```
 Subject: The Agentic State: <Month> Brief
 
-Hi {{First name}},
+Hi @name ,
 
 Here is our monthly digest from the Observatory. In <Month> we collected <N> initiatives from <M> countries, <K> of them for the first time. Here are the most important ones.
 
