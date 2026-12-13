@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1020 records as of 2026-12-13).
+newest first (1019 records as of 2026-12-13).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -62,16 +62,6 @@ Why it matters: It repositions telco operators as active orchestrators of intero
 What technology: Fastweb + Vodafone provided hackathon participants with compute capacity from its NVIDIA Supercomputer integrated with proprietary fixed and mobile network infrastructure, sovereign data centres, cloud platforms and cybersecurity services. The architecture is open-source-first and builds on MIT Media Lab research into an 'Internet of AI Agents'.
 Sources:
 - Milan Becomes Europe’s First Agentic-AI City Testbed — https://futurumgroup.com/insights/milan-becomes-europes-first-agentic-ai-city-testbed/
-
-### SPQR Team Humanoid Football Robots (Italy, 2026-12-12)
-Organisation: Sapienza University of Rome
-Layer: Tech stack
-Type: Deployment
-Summary: The SPQR Team at Sapienza University of Rome develops humanoid robots that play football in total autonomy using artificial intelligence, computer vision and control systems. In 2026 the team won silver at the World Humanoid Robot Games in Beijing, becoming the only non-Chinese finalist. The project received the Technological Innovation Award at the 21st ASI Sport&Cultura ceremony attended by Italian sports institutions and government representatives.
-Why it matters: The robots independently perceive the environment, localize themselves on the pitch, maintain balance and make real-time decisions during competitive football matches. The team achieved the distinction of being the sole non-Chinese squad to reach the final of the 2026 World Humanoid Robot Games. The humanoid robots play football in "totale autonomia": they perceive the environment, localize themselves on the field, maintain balance and decide in real time through artificial intelligence, computer vision and control systems, without human intervention during gameplay.
-What technology: The system uses artificial intelligence, computer vision and control systems integrated into humanoid robots developed by the Department of Computer, Control and Management Engineering at Sapienza University of Rome. The latest generation of these humanoid systems is already being commercialized at scale for industrial applications.
-Sources:
-- Guerra dei calendari ad Atreju: FdI sfotte il campo largo, Conte replica coi “disastri di Meloni”. Scontro con Donzelli — https://www.ilfattoquotidiano.it/2026/12/12/atreju-guerra-calendari-conte-donzelli-notizie/8601025/
 
 ### Autonomous military robotics deployment (Ukraine and China) (Ukraine, China, 2026-12-12)
 Organisation: Ukrainian defence forces; Chinese People's Liberation Army
