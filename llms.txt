@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1027 records as of 2026-12-14).
+newest first (1041 records as of 2026-12-15).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,137 @@ newest first (1027 records as of 2026-12-14).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### AgID AI Guidelines for Public Administration (Italy, 2026-12-15)
+Organisation: AgID (Agenzia per l'Italia Digitale)
+Layer: Agent governance, Government workflows
+Type: Regulation
+Summary: Adopted by AgID on 9 November 2026, the guidelines establish an organizational and management model for AI adoption across Italian public administration, covering governance, risk management, data protection, cybersecurity, transparency and staff training. They specifically address AI agents and set obligations and responsibilities for public bodies using such systems.
+Why it matters: The guidelines move beyond a purely technology-procurement view of AI by imposing governance, risk, data-protection, cybersecurity and training duties on public entities. They also explicitly regulate AI agents and their variable autonomy in administrative work. The guidelines single out AI agents as systems "capable of executing operational sequences, interacting with applications and databases, supporting administrative activities with variable levels of autonomy" — i.e., performing multi-step tasks and interacting with IT systems without a human initiating each individual action.
+What technology: The source does not name specific models or platforms; it describes an organizational, risk-management and compliance framework for AI and AI agents in public administration.
+Sources:
+- Intelligenza artificiale nella Pubblica amministrazione, nuove regole AgID: ecco cosa cambia — https://citynext.it/2026/12/15/intelligenza-artificiale-pa-nuove-regole-agid/
+
+### Prisma AIRS Australian Cloud Landing (Australia, 2026-12-15)
+Organisation: Palo Alto Networks
+Layer: Cyber security, Agent governance
+Type: Deployment
+Summary: Palo Alto Networks has made its Prisma AIRS AI security platform available in Australia, offering onshore data residency and domestic security controls. The platform is aimed at helping Australian enterprises and government agencies adopt frontier AI and autonomous agents while meeting local compliance obligations.
+Why it matters: The launch localises Prisma AIRS in Australia to align with the government's Cyber Secure Australia vision and frameworks such as ASD ISM, PSPF, APRA and the Privacy Act. It also introduces an Agentic AI Identity Solution that assigns non-human identities to AI agents to support updated ISM AI agent register requirements. The platform is built for AI agents that 'hold credentials, query sensitive databases, execute code, and trigger multi-step workflows across cloud environments with minimal human oversight', and its Agentic AI Identity Solution automatically gives each agent a unique non-human identity and manages access to sensitive resources to meet ISM AI agent register requirements.
+What technology: Prisma AIRS is delivered as an Australian cloud landing with local data residency; its modules include AI Supply Chain Security, automated AI Red Teaming, AI Runtime Security, an AI Gateway, and an Agentic AI Identity Solution.
+Sources:
+- Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise — https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/
+
+### DEWA AI Customer Service Agents (United Arab Emirates, 2026-12-15)
+Organisation: Dubai Electricity and Water Authority (DEWA)
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: DEWA has deployed AI agents across all 21 of its public-facing customer services, handling billing, connections, outages and account changes end-to-end through digital channels. The deployment is reported to save approximately 4,700 staff hours annually.
+Why it matters: It represents a major full-scale, end-to-end agentic automation of public utility customer services in the UAE, moving beyond isolated chatbots to LLM-based agents that complete entire service transactions. The system operates as AI agents that handle billing, connections, outages and account changes end-to-end across all 21 public-facing customer services, completing multi-step service transactions without a human initiating each step.
+What technology: The deployment uses LLM-based automation delivered through digital customer-service channels; no specific model or platform is named.
+Sources:
+- Dubai Electricity and Water Authority (DEWA) Deploys AI Agents for All Public Customer Services — https://x.com/AlMauliniPWMCG/status/2132857894693490947
+
+### OSINT Pilot (United States, 2026-12-15)
+Organisation: U.S. Federal, State, Local, Tribal and military public-sector agencies (via Carahsoft)
+Layer: Government workflows, Compliance & supervision
+Type: Deployment, Procurement
+Summary: OSINT Pilot is an AI-powered open-source intelligence (OSINT) investigation platform built by Pentester. Through a partnership with Carahsoft, it is being made available to U.S. public-sector agencies via government contract vehicles such as NASA SEWP V, OMNIA Partners, E&I and The Quilt. The platform uses specialized AI agents to search more than 315 billion public and dark-web records and over 50 investigative tools, turning a single identifier into a structured intelligence report in 10–20 minutes.
+Why it matters: The partnership makes OSINT Pilot accessible through Carahsoft’s existing government contracts, streamlining procurement for agencies. Its browser-automation agents can navigate government portals and public-records sites that restrict API access, extracting structured data from property records, court filings and corporate registries. The platform deploys specialized AI agents that work in parallel to search more than 315 billion public and dark web records and leverage more than 50 investigative tools, and its browser automation agents navigate government portals and public records websites that restrict API access, extracting structured data from property records, court filings and corporate registries, producing source-linked reports with confidence ratings and recommended next steps.
+What technology: OSINT Pilot uses specialized AI agents and browser automation agents, integrates 50+ investigative tools, searches 315+ billion public and dark web records in real time, and generates structured, source-linked, exportable reports; it is delivered through Carahsoft contracts including NASA SEWP V, OMNIA Partners, E&I Cooperative Services and The Quilt.
+Sources:
+- OSINT Pilot and Carahsoft Partner to Bring AI-Powered Open Source Intelligence Investigation Platform to the Public Sector — https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/osint-pilot-and-carahsoft-partner-to-bring-ai-powered-open-source-intelligence-investigation-platform-to-the-public-sector/2490684
+
+### Pega 2027 predictions for Italian Public Administration AI modernization (Italy, 2026-12-15)
+Organisation: Italian Public Administration
+Layer: Government workflows, Agent governance
+Type: Strategy
+Summary: Pega’s 2027 outlook for Italian public administrations identifies four post-PNRR priorities: embedding agentic AI in administrative proceedings, reducing technical debt by modernising legacy systems with AI, governing coordinated AI agents under human oversight, and making AI financially sustainable through efficient software architectures. The aim is to sustain digital transformation once PNRR funding ends and improve backlog reduction, accuracy and service delivery times.
+Why it matters: The outlook moves beyond using generative AI for individual productivity and proposes AI agents that autonomously handle parts of administrative proceedings—checking document completeness, spotting inconsistencies and preparing evaluation material—while calling for orchestration and autonomy governance across multiple agents. In administrative proceedings, AI agents are expected to autonomously verify the completeness of documentation, identify inconsistencies and prepare the information needed by the responsible official for evaluation; Pega also stresses the need to orchestrate multiple agents within structured processes and define their autonomy perimeter so decision-making responsibility remains with humans.
+What technology: The article discusses generative AI, large language models, cloud migration under Italy’s Cloud Strategy 2027-2029, and AI-assisted legacy-modernisation (analysing existing code, reconstructing system dependencies and recovering operational logic), without naming specific models.
+Sources:
+- Le previsioni tecnologiche 2027 per la Pubblica Amministrazione — https://www.ictbusiness.it/news/enti-pubblici-focus-sui-costi-e-sulla-modernizzazione-nel-post-pnrr.aspx
+
+### Mission Garuda (Jatayu AI agent) (India, 2026-12-15)
+Organisation: Rajasthan Police — Jaipur Range
+Layer: Crisis response, Government workflows
+Type: Deployment
+Summary: Rajasthan Police will launch Mission Garuda in the Jaipur range, starting with 25 drones and scaling to 160 within a year, to support crime control, women’s and children’s safety, traffic monitoring, crowd management and disaster response. Live drone footage will be analysed by the AI agent “Jatayu,” which will flag suspicious activity, security risks, crowding and traffic disruptions for police commandos and control rooms.
+Why it matters: It pairs a named AI agent, Jatayu, with a rapidly expanding police drone fleet, creating a real-time aerial surveillance and alerting system operated by designated “Garuda Commandos” at each police station. The AI agent “Jatayu” will continuously analyse live drone footage and autonomously decide when to alert police officials and control rooms about “suspicious activity, security risks, crowding and traffic disruptions,” without a human reviewing each frame first.
+What technology: Drone-mounted cameras stream live footage to police stations, where the AI agent Jatayu performs real-time analysis and generates alerts; recordings are retained for one month at police-station level.
+Sources:
+- Rajasthan Police to deploy AI-integrated drones in Jaipur range under Mission Garuda — https://government.economictimes.indiatimes.com/news/technology/rajasthan-police-to-deploy-ai-integrated-drones-in-jaipur-range-under-mission-garuda/136754484
+
+### Wil City Administration AI Pilot (Switzerland, 2026-12-15)
+Organisation: Stadt Wil
+Layer: Government workflows, Service design & UX
+Type: Deployment
+Summary: The city of Wil is running a CHF 3,000 pilot to give one employee per municipal department access to AI tools in the city administration. The pilot draws on a joint catalogue of 120 evaluated AI use cases developed since spring 2025 by five Eastern Swiss cantons, St. Gallen municipalities and Liechtenstein, covering office assistance, data-driven decision support and agentic process automation.
+Why it matters: The pilot explicitly considers agentic AI that can independently plan and execute connected work steps, such as checking incoming applications for completeness, and is framed within a regional cross-border use-case identification exercise. The source reports that "agentische KI ... mehrere zusammenhängende Arbeitsschritte selbstständig planen und ausführen kann", giving the concrete example of "Prüfung eingehender Gesuche auf Vollständigkeit" (checking incoming applications for completeness).
+What technology: The pilot has a budget of CHF 3,000 and will grant usage rights to one person per department; no specific models, platforms or architecture are named.
+Sources:
+- Künstliche Intelligenz in der Wiler Stadtverwaltung: FDP will Klarheit — https://wil24.ch/articles/425951-kuenstliche-intelligenz-in-der-wiler-stadtverwaltung-fdp-will-klarheit
+
+### South Jeolla-Gwangju 2030 AI Administrative Innovation (AX) Roadmap (South Korea, 2026-12-15)
+Organisation: South Jeolla-Gwangju Integrated Special City
+Layer: Government workflows, Tech stack
+Type: Deployment, Strategy
+Summary: The South Jeolla-Gwangju Integrated Special City is scaling an AI-driven administrative innovation framework built on 60 field-deployed AI programs that civil servants created using plain-language “vibe coding” without a dedicated budget. The programs span six areas—including documents and workflows, budget and procurement, and environment and safety—and 28 are shared city-wide through an internal AI lab and administrative portal. The city is now establishing a “2030 AI Administrative Innovation (AX) Roadmap” that will add a secure AI work environment, quick AI agents, and a small language model-based agent platform.
+Why it matters: Rank-and-file civil servants, not IT vendors, built 60 working administrative support tools through zero-budget “vibe coding,” with 28 already shared across all departments. The city is turning these employee-created programs into a formal roadmap for AI agents and a small-language-model agent platform. The deployed “Budget at a Glance” program automatically organizes fiscal data uploaded to the e-Hojo system by individual project, and the “AI Administrative Document Assistant” auto-generates drafts of official documents without a human drafting each one. The roadmap also explicitly plans “quick AI agents” and a “small language model-based agent platform” to realize a model where “AI does the work, civil servants review it.”
+What technology: Programs were produced via “vibe coding” (plain-language program generation) and are distributed through an internal AI lab and an administrative portal; the fiscal tool integrates with the local fiscal management system e-Hojo. Future plans call for a secure AI work environment and a small language model-based agent platform.
+Sources:
+- South Jeolla-Gwangju integrated city expands AI administrative innovation — https://mbiz.heraldcorp.com/article/10970000
+
+### CBP AI-powered autonomous surveillance towers (United States, 2026-12-14)
+Organisation: U.S. Customs and Border Protection (CBP)
+Layer: Compliance & supervision, Government workflows
+Type: Deployment
+Summary: CBP is deploying AI-powered autonomous surveillance towers to help Border Patrol agents detect, track and identify objects miles away, with plans to expand the capability from the southern border to the northern border. The program, which began around 2023 and is expected to run through 2028, could cost up to $1.8 billion. Northern border deployments face challenges including rugged terrain, extreme cold, limited infrastructure and power, and staffing shortfalls for the specialists who monitor the systems.
+Why it matters: The towers use cameras and sensors to autonomously track hundreds of targets simultaneously, and CBP is now exploring how to adapt the technology to the harsher, less-infrastructure-rich northern border. AI is also being used to analyse and classify signals from low-flying aircraft and unmanned systems to support criminal-pattern recognition. The AI-powered autonomous surveillance towers independently detect, track and identify objects miles away, with cameras and sensors tracking hundreds of targets simultaneously. Separately, AI is helping analyse and classify signals from low-flying aircraft and unmanned aircraft systems to support pattern-recognition efforts.
+What technology: Autonomous towers equipped with long-range cameras and sensors; AI-driven detection, tracking and identification of objects; counter-UAS systems that capture data on low-flying aircraft and UAS for AI-assisted analysis and classification; integration with CBP communications and surveillance networks.
+Sources:
+- Northern border in need of tech upgrades, CBP officials say — https://fedscoop.com/northern-border-security-cbp-tech-upgrades-hsdf/
+
+### Five Eyes AI cyber threat warning and ACSC Zero Trust governance updates (Australia, Canada, New Zealand, United Kingdom, United States, 2026-12-14)
+Organisation: Australian Cyber Security Centre (ACSC), with Five Eyes cyber agencies
+Layer: Cyber security, Agent governance
+Type: Strategy, Regulation
+Summary: In June 2026, Five Eyes cyber agencies led by the ACSC warned that frontier AI models are compressing the cyber threat timeline to 'months, not years' and urged organisations to shrink attack surfaces and adopt Zero Trust. Australia followed by updating the Information Security Manual to make AI governance a board-level accountability, releasing a review of an AI-related cyber incident affecting government systems, and sharpening the Critical Infrastructure Risk Management Program to cover advanced technologies. New Zealand has begun consulting on critical-infrastructure protection regulations under its 2026–2030 National Cyber Security Strategy.
+Why it matters: It treats autonomous AI agents not merely as a new tool class but as a force that makes reactive patching unsustainable, embedding AI governance in board accountability and linking it to statutory critical-infrastructure risk duties. The source reports that an intrusion at Hugging Face was 'led end-to-end by an autonomous AI agent system'; that hackers used 'a coordinated team of autonomous AI agents' against Taiwan government systems; and that Microsoft observed 'an intrusion campaign involving an agentic AI framework' that exploited trusted permissions across customer cloud environments.
+What technology: The article cites frontier models such as Anthropic's Claude Mythos, OpenAI's GPT-5.6 Sol, GLM-5.2 and DeepSeek V4-Pro, and describes agentic AI frameworks leveraging compromised ConnectWise application identities and a package-proxy zero-day to move across environments.
+Sources:
+- From Patch-and-Pray to Zero Trust: AI is Accelerating the Urgency — https://securitybrief.com.au/story/from-patch-and-pray-to-zero-trust-ai-is-accelerating-the-urgency
+
+### Artex agentic AI-driven intrusions exploiting NemesIIS (CVE-2026-142748) against US government servers (United States, 2026-12-14)
+Organisation: United States federal government agencies; CISA
+Layer: Cyber security, Tech stack, Agent governance
+Type: Deployment, Strategy
+Summary: In December 2026, hackers used an AI agent/offensive tool called Artex to exploit a patched critical flaw nicknamed NemesIIS (CVE-2026-142748) in Microsoft Internet Information Services, breaching more than 80 U.S. federal, state and local agencies—and roughly 200 non-government victims—within about 13 hours. They deployed webshell backdoors on at least 80 servers and gained full system-level control on 31 of them, exposing personnel credentials, mailbox files, and public records for law enforcement and health services. Microsoft said the agentic tool accelerated discovery, exploitation and post-compromise activity far beyond manual methods.
+Why it matters: The campaign is one of the first documented large-scale uses of an autonomous AI agent against government infrastructure, with the Artex framework automating parallel discovery and exploitation of unpatched IIS systems using 23 publicly available proof-of-concept variants. It also triggered high-level policy reactions, including a U.S. federal cybersecurity review and G20 calls for guardrails on frontier AI models. Microsoft said hackers used automated AI tools such as Artex to find and break into unpatched Microsoft systems much faster than before, with the AI agent exploiting the NemesIIS flaw to run code on a server via a single crafted web request and accelerating discovery, exploitation and post-compromise activity. The framework reportedly automated parallel intrusions, deploying webshell backdoors across at least 80 servers and harvesting secret keys without a human initiating each individual step.
+What technology: The attacks targeted CVE-2026-142748, a code-injection vulnerability in Microsoft .NET Framework / IIS enabling remote code execution, patched by Microsoft on 8 December 2026. The Artex agentic AI offensive tool automated discovery and exploitation of internet-facing IIS/ASP.NET servers, deploying webshell backdoors using 23 publicly available proof-of-concept variants and reportedly bypassing firewalls and load balancers to harvest session encryption keys.
+Sources:
+- After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings — https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/
+- US government servers hacked in AI-driven attacks exploiting NemesIIS flaw — https://techgig.com/news/cybersecurity/us-government-servers-hacked-in-ai-driven-attacks-exploiting-nemesiis-flaw/136743100?utm_source=top_news&utm_medium=homepage
+
+### Omantel-led Salalah AI Data Centre (Oman, 2026-12-14)
+Organisation: Omantel
+Layer: Tech stack
+Type: Deployment
+Summary: Omantel is leading a consortium with OQ Alternative Energy (OQAE), an Omani sovereign fund and Radiant to develop a 150 MW AI data centre in Salalah, Oman. The first 50 MW phase is targeted to enter service in the first half of 2028, with total investment expected to exceed US$1.5 billion, and the project aligns with Oman’s Digital Triangle national initiative led by the Ministry of Transport, Communications and Information Technology (MTCIT).
+Why it matters: The facility is explicitly framed as a platform for sovereign computing and for developing models and agentic AI serving enterprise and government entities, leveraging Oman’s position as a subsea cable gateway linking Asia, Europe and Africa. Omantel’s CEO states the data centre will be used “as a platform to develop models and agentic AI for enterprise and government entities in Oman and across the region,” but the source does not specify any concrete autonomous tasks, decisions or coordination behaviour.
+What technology: The planned computing deployment will be based on NVIDIA Vera Rubin architecture and is designed to support AI training, inference, sovereign computing and other accelerated computing workloads.
+Sources:
+- Omantel Leads Consortium for an AI Data Centre Development in Oman — https://macaubusiness.com/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman/
+
+### ARPA-H ADVOCATE Agentic AI-Enabled Cardiovascular Care Transformation (United States, 2026-12-14)
+Organisation: Advanced Research Projects Agency for Health (ARPA-H)
+Layer: Service design & UX, Agent governance
+Type: Deployment
+Summary: ARPA-H’s ADVOCATE program selected the Oura Ring as its primary wearable to capture continuous physiological data between clinic visits for people living with heart failure. The data will feed a patient-facing AI intended to act as a digital member of the heart failure care team and help flag congestion before symptoms appear. A 12-month observational study, CONDUIT-HF, will enroll up to 400 patients with heart failure, led by Wake Forest University School of Medicine, while ADVOCATE also develops a supervisory system and a wearable-data standard for its agentic AI architecture.
+Why it matters: It is one of the first federal programs to pair a consumer wearable with an agentic AI care team member for chronic heart failure, aiming for a closed-loop, 24/7 monitoring and alerting model rather than episodic in-person care. The program is building a patient-facing AI that “could serve as a digital member of the heart failure care team” and, using Oura Ring data, “flag possible congestion before a clinical visit” without a clinician initiating each review, with ARPA-H describing the goal as “a closed loop of care for patients with serious illness.”
+What technology: The Oura Ring collects longitudinal signals including heart rate, heart rate variability, temperature trends and respiratory rate; ADVOCATE is developing a standard for sharing wearable data within an agentic AI architecture covering units of measurement, data-quality indicators and uncertainty estimates, plus a supervisory system to monitor AI safety and effectiveness.
+Sources:
+- Oura will be primary wearable partner for ARPA-H ADVOCATE heart failure care program — https://cardiovascularbusiness.com/topics/clinical/heart-failure/oura-will-be-primary-wearable-partner-arpa-h-advocate-heart-failure-care-program
 
 ### Digital Qazaqstan 2029 (Kazakhstan, 2026-12-14)
 Organisation: Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan
@@ -167,15 +298,17 @@ Sources:
 
 ### MOAI (South Korea, 2026-12-12)
 Organisation: South Korean government
-Layer: Service design & UX, Government workflows
-Type: Deployment
-Summary: A joint government-private sector AI service launching on 15 December 2026 that allows South Korean citizens to use domestically developed AI models free of charge through phone calls, text messages, KakaoTalk and television. It is designed to link public- and private-sector services to carry out real-world tasks such as KTX ticket booking, Government24 civil service tasks, mobile carrier consultations, and payments on users' behalf.
-Why it matters: It explicitly aims to develop agentic AI that goes beyond generative question-answering by autonomously executing cross-sector tasks like KTX bookings, Government24 civil service procedures, and payments, integrating public services previously off-limits to existing AI agents. The nationwide, free service is delivered through multiple everyday channels including phone, text, KakaoTalk and television, with a proposed “data dividend” to encourage public co-creation. The system is designed to autonomously carry out actual tasks such as KTX ticket booking via Korail, Government24 civil service tasks, mobile carrier consultations, and payments on users' behalf by linking public and private services that had been off-limits to existing AI agents, rather than simply responding to queries.
-What technology: Built on domestically developed AI models, the service is delivered through partner platforms including SK Telecom's A.Dot All, Kakao's Toktok Doctor and KT's Ieum Cube, accessible via phone calls, text messages, KakaoTalk and television. It integrates with the Government24 portal, Korail's KTX booking system and major mobile carrier customer centers, and is designed to match roughly 90% of the performance of overseas paid AI services.
+Layer: Service design & UX, Government workflows, Public finance, Agent governance
+Type: Deployment, Strategy
+Summary: South Korea’s government-backed “AI for All” initiative launched three domestic AI agents on 15 December 2026—SK Telecom’s A.ll (A.Dot All), KT’s eeumcube (Ieum Cube) and Kakao’s Dr.TalkTalk—to give citizens free, multi-channel access to AI that can carry out public-service and everyday tasks. The services are reachable by phone (1532-1000 and 100), SMS, apps, websites, TV and KakaoTalk, and the government is running a 16-day public trial through 30 December 2026 to assess accuracy, bias, safety and usefulness. The programme budgets about 250 billion won (≈USD 189 million) for 2027, with 170 billion won earmarked for computing, plans unlimited free access until at least 2030, and saw traffic disruptions and response errors at debut, while some specialized services may later be monetized.
+Why it matters: It bundles competing homegrown AI services into a single government-backed national access layer, deliberately reaching citizens through everyday channels rather than dedicated apps, and moves beyond question-answering by autonomously executing cross-sector tasks such as KTX bookings, Government24 certificate issuance, public-facility reservations and welfare-benefit applications. The nationwide free offering is paired with a proposed “data dividend” to encourage public co-creation and a multi-year budget commitment through 2030. The agents are designed to act on the user’s behalf, not merely answer questions: SK Telecom’s A.ll can place outbound calls from the user’s own number to book tables or make inquiries after the user approves the recipient and purpose; Kakao’s Dr.TalkTalk can book KTX tickets, edit Hangul documents, obtain certificates, reserve public facilities and proactively push benefit alerts; and KT’s eeumcube can identify eligible government benefits and guide users through applications.
+What technology: The agents run on domestic AI models—A.ll on SK Telecom’s A.X K2, Dr.TalkTalk on Kakao’s Kanana combined with LG AI Research’s EXAONE, and KT’s eeumcube linking specialized domain agents—delivered through phone, SMS, apps, web, TV and KakaoTalk, with integrations into KTX booking, Government24 certificate issuance, public-facility reservations and welfare systems. Persona AI’s GEN STATION platform also supplies RAG, multiple LLMs, MCP/A2A and workflow templates for some consortium services, and the government targets performance roughly matching 90% of overseas paid AI services.
 Sources:
 - “The More It Is Used, the Smarter It Gets”... President Lee Urges Use Ahead of MOAI Launch on the 15th — https://www.mk.co.kr/en/politics/12232707
 - President Lee: "'AI for All' Is Our Own AI... Let's Raise It Well Together" — https://www.asiae.co.kr/en/article/2026121220434407643
 - Lee Urges Koreans to Nurture 'AI for All' as Homegrown Service Launches — https://en.sedaily.com/politics/2026/12/12/lee-urges-koreans-to-nurture-ai-for-all-as-homegrown
+- Persona AI Joins Government’s “MOAI” Project to Supply Task-Executing AI Agents — https://www.mk.co.kr/en/business/12233953
+- Government-backed AI agents have bumpy first day as users experience service disruptions, errors — https://www.koreajoongangdaily.com/business/governmentbacked-ai-agents-have-bumpy-first-day-as-users-experience-service-disruptions-errors/13023489
 
 ### Integrated Trade Journey (United Arab Emirates, 2026-12-12)
 Organisation: Dubai Customs
@@ -621,6 +754,16 @@ Why it matters: The system embeds AI directly within operational workflows at th
 What technology: Built on SAP Business Technology Platform with generative AI capabilities, operating across unified finance, HR, tax and revenue systems consolidated from legacy infrastructure.
 Sources:
 - From Madrid to Canberra: building an AI-ready public sector — https://www.afr.com/technology/from-madrid-to-canberra-building-an-ai-ready-public-sector-20261208-p6151c
+
+### ZenShare UP document management and ZenIA AI module at APT Gorizia (Italy, 2026-12-07)
+Organisation: Azienda Provinciale Trasporti (APT) Gorizia S.p.A.
+Layer: Government workflows, Compliance & supervision
+Type: Deployment
+Summary: APT Gorizia is reorganising its protocol, filing and internal approval workflows using Interzen’s ZenShare UP document-management and BPM platform to comply with AgID guidelines and improve public transport service quality. The structured digital archive speeds up responses to citizens, municipalities and institutions and supports strategic service decisions; from 2028 the company plans to activate the ZenIA AI module to assist operators with document classification, search and process orchestration under human-in-the-loop governance.
+Why it matters: The project treats digitalisation and compliance not as a mere legal obligation but as an opportunity to redesign processes around the real document lifecycle, linking back-office efficiency to front-line public service and safety. It also plans to introduce governed AI assistance for process orchestration aligned with AgID guidance and the EU AI Act. The planned ZenIA module is designed to use governed AI, with human-in-the-loop oversight, to assist operators in the orchestration of processes (“orchestrazione dei processi”) alongside document classification and search, moving beyond simple automation to AI-supported workflow coordination.
+What technology: ZenShare UP by Interzen integrates protocol, certified email (PEC), secretariat mail, workflow/BPM modules and interoperability with internal systems and the TPL FVG consortium’s shared CRM; the future ZenIA AI module is built in and will operate under AgID and AI Act principles.
+Sources:
+- Trasporto pubblico e gestione documentale: così APT Gorizia trasforma la compliance in valore pubblico — https://www.forumpa.it/pa-digitale/trasporto-pubblico-e-gestione-documentale/
 
 ### Japan AI Labor Shortage Action Plan (Japan, 2026-12-07)
 Organisation: Council for Artificial Intelligence and Digital Transformation (AIDTC)
