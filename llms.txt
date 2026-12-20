@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1064 records as of 2026-12-18).
+newest first (1070 records as of 2026-12-20).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,70 @@ newest first (1064 records as of 2026-12-18).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### MCA 4U Agentic AI Portal (India, 2026-12-20)
+Organisation: Ministry of Corporate Affairs (MCA)
+Layer: Compliance & supervision, Government workflows
+Type: Deployment
+Summary: The Ministry of Corporate Affairs plans to deploy agentic AI in its upgraded MCA 4U portal to simplify corporate filings and enable proactive detection of non-compliance. This initiative represents a shift toward AI-driven monitoring in public sector corporate regulation.
+Why it matters: This marks a transition from reactive to proactive AI-driven monitoring in corporate regulation, using agentic systems to autonomously identify compliance issues rather than relying solely on periodic human reviews or whistleblower reports. The system is designed for 'proactive detection of non-compliance', enabling it to autonomously monitor filings and corporate activities to identify potential violations without requiring a human to initiate each specific inquiry or audit.
+What technology: LLM-based automation integrated into the upgraded MCA 4U portal infrastructure.
+Sources:
+- India's Ministry of Corporate Affairs to Introduce Agentic AI in MCA Portal — https://x.com/ankitkall/status/2134216916202045570
+
+### SMART (United States, 2026-12-19)
+Organisation: Federal Aviation Administration (FAA)
+Layer: Government workflows, Crisis response
+Type: Deployment
+Summary: The FAA has deployed an AI system called SMART nationwide since November 10 (following a September launch in the Washington area) that analyzes flight plans, weather data, airport capacities and airspace conditions to predict traffic flows and detect conflicts. The agency plans to expand the system to autonomously direct aircraft at high altitudes while limiting human controllers to oversight in 'exceptional cases', though this expansion is still in early stages without a fixed timeline.
+Why it matters: The system represents a shift from decision-support tools toward autonomous air traffic control, where AI would independently direct aircraft at cruising altitudes with humans intervening only in exceptional cases rather than managing routine operations. According to FAA deputy head Chris Wilbanks, the AI is planned to 'Flugzeuge in großen Höhen selbstständig dirigieren' (independently direct aircraft at high altitudes) while humans only control processes 'in Ausnahmefällen' (in exceptional cases), meaning the system would autonomously execute routing decisions and aircraft direction without human initiation of each individual command.
+What technology: The system analyzes flight plans, weather data, airport capacities and airspace status to predict traffic flow and detect conflicts; it was deployed in the Washington area from September and nationwide from November 10.
+Sources:
+- Künstliche Intelligenz: US-Luftfahrtbehörde will Aufgaben von Fluglotsen an KI übertragen — https://www.wiwo.de/politik/ausland/kuenstliche-intelligenz-us-luftfahrtbehoerde-will-aufgaben-von-fluglotsen-an-ki-uebertragen/100279132.html
+- EEUU quiere que la inteligencia artificial sustituya a los controladores aéreos — https://www.negocios.com/actualidad/eeuu-quiere-que-inteligencia-artificial-sustituya-controladores-aereos/20261219084124500142.html
+- Les États-Unis envisagent d'appliquer l'intelligence artificielle au contrôle du trafic aérien. — https://www.vietnam.vn/fr/my-xem-xet-ung-dung-tri-tue-nhan-tao-trong-dieu-hanh-khong-luu
+- US FAA Advances AI Tool for Air Traffic Control Amid Whistleblower Concerns — https://x.com/TheSlipperySlop/status/2134459615471636944
+
+### VISTA (United Arab Emirates, 2026-12-19)
+Organisation: Department of Municipalities and Transport (DMT), Abu Dhabi
+Layer: Government workflows, Compliance & supervision
+Type: Deployment
+Summary: VISTA is an AI-powered system being developed by Abu Dhabi’s Department of Municipalities and Transport for launch in early 2027 to monitor construction sites continuously via smart sensors and AI. It detects hazards, violations, and unsafe practices in real time—such as missing safety gear, overloaded cranes, and excessive noise—and issues immediate alerts to protect workers and the public while reducing environmental impact. The system integrates digital twins, BIM, and compliance records to predict hazards and improve regulatory oversight across the emirate.
+Why it matters: It is described as the first system of its kind in the Middle East to combine AI, IoT, and digital twin technologies for round-the-clock construction site monitoring and predictive hazard analysis. Its novel cross-project capability autonomously links on-site alerts with historical compliance records and digital twin locations to assess cascading impacts and prevent recurring violations across simultaneous developments. The system autonomously analyses sensor and environmental data to predict potential hazards before they escalate and issues immediate real-time alerts for risks such as dangerous proximity between workers and heavy equipment, without requiring human-initiated inspections. It also autonomously links detected violations to their locations on a digital twin and cross-references compliance records across multiple simultaneous projects to prevent recurrence.
+What technology: It relies on a network of smart sensors integrated with AI applications, the Internet of Things, and digital twin technologies, and is being developed as part of a broader Unified City Intelligence Platform that leverages geospatial information and BIM outputs.
+Sources:
+- Abu Dhabi deploys AI to detect 7 key risks at construction sites — https://gulfnews.com/uae/abu-dhabi/abu-dhabi-deploys-ai-to-detect-7-key-risks-at-construction-sites-1.500789472
+
+### Datanix-STP Pune Sovereign AI Infrastructure Programme (India, 2026-12-19)
+Organisation: Science & Technology Park, Pune (STP Pune)
+Layer: Tech stack, Government workflows
+Type: Deployment
+Summary: A partnership to build a distributed national network of sovereign, post-quantum-secure AI factories across India, connecting urban metros to rural districts through core training campuses, regional hubs, and edge nodes. The programme aims to deliver Indian-built AI compute capacity to tier-II and tier-III cities and rural communities, supporting startups, enterprises, and public services while keeping data within the country.
+Why it matters: Distributed sovereign AI infrastructure extending from metros to rural edge nodes with post-quantum cryptography, combined with autonomous governance of data centre operations via AI agents. The system deploys Decision Physics AI for the governance of autonomous data centre operations and AI agents, enabling autonomous management and orchestration of the infrastructure without human initiation of each operational step.
+What technology: Post-quantum cryptography based on internationally standardised algorithms, crypto-agility, zero-trust architecture, and Decision Physics AI governance layer for autonomous operations. Distributed architecture comprises core AI factories, regional hubs, and city/edge nodes.
+Sources:
+- Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI Infrastructure Across Urban and Rural India — https://markets.businessinsider.com/news-release/2026/12/19/3424775/0/en/datanix-and-science-technology-park-pune-sign-mou-for-sovereign-ai-infrastructure-across-urban-and-rural-india-ecpybc
+- Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI Infrastructure Across Urban and Rural India — https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/datanix-and-science-technology-park-pune-sign-mou-for-sovereign-ai-infrastructure-across-urban-and-rural-india/2494759
+
+### HUMAIN ONE Agentic AI-Quantum Integration (Saudi Arabia, 2026-12-19)
+Organisation: HUMAIN (Public Investment Fund of Saudi Arabia)
+Layer: Tech stack
+Type: Deployment
+Summary: HUMAIN signed an MoU with French quantum firm Pasqal to integrate quantum computing into HUMAIN Cloud and embed HUMAIN ONE—an agentic AI operating system—to coordinate heterogeneous computing resources. The collaboration targets enterprise users in financial services, oil and gas, and supply chains for optimisation and simulation workloads.
+Why it matters: It pairs a sovereign cloud platform with an agentic AI OS that autonomously orchestrates workloads across classical CPUs/GPUs and neutral-atom quantum processors (200 qubits), creating one of the first government-backed hybrid quantum-classical-agentic compute environments. HUMAIN ONE is described as an "agentic AI operating system for enterprises" that will be integrated to "coordinate work across CPUs, GPUs, and quantum processors", autonomously managing task allocation across heterogeneous compute resources without human-per-step initiation.
+What technology: HUMAIN ONE agentic AI OS integrated with Pasqal’s SA1 neutral-atom quantum processor (200 programmable qubits) and HUMAIN Cloud’s existing AI and high-performance computing services.
+Sources:
+- Saudi Arabia’s HUMAIN Plans Quantum Computing With Pasqal — https://tbreak.com/humain-pasqal-quantum-computing-cloud-saudi/
+
+### Doing Business AI Advisor ecosystem (United Arab Emirates, 2026-12-19)
+Organisation: Dubai Department of Economy and Tourism (DET) / Dubai Business Registration and Licensing Corporation (DBLC)
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: DET showcased AI-powered government services at GITEX GLOBAL 2026 featuring the Doing Business AI Advisor ecosystem. The suite includes AI agents that help investors and businesses navigate licensing and registration, a Consumer Complaints AI Agent that assists with issue classification and submission, and an AI Concierge for Visit Dubai that generates travel itineraries and recommendations through conversational interfaces.
+Why it matters: The initiative moves beyond conventional digital platforms by using AI agents that allow natural language requests and provide tailored guidance across multiple government entities. It represents a shift toward 'Agentic Government' where autonomous systems handle multi-step processes like complaint submission and itinerary refinement. The Consumer Complaints AI Agent is designed to 'help users submit complaints, classify issues and understand the next steps' without human initiation of each step. The Visit Dubai Concierge autonomously 'generate[s] recommendations and refine[s] itineraries as conversations develop' based on user interests and location.
+What technology: Conversational interfaces using AI agents and natural language processing, integrated with the Invest in Dubai (IID) platform and Visit Dubai digital platform.
+Sources:
+- Dubai DET unveils AI-powered business and travel services at GITEX GLOBAL 2026 — https://fastcompanyme.com/news/dubai-det-unveils-ai-powered-business-and-travel-services-at-gitex-global-2026/
 
 ### AI Public Policy Control System (Brazil, 2026-12-18)
 Organisation: Secretaria da Fazenda do Estado do Rio Grande do Sul (Sefaz/RS)
@@ -348,7 +412,7 @@ Sources:
 
 ### Artex agentic AI-driven intrusions exploiting NemesIIS (CVE-2026-142748) against US government servers (United States, 2026-12-14)
 Organisation: United States federal government agencies; CISA
-Layer: Cyber security, Tech stack, Agent governance
+Layer: Cyber security, Tech stack, Agent governance, Government workflows
 Type: Deployment, Strategy
 Summary: In December 2026, hackers used an AI agent/offensive tool called Artex to exploit a patched critical flaw nicknamed NemesIIS (CVE-2026-142748) in Microsoft Internet Information Services, breaching more than 80 U.S. federal, state and local agencies—and roughly 200 non-government victims—within about 13 hours. They deployed webshell backdoors on at least 80 servers and gained full system-level control on 31 of them, exposing personnel credentials, mailbox files, and public records for law enforcement and health services. Microsoft said the agentic tool accelerated discovery, exploitation and post-compromise activity far beyond manual methods.
 Why it matters: The campaign is one of the first documented large-scale uses of an autonomous AI agent against government infrastructure, with the Artex framework automating parallel discovery and exploitation of unpatched IIS systems using 23 publicly available proof-of-concept variants. It also triggered high-level policy reactions, including a U.S. federal cybersecurity review and G20 calls for guardrails on frontier AI models. Microsoft said hackers used automated AI tools such as Artex to find and break into unpatched Microsoft systems much faster than before, with the AI agent exploiting the NemesIIS flaw to run code on a server via a single crafted web request and accelerating discovery, exploitation and post-compromise activity. The framework reportedly automated parallel intrusions, deploying webshell backdoors across at least 80 servers and harvesting secret keys without a human initiating each individual step.
@@ -356,6 +420,7 @@ What technology: The attacks targeted CVE-2026-142748, a code-injection vulnerab
 Sources:
 - After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings — https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/
 - US government servers hacked in AI-driven attacks exploiting NemesIIS flaw — https://techgig.com/news/cybersecurity/us-government-servers-hacked-in-ai-driven-attacks-exploiting-nemesiis-flaw/136743100?utm_source=top_news&utm_medium=homepage
+- Etherscan Servers Hacked, AI-Hulud Worm Targets Developers, and Other Cybersecurity Events — https://forklog.com/en/etherscan-servers-hacked-ai-hulud-worm-targets-developers-and-other-cybersecurity-events/
 
 ### Omantel-led Salalah AI Data Centre (Oman, 2026-12-14)
 Organisation: Omantel
@@ -1931,6 +1996,7 @@ What technology: The service uses a consortium architecture where SK Telecom, KT
 Sources:
 - NIPA to launch public AI chatbot in December, plan KTX booking integration — https://biz.chosun.com/en/en-it/2026/11/26/QD5RWSJERZFV5NJBD2TYYOYYDU/
 - Everyone's AI launch nears, infrastructure stability a variable for 10 million users — https://www.digitaltoday.co.kr/en/view/136953/everyones-ai-launch-nears-infrastructure-stability-variable-10-million-users
+- EXPLAINED: What is South Korea's 'AI for all' initiative? How will it have an effect? — https://www.wionews.com/world/explained-what-is-south-korea-s-ai-for-all-initiative-how-will-it-have-an-effect-1797691488996
 - South Korea's Nationwide AI Assistant 'Everyone's AI' Launch a Week Away: Security and Access Credentials Are the Key Hurdles — https://finance.biggo.com/news/a9e93680-6234-481b-bb84-231307b8e68f
 - Meta's Muse Lands in South Korea as Government's 'Everyone's AI' Launches on the 15th, Igniting AI Assistant Race — https://finance.biggo.com/news/e987ff05-9e77-49f2-bc1e-b29875431c64
 
