@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1070 records as of 2026-12-20).
+newest first (1076 records as of 2026-12-21).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,67 @@ newest first (1070 records as of 2026-12-20).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Agentic AI Security Monitoring Platform (South Korea, Luxembourg, 2026-12-21)
+Organisation: Ministry of SMEs and Startups
+Layer: Cyber security, Government workflows
+Type: Deployment
+Summary: Naru Security is developing a security monitoring platform using agentic AI to autonomously detect, analyze, isolate and recover from cyberthreats. Funded with 7.45 billion won over four years under South Korea's Global TIPS program, the platform targets threat detection and autonomous isolation within three seconds with 98% precision. The company is conducting proof-of-concept projects for Luxembourg government agencies as part of its European expansion.
+Why it matters: The platform shifts from conventional human-analyzed threat response to fully autonomous AI-driven defense capable of handling the entire security lifecycle from detection to recovery without human intervention for routine threats, while maintaining human oversight for high-risk actions. The AI autonomously handles the entire process from detecting and analyzing cyberthreats to isolation and recovery, automatically isolating routine threats while requiring human approval only for high-risk actions affecting critical systems. It processes both threat detection and autonomous isolation in an average of three seconds or less each.
+What technology: Built using agentic AI trained on 15+ years of incident response data and specialist threat analysis expertise, with on-premises deployment to comply with EU privacy and cybersecurity regulations. The platform will integrate with existing network detection and response (NDR) solutions.
+Sources:
+- Naru Security wins Global TIPS support to develop AI security platform — https://biz.chosun.com/en/en-it/2026/12/21/RQ6J7WRTFNFMREECSZGYKSIDXI/
+
+### AI Product and Service Verification for LG Multi V i Commercial Air Conditioners (South Korea, 2026-12-21)
+Organisation: Ministry of Science and ICT
+Layer: Public procurement, Tech stack
+Type: Deployment
+Summary: The South Korean Ministry of Science and ICT granted AI Product and Service Verification to 22 models of LG's Multi V i commercial air conditioner, confirming that the embedded AI engine autonomously learns from operational data and controls heating and cooling. Certified products are eligible for preferential treatment, such as bonus points, in public procurement under relevant contracting regulations.
+Why it matters: The government verification specifically examines whether AI learns and makes independent judgments that translate into direct operational control of the product, making certification a competitive factor in the public procurement market. The AI engine autonomously collects and learns from on-site temperature and operating data to predict set-point reach times, select optimal operating modes, switch to power-saving operation, raise cooling output when temperature drops slowly, coordinate multiple indoor units for uniform temperatures, diagnose device conditions in real time, and alert users to abnormal operation without a human initiating each control step.
+What technology: Uses LG's in-house DQ1 (LG8111) AI chip and includes features such as AI Smart Care, AI Indoor Space Care, AI Energy Custom Control, AI Smart Diagnosis, and AI Waste Alert.
+Sources:
+- South Korea's LG Electronics Wins Government AI Certification for 22 Commercial System Air Conditioner Models — https://finance.biggo.com/news/85ce860e-4bf4-4808-b864-5698d1ba4547
+
+### EtihadWE Agentic AI Services Pilot (United Arab Emirates, 2026-12-20)
+Organisation: Etihad Water and Electricity (EtihadWE)
+Layer: Service design & UX, Government workflows, Agent governance
+Type: Deployment, Strategy
+Summary: Etihad Water and Electricity (EtihadWE) has piloted ten services powered by Agentic AI, integrated with Mira, the UAE Government Concierge Agent. The initiative aims to offer 20 services through the platform when it fully launches in March 2027, as part of the Zero Bureaucracy Programme. The services are designed to eliminate repetitive steps by linking digital systems across 12 federal and local entities.
+Why it matters: The pilot represents one of the first integrations with Mira, the national concierge agent, specifically targeting utility services. It demonstrates cross-government data sharing and system integration to create seamless customer journeys without repeated inputs across multiple agencies. The system operates through Mira, the "UAE Government Concierge Agent," which autonomously coordinates across 12 federal and local entities to "link their digital systems and share data so that customers do not have to repeat the same steps," executing cross-government service delivery without requiring users to initiate each step with individual agencies.
+What technology: Integration with the Mira (UAE Government Concierge Agent) platform utilizing Agentic AI to link digital systems across multiple government entities. The specific AI models or technical architecture are not detailed in the source.
+Sources:
+- Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI — https://www.zawya.com/en/press-release/companies-news/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai-3085223
+- SCC bets on the Middle East for its next chapter of growth — https://www.intelligentcio.com/me/2026/12/20/scc-bets-on-the-middle-east-for-its-next-chapter-of-growth/
+
+### MCA Agentic AI Corporate Compliance and Registration System (India, 2026-12-20)
+Organisation: Ministry of Corporate Affairs (MCA), India
+Layer: Compliance & supervision, Government workflows
+Type: Deployment
+Summary: The Ministry plans to deploy AI-enabled analytics to scrutinise company filings and establish a diagnostic 'Info-Lab' to assess corporate risks by integrating MCA datasets with cross-government data and open-source intelligence. It is also developing MCA4U, a next-generation filing platform using frontier AI to reduce compliance burden, alongside agentic AI for automating name reservations and company incorporations.
+Why it matters: The initiative marks a shift from reactive enforcement to proactive, data-driven supervision using cross-government data fusion, and explicitly deploys agentic AI for autonomous processing of corporate registrations rather than just analytical monitoring. The system will deploy 'agentic AI for name reservation and incorporation of companies and limited liability partnerships (LLPs)' to autonomously handle registration workflows, making corporate registrations 'faster and more predictable' without requiring manual initiation for each application.
+What technology: Uses AI-enabled analytics for straight-through processing of filings, integrates MCA datasets with cross-government and open-source intelligence, builds upon the existing MCA21 rule-based risk profiling system, and employs frontier AI for the MCA4U platform.
+Sources:
+- MCA to use AI to scan company filings and assess corporate risks — https://www.awazthevoice.in/-news/mca-to-use-ai-to-scan-company-filings-and-assess-corporate-risks-72820.html
+
+### Busan AI Use Best Practices Competition (South Korea, 2026-12-20)
+Organisation: Busan Metropolitan City
+Layer: Government workflows, People & culture
+Type: Deployment
+Summary: Busan held a competition for civil servants to develop their own AI work programs using 'vibe coding,' where employees use natural language to instruct generative AI to build applications. The initiative produced 62 employee-developed solutions, with four winners selected including systems for electric train fault analysis, automated electronic approval workflows, administrative messaging with automated minute-taking, and comprehensive IT project management. The city plans to share these projects organization-wide to spread employee-led administrative innovation.
+Why it matters: Civil servants with firsthand work knowledge are developing production AI tools themselves through 'vibe coding' rather than relying on IT departments or off-the-shelf products. The approach treats frontline employees as innovation drivers who autonomously identify problems and build solutions using natural language programming. The winning systems execute complex multi-step workflows without human initiation of each step: 'onNara.sAIde' automates searches, summaries, comparative analyses, bulk collection of attachments, scheduling and document drafting; 'OnTalk Plus' automates collection of messages, writing meeting minutes, legal reviews, report generation and personal data anonymization; the IT project platform automatically determines whether projects require preliminary procedures and supports the entire lifecycle from planning to operation including scheduling and document verification.
+What technology: Employees used 'vibe coding' to communicate with generative AI in natural language to develop the programs. The systems run on local work computers to prevent administrative data leakage, with AI processing performed on-premises.
+Sources:
+- Civil Servants Build AI Programs, Transforming Busan Administration — https://www.kmib.co.kr/en/article/20261220501294
+
+### AI High-Altitude Air Traffic Control (Control by Exception) (United States, 2026-12-20)
+Organisation: US Federal Aviation Administration (FAA)
+Layer: Government workflows
+Type: Deployment
+Summary: The FAA is reportedly developing a 'control by exception' system where AI would autonomously direct high-altitude aircraft, with human controllers intervening only when necessary. This represents a shift from the current AI-assisted SMART system, which merely provides recommendations for human assessment. The initiative remains at an early stage with no confirmed implementation timetable, amid safety concerns and congressional scrutiny.
+Why it matters: The approach would grant AI operational decision-making authority over aircraft routing rather than limiting it to decision-support, marking a transition from human-in-the-loop to human-on-the-loop supervision for high-altitude airspace management. Under the proposed 'control by exception' model, the AI would autonomously direct high-altitude aircraft and assume operational responsibility for routing decisions, with human supervisors intervening only when necessary rather than approving each individual directive.
+What technology: The proposal builds upon the existing SMART (Strategic Management of Airspace, Routes and Trajectories) system which integrates 200 data streams covering flight movements, weather and staffing, though specific technical architecture for the autonomous control layer remains unspecified.
+Sources:
+- US FAA Officials Want AI to Direct Planes at High Altitudes With Humans Stepping In Only When Needed — https://www.techtimes.co.uk/faa-ai-high-altitude-aircraft-control-1811308
 
 ### MCA 4U Agentic AI Portal (India, 2026-12-20)
 Organisation: Ministry of Corporate Affairs (MCA)
@@ -34,6 +95,7 @@ Sources:
 - EEUU quiere que la inteligencia artificial sustituya a los controladores aéreos — https://www.negocios.com/actualidad/eeuu-quiere-que-inteligencia-artificial-sustituya-controladores-aereos/20261219084124500142.html
 - Les États-Unis envisagent d'appliquer l'intelligence artificielle au contrôle du trafic aérien. — https://www.vietnam.vn/fr/my-xem-xet-ung-dung-tri-tue-nhan-tao-trong-dieu-hanh-khong-luu
 - US FAA Advances AI Tool for Air Traffic Control Amid Whistleblower Concerns — https://x.com/TheSlipperySlop/status/2134459615471636944
+- KI soll noch mehr Aufgaben von Lots:innen übernehmen: Spielt die US-Luftfahrtbehörde mit Menschenleben? — https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414/
 
 ### VISTA (United Arab Emirates, 2026-12-19)
 Organisation: Department of Municipalities and Transport (DMT), Abu Dhabi
@@ -3566,6 +3628,7 @@ Why it matters: Positions the AI as a conversational digital twin that autonomou
 What technology: Conversational AI interface integrated with enterprise ERP systems (financial, HR, asset management, student systems); delivered via SaaS+ cloud model; includes 'target' companion tool for citizen/student-facing interactions.
 Sources:
 - TechnologyOne (ASX:TNE) builds its growth plan around SaaS+, agentic AI and the UK — https://kalkinemedia.com/au/stocks/technology/technologyone-asxtne-builds-its-growth-plan-around-saas-agentic-ai-and-the-uk
+- Cape York councils embrace TechnologyOne solutions — https://insidelocalgovernment.com.au/cape-york-councils-embrace-technologyone-solutions/
 
 ### Elixium (United States, 2026-11-04)
 Organisation: U.S. Government agencies
