@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1076 records as of 2026-12-21).
+newest first (1082 records as of 2026-12-22).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,66 @@ newest first (1076 records as of 2026-12-21).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### AI Agent Ticketing Guidelines (South Korea, 2026-12-22)
+Organisation: Ministry of Science and ICT
+Layer: Agent governance
+Type: Regulation
+Summary: The South Korean government is developing guidelines to regulate AI agents that automate concert and train ticket bookings, addressing concerns about unfair advantages over manual buyers and gaps in existing anti-scalping laws. The Ministry of Science and ICT is collaborating with developers and platform operators to establish standards for user authorization, liability, and fair competition while avoiding premature uniform regulations.
+Why it matters: The situation presents a novel regulatory gap where AI agents capable of interpreting natural language to autonomously navigate ticketing websites raise distinct fairness concerns from simpler macro automation, prompting authorities to create new governance frameworks rather than relying solely on existing prohibitions against improper ticket purchases. The AI agents "interpret user instructions and navigate websites to complete bookings," allowing users to specify show details and preferred seats while the agent autonomously executes the multi-step purchase process without human intervention at each step, unlike macros that merely repeat preset actions.
+What technology: The systems include AI agents like Pickle (developed in Silicon Valley) and those used on local platforms such as NOL Ticket, which utilize interpretation capabilities to interact with website interfaces; Korea Railroad Corp. has blocked automated access but plans to open an official ticketing API through a partnership with three Korean consortia under the government-backed "AI for all" initiative.
+Sources:
+- As AI agents book concert tickets, questions of fairness emerge — https://www.koreatimes.co.kr/lifestyle/others/20261222/as-ai-agents-book-concert-tickets-questions-of-fairness-emerge
+
+### AI Agent Youth Protection and Age Verification Review (South Korea, 2026-12-22)
+Organisation: Broadcasting and Media Communications Commission
+Layer: Agent governance, Data & privacy
+Type: Regulation
+Summary: The South Korean government is reviewing regulatory options to protect minors using AI agents capable of autonomous real-world actions, such as the service Pickle. The Broadcasting and Media Communications Commission is examining age verification methods to address gaps where minors can bypass current restrictions by entering false birth dates, exposing them to risks including unauthorized payments, harmful content, and misuse for pranks or harassment.
+Why it matters: The review addresses a regulatory vacuum where AI agents that autonomously execute tasks (unlike conventional chatbots) lack specific youth protection laws or mandatory age verification standards in South Korea. The government is specifically weighing how to mandate verification without forcing excessive collection of personal linked information (CI) or infringing on corporate autonomy. Pickle can "carry out actions such as making reservations and payments on users' behalf" and "perform real-world actions, such as making phone calls on users' behalf", autonomously executing tasks that turn user decisions into physical world outcomes without human initiation of each step.
+What technology: The review concerns AI agent services accessible via smartphone applications that integrate with payment systems and telephony services to execute autonomous tasks, though specific technical architectures are not detailed.
+Sources:
+- AI Assistant 'Picle' Leaves a 'Gap' in Youth Protections... Government Weighs Response Amid Regulatory Void — https://www.asiae.co.kr/en/article/2026122209510634649
+
+### Kimchi Software Factory for Public Sector (South Korea, 2026-12-22)
+Organisation: KT (Korea Telecom)
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: Cast AI and KT have formed a strategic partnership to integrate Cast AI's 'Kimchi Software Factory'—an AI agent platform for autonomous software development—with KT's domestic 'Token Factory' inference infrastructure. The collaboration targets financial institutions and public sector agencies that face restrictions on transferring source code overseas, enabling them to use AI coding tools with data processing kept within South Korea.
+Why it matters: The integration pairs autonomous software development agents with sovereign domestic inference infrastructure, specifically addressing data residency requirements for regulated industries by ensuring source code never leaves national borders while agents autonomously handle the full development lifecycle. The system supports AI agents that 'carry out the entire software development process, from planning and coding to code review, testing, deployment and monitoring' and can 'keep working after the developer shuts down the computer' in an isolated cloud environment, operating autonomously within set security policies.
+What technology: The platform features 'Kimchi Coding' (with a separate evaluation model for code verification), 'Kimchi Auto' (automatic selection from 50+ AI models for cost/performance optimization), and 'Kimchi Remote Workspace' (isolated cloud environment for agents). It integrates with KT's Token Factory for domestic inference processing at KT data centers in South Korea.
+Sources:
+- Cast AI to Pursue Integration With KT's 'Token Factory'... Targeting Finance and Public Sector — https://en.fnnews.com/news/202612220918163795
+
+### UAE Public Service AI Agents (United Arab Emirates, 2026-12-21)
+Organisation: United Arab Emirates government (Abu Dhabi)
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: The UAE has unveiled dozens of AI agents to automate public services and simplify administrative procedures for residents, eliminating forms and queues. Abu Dhabi plans to invest approximately €3 billion in digital transformation between 2025 and 2027, including a partnership with OpenAI to adapt laws and regulations to these technologies.
+Why it matters: The UAE was the first country to appoint an AI minister in 2017. The initiative moves beyond reactive chatbots to proactive agents that anticipate citizen needs and initiate service delivery before residents request assistance. The AI agents are designed to "agissent avant même que les habitants ne sollicitent les services publics" (act before residents even request public services), autonomously initiating administrative procedures and service delivery based on predictive triggers rather than waiting for citizen requests.
+What technology: Partnership with OpenAI signed in November to adapt regulatory frameworks. The deployment was unveiled at Gitex Dubai in December, featuring dozens of distinct agents for different public services.
+Sources:
+- Comment les Emirats arabes unis déploient l’IA dans les services publics — https://www.lopinion.fr/economie/comment-les-emirats-arabes-unis-deploient-lia-dans-les-services-publics
+
+### Hessian Grant Administration Multi-Agent System (Germany, 2026-12-21)
+Organisation: Hessian Competence Center
+Layer: Government workflows, Compliance & supervision
+Type: Deployment
+Summary: A system of multiple AI agents developed by the Hessian Competence Center that autonomously checks grant usage proofs against applicable funding guidelines. The prototype aims to relieve administrative burden while ensuring the proper use of public funds and compliance with subsidy regulations.
+Why it matters: Deploys multiple AI agents to automate complex compliance verification in grant administration, enabling autonomous validation of financial documentation against legal funding criteria rather than simple rule-based automation. The system consists of multiple AI agents that autonomously verify usage proofs against funding guidelines ('prüft Verwendungsnachweise anhand geltender Förderrichtlinien') without human initiation of each individual check, performing autonomous compliance validation and cross-referencing against regulatory criteria.
+What technology: Multi-agent architecture developed during the SAP Hackathon 'Business meets AI – Public Sector & Utilities Edition', designed to integrate with existing administrative processes and verify documentation against funding rules.
+Sources:
+- KI in Verwaltung, Energiewirtschaft und Gesundheitswesen: Warum schneller allein nichts besser macht — https://news.sap.com/germany/2026/12/ki-verwaltung-energiewirtschaft-und-gesundheitswesen/
+
+### DARPA Supply Chain Network Intelligence Platform (United States, 2026-12-21)
+Organisation: Defense Advanced Research Projects Agency (DARPA)
+Layer: Government workflows, Crisis response, Public procurement
+Type: Deployment
+Summary: DARPA awarded Altana a $5 million contract to deploy its AI-powered Network Intelligence platform to map the Pentagon’s complex global supply chain down to sub-tier contractor levels. The system identifies single points of failure, traces dependencies on foreign adversaries, and simulates disruption scenarios to enable proactive risk mitigation for critical industries including drones, semiconductors and critical minerals.
+Why it matters: Unlike static one-off studies, the platform provides a dynamic, queryable picture of supply chain networks that analysts can interact with using plain language. It uses AI agents to autonomously identify relevant global networks and generate evidence packages for decision-making. The AI agents autonomously determine which part of the global supply chain is relevant to specific mission questions, decide where to look for signals in bulk data ingestion including documents and briefs, and can ask far more questions of the data than human analysts could on their own without requiring human initiation of each analytical step.
+What technology: Built on Altana’s Supply Chain Graph mapping facility-to-facility global movements; uses a mix of frontier large language models and traditional classification/search systems to process billions of shipment records, ownership records and known risks.
+Sources:
+- DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI — https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/
 
 ### Agentic AI Security Monitoring Platform (South Korea, Luxembourg, 2026-12-21)
 Organisation: Ministry of SMEs and Startups
@@ -42,6 +102,7 @@ What technology: Integration with the Mira (UAE Government Concierge Agent) plat
 Sources:
 - Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI — https://www.zawya.com/en/press-release/companies-news/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai-3085223
 - SCC bets on the Middle East for its next chapter of growth — https://www.intelligentcio.com/me/2026/12/20/scc-bets-on-the-middle-east-for-its-next-chapter-of-growth/
+- Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI — https://intlbm.com/2026/12/21/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai/
 
 ### MCA Agentic AI Corporate Compliance and Registration System (India, 2026-12-20)
 Organisation: Ministry of Corporate Affairs (MCA), India
@@ -1838,6 +1899,7 @@ Why it matters: It autonomously translates unstructured threat intelligence arti
 What technology: Multi-agent architecture orchestrated via playbooks inside the Microsoft Defender portal; agents include Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization; evaluated in Microsoft’s internal enterprise simulation environment using both Microsoft Defender Activity Profiles and third-party Wiz Research articles as inputs.
 Sources:
 - Defending against ARTEX with Microsoft Perception — https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
+- Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX — https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/
 
 ### AI vulnerability agents in US federal systems (United States, 2026-11-28)
 Organisation: United States federal government
