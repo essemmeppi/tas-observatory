@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1088 records as of 2026-12-22).
+newest first (1096 records as of 2026-12-23).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,86 @@ newest first (1088 records as of 2026-12-22).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Strategic Healthcare Technology Development Program (South Korea, 2026-12-23)
+Organisation: Ministry of Health and Welfare
+Layer: Government workflows, Service design & UX
+Type: Strategy
+Summary: The South Korean Ministry of Health and Welfare has selected 30 promising healthcare technologies for strategic development and commercialization support, including autonomous surgical robots and AI-powered hospital information systems. The initiative allocates 2.53 trillion won ($1.89 billion) in 2027 R&D funding across four categories: market creation, technological leadership, healthcare setting challenges, and major healthcare challenges.
+Why it matters: The program specifically targets autonomous surgical robots capable of recognizing surgical environments and performing complex procedures without constant human initiation, alongside AI-based hospital information systems employing multiple AI agents to autonomously streamline clinical and administrative workflows. Autonomous surgical robots 'draw on clinical expertise and surgical data to recognize surgical environments and perform or assist in complex procedures' without requiring human initiation of each step. AI-based hospital information systems 'integrate medical data with multiple AI agents to streamline clinical care, nursing and administrative operations' autonomously to reduce documentation burden.
+What technology: Autonomous surgical and ultra-precision medical robots utilizing clinical expertise and surgical data for environmental recognition; AI-based hospital information systems integrating medical data with multiple AI agents for workflow orchestration.
+Sources:
+- Korea targets 30 healthcare technologies for development, from autonomous surgical robots to AI — https://www.koreabiomed.com/news/articleView.html?idxno=34301
+
+### Cesce Agentic AI Systems and Governance Office (Spain, 2026-12-23)
+Organisation: Compañía Española de Seguros de Crédito a la Exportación (Cesce)
+Layer: Government workflows, Agent governance, Cyber security
+Type: Strategy, Deployment
+Summary: Cesce has established an AI Centre of Excellence and an AI Governance Office to coordinate secure AI innovation and prevent shadow AI. The entity is developing agentic systems that execute programmatic tasks under strict supervision while providing employees with private, governed environments for AI use backed by technical data leak controls.
+Why it matters: A 'foundations-first' approach that prioritizes governance structures (Centro de Excelencia and Oficina de Gobierno de IA) before widespread AI deployment, contrasting with rushed adoption trends. This includes specific development of agentic systems for autonomous task execution within strict supervisory frameworks in the export credit insurance sector. The source reports that Cesce is advancing in the development of 'sistemas agénticos que ejecutan tareas programáticas bajo una supervisión estricta' (agentic systems that execute programmatic tasks under strict supervision), indicating these systems autonomously carry out programmed tasks without requiring human initiation of each step.
+What technology: Progressive cloud migration architecture, private governed environments for employee AI access, and technical controls for preventing information leaks. Specific models or platforms are not disclosed.
+Sources:
+- "Hemos empezado la IA por los cimientos", Enrique Cervantes (Cesce) — https://www.ituser.es/it-television/2026/12/hemos-empezado-la-ia-por-los-cimientos-enrique-cervantes-cesce
+
+### Defensive AI Cybersecurity Pilot (Switzerland, 2026-12-23)
+Organisation: Canton of Ticino (Centro sistemi informativi - CSI)
+Layer: Cyber security, Tech stack
+Type: Deployment
+Summary: The Canton of Ticino is developing a defensive AI system to protect government infrastructure and citizen data from cyberattacks, particularly those employing AI agents. The system uses behavioral analysis to detect anomalies—such as unusual data exfiltration patterns—and could autonomously block suspicious operations. The initiative responds to a sharp rise in reported attacks against critical infrastructure and public administration.
+Why it matters: The system moves beyond traditional signature-based detection by learning normal organizational workflows to identify suspicious chains of operations that might appear benign individually, enabling real-time autonomous intervention before human analysts can respond. The system can autonomously recognize anomalous behavior patterns—such as an authorized user transferring thousands of taxpayer records externally during nighttime—and, if authorized, "interrompere l'operazione" (interrupt the operation) without requiring human initiation of each blocking action, similar to the cited French case where the system was authorized to intervene autonomously before the intrusion spread.
+What technology: Internal prototypes developed by the Centro sistemi informativi (CSI) with supporting infrastructure planned to be operational by end of 2025; the system establishes baselines of normal organizational activity to detect deviations indicating credential misuse or data exfiltration.
+Sources:
+- Attacchi informatici, il Ticino è pronto? Caroni e Cotti chiedono al Governo risposte sull’IA — https://www.ticinolibero.ch/news/politica/1970199/attacchi-informatici-il-ticino-e-pronto-caroni-e-cotti-chiedono-al-governo-risposte-sull-ia
+
+### UBIX Platform Public Sector Partnership (United States, 2026-12-23)
+Organisation: U.S. Federal, State and Local Government agencies (via Carahsoft)
+Layer: Government workflows, Compliance & supervision
+Type: Deployment
+Summary: UBIX Labs and Carahsoft partnered to make the UBIX no-code AI platform available to U.S. public sector agencies through federal procurement vehicles including NASA SEWP V, TIPS and OMNIA Partners. The platform unifies data from existing systems and applies predictive machine learning, generative AI and agentic AI to identify operational anomalies such as financial leakage, duplicate payments and compliance risks, enabling non-technical staff to perform advanced analytics.
+Why it matters: The partnership delivers a governed, self-service data intelligence layer through established government procurement channels, allowing mission-critical personnel without data science expertise to build and deploy AI applications. It explicitly targets proactive operational decision-making and waste reduction across fragmented legacy systems. The source states the platform uses "agentic AI" to help agencies move from "reactive decision-making to predictive intelligence and proactive execution," and by applying agentic AI to operational data it "helps identify financial leakage, duplicate payments, procurement irregularities, payroll anomalies and compliance risks."
+What technology: UBIX is a no-code, cloud-based platform that connects existing systems and external data sources, integrating predictive machine learning, generative AI and agentic AI. It is being made available to government users via Carahsoft’s reseller partners and contract vehicles such as NASA SEWP V, TIPS and OMNIA Partners.
+Sources:
+- UBIX and Carahsoft Partner to Deliver a Governed, Self-Service Data Intelligence Layer to the Public Sector — https://aithority.com/machine-learning/ubix-and-carahsoft-partner-to-deliver-a-governed-self-service-data-intelligence-layer-to-the-public-sector/
+
+### Kuwait University Gemini Enterprise Deployment (Kuwait, 2026-12-23)
+Organisation: Kuwait University
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: Kuwait University is deploying Gemini Enterprise across the institution to modernize its digital infrastructure and academic operations. The program equips faculty, staff and students with AI agents capable of reasoning and orchestrating complex workflows to reduce administrative burdens and redirect focus toward teaching, mentorship and research. The deployment includes cloud-based infrastructure with BigQuery analytics and Cloud GPUs alongside frontier Gemini models.
+Why it matters: The initiative moves beyond basic chatbots to agentic AI that can execute multi-step tasks with enterprise-grade human-in-the-loop safeguards, representing Level 4 curriculum integration under the university’s GenAI governance framework. It establishes a scalable research cloud to replace legacy capital-intensive infrastructure while embedding responsible AI use into academic administration and coursework. The system deploys "AI agents capable of reasoning, orchestrating complex workflows, and executing multi-step tasks" to "handle routine administrative workflows" without requiring human initiation of each step, while maintaining "enterprise-grade human-in-the-loop safeguards" for oversight.
+What technology: Built on Google Cloud infrastructure using Gemini Enterprise, BigQuery for petabyte-scale analytics, Cloud GPUs and frontier Gemini models. The architecture features secure-by-design infrastructure with enterprise-grade controls for authentication, observability and compliance with local regulatory requirements.
+Sources:
+- Kuwait University Modernizes Academic and Research Infrastructure with Google Cloud and Gemini Enterprise — https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise
+
+### AI Agricultural Machinery Deployment (10th Basic Plan for Agricultural Mechanization) (South Korea, 2026-12-23)
+Organisation: Ministry of Agriculture, Food and Rural Affairs
+Layer: Government workflows, Tech stack
+Type: Deployment, Strategy
+Summary: South Korea will deploy 6,000 intelligent agricultural machines equipped with AI by 2031 to address rural labor shortages and an aging population. The plan subsidizes 70% of purchase costs for agricultural corporations and establishes machinery sharing centers, targeting Level 3 (self-planning routes, self-driving) and Level 4 (active danger response) autonomous technologies.
+Why it matters: The plan explicitly targets Level 3 and Level 4 autonomous agricultural machinery that can plan work routes and drive themselves, representing a shift from traditional mechanization to agentic systems in agriculture. It combines deployment with a sharing economy model to lower barriers for small farms. Level 3 agricultural machines plan their own work routes, drive themselves, control attached implements and issue hazard alerts, while Level 4 technology responds actively to dangerous situations without requiring human initiation of each step.
+What technology: Level 3 autonomous technology (route planning, self-driving, implement control, hazard alerts) and Level 4 technology (active danger response). The plan also establishes data standards for agricultural machinery and farm work, and includes unmanned production models for specific crops.
+Sources:
+- South Korea to Deploy 6,000 AI Agricultural Machines by 2031, Subsidizing 70% of Purchase Cost — https://finance.biggo.com/news/98b7d2ca-270c-4bd3-85ac-e9a71c490107
+
+### Physical AI Life-Saving Service (South Korea, 2026-12-23)
+Organisation: Ministry of Science and ICT
+Layer: Crisis response, Tech stack
+Type: Deployment
+Summary: An AI-powered river rescue system that uses sound sensors and CCTV on bridge piers to detect screams, splashes or impact noises in real time. A server running on a local neural processing unit determines if an accident has occurred and its location, then automatically dispatches a drone to drop a life ring and illuminate the site for rescuers. The system is entering live testing at Banpo Bridge on Seoul's Han River with ₩3 billion in state funding.
+Why it matters: It represents one of the first commercial viability tests of a South Korean-made NPU—Rebellions' ATOM-MAX—in disaster and safety settings, integrating autonomous audio-visual detection with immediate physical response via drone. The system autonomously determines "whether an accident has occurred and where" by processing sensor and video data on-site, then triggers the drone to "take off automatically, drop a life ring at the accident site and shine a light" without human initiation of each step, before the drone "returns to the station on its own."
+What technology: Built on Rebellions' ATOM-MAX NPU for large-scale AI inference at the edge; combines real-time sound sensors from Cranberry with CCTV footage from JD1; integrates Preneu drones for physical delivery.
+Sources:
+- South Korea Deploys AI That Hears Screams and Drones That Drop Life Rings in Han River Rescue System, Backed by ₩3 Billion in State Funding — https://finance.biggo.com/news/1582b3d0-2610-494a-a4e2-bbcf03ae7042
+
+### Agentic AI Security Architecture Advisory (Global, 2026-12-23)
+Organisation: Google
+Layer: Cyber security, Agent governance
+Type: Strategy
+Summary: Google has urged public sector organizations to build security into autonomous AI agent deployments from the outset, citing research showing only 12% have successfully deployed autonomous threat detection and response systems. The company warns of an 88% readiness gap as attackers begin using autonomous agents to identify weaknesses and launch exploits without direct human involvement.
+Why it matters: The advisory introduces an 'agentic security architecture' approach that relies on continuous monitoring, automated discovery of exposures and closed-loop remediation to fix weaknesses at machine speed. This represents a strategic shift from periodic security reviews to real-time automated defense mechanisms capable of matching autonomous attack cycles. The article reports that threat actors are using 'autonomous agents to discover vulnerabilities and carry out exploits with no human in the loop.' For defense, Google proposes systems with 'continuous monitoring, automated discovery of exposures and closed-loop remediation that fixes weaknesses at roughly the same pace as detection' without requiring manual review or slower escalation paths.
+What technology: Google Threat Intelligence Group data, hybrid and multi-cloud environment monitoring, and Google's defense portfolio combining infrastructure security, automated threat hunting and frontline threat intelligence.
+Sources:
+- Google urges public sector to secure AI agents early — https://securitybrief.co.nz/story/google-urges-public-sector-to-secure-ai-agents-early
 
 ### AI-agent-driven cyberattacks on U.S. state unemployment systems (United States, 2026-12-22)
 Organisation: Multiple U.S. state governments
@@ -470,10 +550,11 @@ Sources:
 Organisation: Government of Argentina
 Layer: Policy & rule-making, Agent governance
 Type: Regulation, Strategy
-Summary: President Javier Milei announced at the G20 summit that Argentina will not impose preventive regulations on artificial intelligence, framing innovation freedom as essential for economic growth. His administration is promoting a bill to create “automated societies” that could operate without human employees using autonomous AI systems, alongside tax incentives and limited liability to attract AI investment. The policy aims to position Argentina as a global AI hub leveraging its energy and mineral resources.
-Why it matters: The initiative is novel for explicitly rejecting preventive AI regulation as a path to poverty, instead embracing a laissez-faire approach tied to tax incentives. It is also unusual in proposing a legal form for corporations run entirely by autonomous AI without human employees under dependency. The bill would establish “sociedades automatizadas” — companies that “podrían funcionar sin empleados bajo relación de dependencia y con sistemas autónomos de inteligencia artificial”, allowing autonomous AI systems to independently manage and operate corporate entities.
-What technology: The source provides no technical details on models or platforms, mentioning only autonomous AI systems and associated data-center infrastructure investments.
+Summary: Argentina's AI minister is advancing a bill that would permit artificial intelligence systems to legally register and operate companies without human involvement, granting such entities limited liability and favorable tax treatment. The initiative is part of a broader deregulation strategy to attract tech investment by offering minimal AI regulation, low taxes, and data center infrastructure in Patagonia.
+Why it matters: The proposal to legally recognize corporate entities fully controlled by AI, with limited liability for shareholders and distinct tax status, represents an unprecedented approach to AI governance that inverts the global trend toward increased oversight and safety regulation. The system would enable AI to 'legally register its own companies' and operate 'companies uniquely run by AI without human involvement,' where machines have full control of corporate operations, with the government promising 'companies fully run by machines … a different tax treatment' and limited liability protections.
+What technology: The proposal includes plans for data centers in Patagonia utilizing renewable wind energy and gas, positioning Argentina as a location for training large language models, though specific AI models or platforms are not detailed.
 Sources:
+- Argentina uses Milei’s chainsaw to free AI — https://www.politico.eu/article/argentina-javier-milei-chainsaw-free-ai-federico-sturzenegger/
 - Milei sostiene que Argentina evitará regular la inteligencia artificial de forma preventiva para impulsar innovación — https://www.canal9.cl/episodios/2026/12/15/para-innovar-debemos-ser-libres-milei-afirma-que-argentina-no-regulara-la-ia-de-manera-preventiva
 
 ### Data for Life Season 4 (Vietnam, 2026-12-15)
@@ -884,6 +965,7 @@ Why it matters: The proposal frames AI governance through the lens of nuclear no
 What technology: The article references frontier AI models, open-weight models, and cloud service provider infrastructure without specifying architectures or platforms. It discusses post-quantum cryptography vulnerabilities and AI containment failures at frontier research labs but does not detail technical implementation of the proposed oversight mechanisms.
 Sources:
 - Microsoft raises urgent alarm for AI safety and strict oversight, says it’s slipping beyond our control — https://www.yahoo.com/news/science/articles/microsoft-raises-urgent-alarm-ai-193950726.html
+- Chefe da OpenAI sugere órgão federal nos EUA para regular inteligência artificial — https://cadernomercado.com.br/tecnologia-e-inovacao/ceo-da-openai-propoe-criacao-de-agencia-federal-nos-eua-para-limitar-ia/
 
 ### Guangzhou AI Waste Sorting Shame Board (China, 2026-12-11)
 Organisation: Guangzhou Municipal Government
@@ -2176,7 +2258,7 @@ Sources:
 ### Everyone's AI (South Korea, 2026-11-26)
 Organisation: National IT Industry Promotion Agency (NIPA)
 Layer: Service design & UX, Government workflows, Agent governance, Tech stack
-Type: Deployment
+Type: Deployment, Regulation
 Summary: NIPA will launch 'Everyone's AI' on 15 December 2026 as a free public AI service providing AI assistants to the entire population through interfaces such as A.ll, Ieum Cube, and Toktok Doctor operated by three selected consortiums. The platform targets 10 million daily users next year and plans to integrate AI agents that autonomously execute real-world tasks—including reservations, applications, and payments across finance, healthcare, tax, employment, real estate, and shopping—via legal APIs such as Korail's ticket-booking API, as well as personalized public benefits guidance using data from the 'Benefits Notifier' service. Before launch, the initiative is undergoing final security inspections to address AI-specific threats such as prompt injection and unauthorized payments, and the platform is intended to open to small businesses and startups while linking with public-sector AI transformation projects such as the '10 Livelihood Projects.'
 Why it matters: The initiative is designed to serve as both a citizen-facing AI platform and a growth ecosystem for domestic AI companies, backed by major public investment in high-end GPU infrastructure to support multi-step agentic workloads. South Korea also aims to pioneer global standards for AI assistant access rights, security governance, and agent identity verification and liability, with an explicit roadmap to evolve from basic chatbots to AI agents that perform practical tasks autonomously through legal APIs rather than screen-manipulating automation, using safety and personal data protection as a core market differentiator. The AI agents are planned to perform multi-step tasks by calling large language models multiple times per task to understand context, search for information, and connect to external services across finance, healthcare, tax, employment, real estate, and shopping. This includes autonomously authenticating users and booking train tickets through Korail's official API, handling various application procedures via KakaoTalk chat through Kakao's Toktok Doctor without requiring users to manually complete each step, and summarizing emails and messages to organize schedules, as well as managing product searches, restaurant reservations, and purchases.
 What technology: The service uses a consortium architecture where SK Telecom, KT, and Kakao each build front-ends accessible via app, web, phone, SMS, TV, and KakaoTalk, integrating backend services through official APIs such as Korail's. The Ministry of Science and ICT will provide 512 Nvidia B200 GPUs this year and fund GPU rental costs equivalent to roughly 2,000 B200 units next year, while operators supplement with domestically made neural processing units, model routing, prefix caching, batching, and lightweighting; security preparations include penetration testing, identity verification, data encryption, and access control by the SK Telecom consortium, and an AI guardrail model with embedded safety guidelines and abnormal-request detection by the Kakao consortium.
@@ -2184,8 +2266,8 @@ Sources:
 - NIPA to launch public AI chatbot in December, plan KTX booking integration — https://biz.chosun.com/en/en-it/2026/11/26/QD5RWSJERZFV5NJBD2TYYOYYDU/
 - Everyone's AI launch nears, infrastructure stability a variable for 10 million users — https://www.digitaltoday.co.kr/en/view/136953/everyones-ai-launch-nears-infrastructure-stability-variable-10-million-users
 - EXPLAINED: What is South Korea's 'AI for all' initiative? How will it have an effect? — https://www.wionews.com/world/explained-what-is-south-korea-s-ai-for-all-initiative-how-will-it-have-an-effect-1797691488996
+- Korea's AI agent boom strains call centers — https://www.ajupress.com/view/20261223140909429
 - South Korea's Nationwide AI Assistant 'Everyone's AI' Launch a Week Away: Security and Access Credentials Are the Key Hurdles — https://finance.biggo.com/news/a9e93680-6234-481b-bb84-231307b8e68f
-- Meta's Muse Lands in South Korea as Government's 'Everyone's AI' Launches on the 15th, Igniting AI Assistant Race — https://finance.biggo.com/news/e987ff05-9e77-49f2-bc1e-b29875431c64
 
 ### Naver Cloud Cross-Government AI Platform Upgrade (South Korea, 2026-11-26)
 Organisation: Ministry of the Interior and Safety, South Korea
