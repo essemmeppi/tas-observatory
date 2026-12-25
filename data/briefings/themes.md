@@ -20,11 +20,14 @@ Format: `date (period): what the Briefing said — record ids`.
 - 2026-11-13 (weekly): responsibility is the open question; an agent must prove who it represents — 96ddac2de23f, 53e988ea4c42
 - 2026-12-11 (weekly, subject line): UAE human accountability law, Japan liability review, Australia "failure to prevent" offence — 3207d85b34d3, 416b36ad9ae4, 448da735e3c5
 - 2026-12-18 (weekly): liability reaches criminal law (US DOJ memo, Italy decree); Argentina goes the other way — daaf1dbb6f94, 6d31bf4fbc1d, e2fe300ee0ba
+- 2026-12-25 (monthly, bullet and paragraph): liability becomes the main subject of new rules — 448da735e3c5, 416b36ad9ae4, daaf1dbb6f94, 3207d85b34d3
 
 ## Agents on both sides of cyber security
 - 2026-10-16 (weekly): agents find and fix weaknesses in government code — 3cafef47bcb7, d004eabf25b9
 - 2026-10-23 (weekly): agents attack and defend — 04b430eb2e05, 36fde42e1ac6
 - 2026-12-18 (weekly, bullets): first confirmed mass breach by an agent; UK and Hong Kong put agents on defence — 6a32995776ed, 8e41497fe3b4, 03b5dc616f07
+- 2026-12-25 (weekly): attacks take state services offline, states declare emergencies; defence agents that act alone; agent logins 148 times staff — 01bd99f1549c, 0f5551142013, ece6c070fe48, 46421aa290d4
+- 2026-12-25 (monthly, bullet): agents attack, governments answer with agents — 2b143f8d81ad, 6a32995776ed, 8e41497fe3b4, 03b5dc616f07
 
 ## Agent identity, limits and levels of autonomy
 - 2026-10-16 (weekly): each agent gets an identity, limits and a human owner; countries differ on how far agents can go — 72df360c59cc, fcf7329e2b56, 1c4c3efe117d
@@ -49,7 +52,15 @@ Format: `date (period): what the Briefing said — record ids`.
 - 2026-11-27 (monthly): staff now build agents, not only use them; someone must check, own and maintain them — 3e58be072c3d, d918ee203d74
 - 2026-12-11 (weekly, bullet): Paraná, 1,300 agents in one month — c0fc1d5dc0f9
 - 2026-12-18 (weekly): three more cases; New Zealand shows the control gap — 579b9064a50a, 80f06c756922, a1dbbad7f671
+- 2026-12-25 (monthly, bullet): Paraná, Singapore, South Jeolla-Gwangju, New Zealand — c0fc1d5dc0f9, 579b9064a50a, 80f06c756922, a1dbbad7f671
 
 ## Agentic flooding of public services
 - 2026-12-11 (weekly): CFPB complaints up 20 times, agents file for users; who checks that a request from an agent is real? — 6e3c405f958d
 - 2026-12-18 (weekly, bullet): South Korea drafts rules for AI agents that phone public call centres — ff0afdf1be65
+- 2026-12-25 (monthly): governments design for agents as users — KORAIL booking APIs, call-centre and ticketing rules, CFPB; which services are ready for a citizen who sends an agent? — 9e8c80577bac, ff0afdf1be65, be4ee7a393f2, 6e3c405f958d
+
+## Laws that let AI decide
+- 2026-12-25 (monthly, bullet): Bavaria, German federal draft, Argentina, FAA control by exception — ced8471a0cf5, dbc24aad6fc0, 4a505724cebd, cffdc7db07a7
+
+## Agents meet platforms and markets
+- 2026-12-25 (monthly, bullet): Korea AI Agent Council, Bundeskartellamt, FCA and Muse, India summons Meta — daedc2c7ff6a, c07ee976c84b, 1a84ae75afb4, 77c49575ebda
