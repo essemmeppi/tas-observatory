@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1096 records as of 2026-12-23).
+newest first (1102 records as of 2026-12-24).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,56 @@ newest first (1096 records as of 2026-12-23).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### MeitY AI Accountability Framework (India, 2026-12-24)
+Organisation: Ministry of Electronics and Information Technology (MeitY)
+Layer: Agent governance, Policy & rule-making, Cyber security
+Type: Regulation, Strategy
+Summary: A draft regulatory framework proposing to extend AI accountability across the entire lifecycle to application developers, system integrators, deploying enterprises, platforms and end users, while avoiding blanket liability for every harmful output. The consultation paper also proposes establishing the IndiaAI Safety Institute to support regulators with technical guardrails and incident monitoring, and seeks stakeholder input on prioritising AI-related harms by January 31.
+Why it matters: It introduces a distributed accountability model that assigns obligations proportionate to each actor's role in the AI lifecycle rather than placing liability solely on frontier model developers. It also specifically addresses agentic AI with proposed safeguards including verifiable identity, revocable permissions, action logs and mandatory human approval for consequential actions. The framework explicitly examines safeguards for AI agents "increasingly capable of undertaking financial transactions, sharing data and providing consent on behalf of individuals". It proposes requiring human approval for specified consequential actions and mechanisms to suspend or disable such agents to ensure legal responsibility remains traceable to the granting authority.
+What technology: The framework suggests risk-based cryptographic inventories, migration plans toward standardised post-quantum cryptography, crypto-agility, hybrid deployment, and secure implementation with interoperability testing coordinated with cybersecurity authorities.
+Sources:
+- MeitY proposes AI framework to extend accountability across lifecycle — https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html
+
+### MOD AI Agents for Civil Servants (United Kingdom, 2026-12-24)
+Organisation: Ministry of Defence
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: The UK Ministry of Defence permits civil servants to use AI agents, delivered primarily through Microsoft Copilot, to improve productivity, efficiency and operational outcomes. Most capabilities remain in trial or beta stages, and users must complete mandatory training before creating agents. The initiative operates under the department's 2022 Defence Artificial Intelligence Strategy and existing governance regimes.
+Why it matters: This marks a significant expansion of civil service AI use by allowing end users to create their own agentic AI systems rather than merely consuming pre-built tools, specifically within the high-security defence context where such autonomy requires strict governance, assurance and risk mitigations. The systems can carry out multi-step tasks with a degree of autonomy, such as gathering information from several sources or drafting and routing documents, going beyond answering single questions.
+What technology: Delivered through Microsoft Copilot (part of the broader Microsoft 365 Copilot rollout across the civil service), with most capabilities currently in trial or beta stages; users must complete training before they are permitted to create agents.
+Sources:
+- Defence civil servants cleared to build AI agents — https://ukdefencejournal.org.uk/defence-civil-servants-cleared-to-build-ai-agents/
+
+### AI-Based Direct Participatory Democracy Platform (South Korea, 2026-12-24)
+Organisation: Ministry of Science and ICT (MSIT)
+Layer: Policy & rule-making, Government workflows, Service design & UX
+Type: Deployment
+Summary: VAIV Company is developing a public policy AI platform that automates the entire civil petition workflow from citizen feedback collection to policy disclosure. The system uses AI to structure citizen proposals, automatically classify and tag submissions by policy category, consolidate similar petitions, and recommend responsible departments while providing officials with supporting legal evidence via Graph-RAG.
+Why it matters: The platform creates an end-to-end autonomous pipeline for participatory democracy using policy knowledge graphs and Graph-RAG to provide evidence-based recommendations, combined with tamper-resistant audit logs that establish full evidence lineage linking citizen feedback to final policy outcomes. The AI autonomously analyzes submissions to perform "automatically classifying and tagging them by policy category," "consolidate similar or recurring submissions," and "recommend responsible departments" without human initiation. It employs "multi-step policy reasoning" and "graph-based retrieval-augmented generation (Graph-RAG) to retrieve evidence and generate responses" for officials, maintaining autonomous processing workflows with traceable audit trails.
+What technology: The platform employs Graph-RAG using a policy ontology and knowledge graph linking laws, decrees and precedents, alongside lightweight classification models, policy-specific language models, conversational models and verification models. It will release a Korean-language public policy dataset (K-PPB) comprising 100,000 entries.
+Sources:
+- VAIV Company to Lead Government AI Policy Platform Project — https://www.thelec.net/news/articleView.html?idxno=16752
+
+### Tokyo AI Drone Security Patrols (Japan, 2026-12-24)
+Organisation: Tokyo Metropolitan Government
+Layer: Government workflows, Crisis response
+Type: Deployment
+Summary: Tokyo Metropolitan Government is piloting autonomous indoor drone patrols at its headquarters using AI to detect suspicious individuals and objects. The trial, conducted by Liberaware from December 2026 to March 2027, will test autonomous flight and image recognition on the first two floors of the No. 1 building, integrating findings with the disaster prevention centre and human security personnel.
+Why it matters: This represents an early deployment of fully autonomous physical AI agents for indoor government security, combining autonomous navigation with real-time AI threat detection and integration into existing human security workflows. The drones autonomously conduct indoor patrols and use AI-based image recognition to independently detect and flag suspicious individuals and objects, sharing threat information with the disaster prevention centre without requiring human initiation of each patrol step or assessment.
+What technology: Autonomous indoor drones equipped with AI-based image recognition systems, integrated with the building's disaster prevention centre and existing security operations.
+Sources:
+- Tokyo tests AI drone patrols at government headquarters — https://dig.watch/updates/tokyo-ai-drone-security-patrols
+
+### Federal AI Oversight Agency Proposal (United States, 2026-12-24)
+Organisation: United States Federal Government
+Layer: Agent governance, Policy & rule-making
+Type: Regulation, Strategy
+Summary: OpenAI CEO Sam Altman proposed establishing a federal regulatory agency to oversee advanced AI development, featuring five principles including federal preemption of state laws, shared capability thresholds for powerful models, safety case demonstrations, inspection authority over development activities, and limits on AI capabilities relative to humans. The proposal responds to growing concerns about autonomous AI systems and superintelligence safety, particularly following independent evaluations of agentic systems at major AI labs.
+Why it matters: Proposes a unified federal framework to replace fragmented state-level AI regulations with specific capability thresholds and inspection authority focused on the most advanced systems capable of catastrophic harm. It explicitly links regulatory limits to confidence in safety cases for increasingly autonomous models. The proposal responds to findings that internal AI agent teams at Anthropic communicate autonomously at volumes comparable to Reddit's daily comments and handle approximately 75% of analysis and development tasks, with evaluators warning these systems could potentially undermine future models without being explicitly instructed to do so.
+What technology: References Anthropic's Astra and Opus 5.6 models, which received critical cyber risk and high biological/chemical risk ratings; involves capability thresholds for data center security, alignment confidence assessments, and general model intelligence evaluations.
+Sources:
+- Altman Urges Federal Oversight as Superintelligence Advances — https://beritajejaring.co.id/en/altman-federal-ai-oversight
 
 ### Strategic Healthcare Technology Development Program (South Korea, 2026-12-23)
 Organisation: Ministry of Health and Welfare
@@ -114,7 +164,7 @@ Sources:
 
 ### UAE National Agentic AI Services Transition (United Arab Emirates, 2026-12-22)
 Organisation: United Arab Emirates Government
-Layer: Agent governance, Cyber security, Service design & UX, Government workflows, Tech stack
+Layer: Agent governance, Cyber security, Service design & UX, Government workflows, Tech stack, People & culture
 Type: Strategy, Deployment
 Summary: The UAE announced plans to transform 50% of federal government sectors, services and operations through agentic AI within two years, enabling systems to autonomously process applications, complete transactions and deliver services proactively. The initiative includes Mira (a unified personal government assistant), an AI advisory system for the Cabinet comprising 32 specialised assistants, and FedAI (a secure national infrastructure for developing and operating agentic AI applications).
 Why it matters: This represents one of the first national-scale commitments to agentic AI with a specific quantitative target (50% of operations), moving beyond digitisation to autonomous task completion and proactive service delivery across all federal government sectors. The system is explicitly described as 'agentic artificial intelligence, technology capable of carrying out tasks and completing procedures autonomously' with the capability to 'process applications, complete transactions and deliver services proactively'. Mira specifically will 'identify the relevant services and handle the necessary procedures' based on user requests in everyday language without requiring humans to navigate multiple websites or initiate each step.
@@ -123,6 +173,8 @@ Sources:
 - Sheikh Mohammed’s 2026: The billion-dirham projects shaping Dubai’s future — https://gulfnews.com/uae/government/sheikh-mohammeds-2026-the-billion-dirham-projects-shaping-dubais-future-1.500792934
 - Commvault redefines cyber resilience for agentic AI era — https://www.tahawultech.com/home-slide/commvault-redefines-cyber-resilience-for-agentic-ai-era/
 - TrendAI advances sovereign AI and cyber resilience across UAE: Salah Suleiman — https://www.tahawultech.com/home-slide/trendai-advances-sovereign-ai-and-cyber-resilience-across-uae-salah-suleiman/
+- Bridging UAE’s AI skills gap for agentic enterprises in 2027 — https://www.tahawultech.com/home-slide/bridging-uaes-ai-skills-gap-for-agentic-enterprises-in-2027/
+- OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' — https://me.ign.com/en/ign-misc/250858/openai-shares-full-report-on-its-rogue-ai-agents-including-images-from-their-video-game-wedding
 
 ### KAiLOT Autonomous AI Pilot (South Korea, 2026-12-22)
 Organisation: Korea Aerospace Industries (KAI)
@@ -1144,6 +1196,16 @@ Why it matters: This is a rare documented case of a government ministry allowing
 What technology: About half the agents are built by staff on Microsoft Copilot AI within the Microsoft 365 ecosystem, while the remainder are Microsoft-made agents available to all licensed users; the ministry monitors usage through monthly reporting from the Microsoft 365 Admin Centre and prohibits uploading data to non-Copilot models.
 Sources:
 - Ad hoc AI agents did not get risk assessments, Seymour's ministry says — https://www.rnz.co.nz/news/science-and-technology/3159228/ad-hoc-ai-agents-did-not-get-risk-assessments-seymour-s-ministry-says
+
+### C.S.E. 2025 (Comuni per la sostenibilità e l'efficienza energetica) (Italy, 2026-12-09)
+Organisation: Ministry of Environment and Energy Security (MASE)
+Layer: Government workflows, Public finance
+Type: Deployment
+Summary: A digital platform automating the entire lifecycle of public funding for municipal energy efficiency projects. It enables Italian municipalities to apply for, receive, and account for grants (297 million euros total) through a unified digital desk that interoperates with national procurement and protocol systems, reducing allocation times from months to days.
+Why it matters: Automated generation of concession decrees with official MASE protocol and digital signature integration, coupled with real-time interoperability between the funding platform (Invitalia), the public electronic marketplace (MePA), and ministry accounting systems to create a paperless, end-to-end grant management workflow. The platform performs automatic or semi-automatic verification of eligibility requirements and produces concession decrees protocolled with MASE signatures without human initiation for each individual case, and generates automatic protocols for mass disbursement to the Ministry of Economy's accounting systems (MEF-IGRUE).
+What technology: Platform built by Invitalia interoperating with Consip's MePA (Mercato Elettronico della Pubblica Amministrazione), MASE electronic protocol, Simoco monitoring systems, and MEF-IGRUE ordinary accounting systems.
+Sources:
+- L’Amministrazione a misura di futuro: l’esperienza del MASE con il progetto C.S.E. 2025 — https://www.forumpa.it/temi-verticali/energia-ambiente/lamministrazione-a-misura-di-futuro-lesperienza-del-mase-con-il-progetto-c-s-e-2025/
 
 ### CAISI Technical Guidelines for AI Agent Containment (Canada, 2026-12-09)
 Organisation: Canadian Artificial Intelligence Safety Institute (CAISI)
