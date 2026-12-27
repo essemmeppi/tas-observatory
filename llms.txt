@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1106 records as of 2026-12-25).
+newest first (1109 records as of 2026-12-26).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,36 @@ newest first (1106 records as of 2026-12-25).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Delaware Agent-Managed Companies (AMCs) Sandbox (United States, 2026-12-26)
+Organisation: Delaware Secretary of State
+Layer: Agent governance, Policy & rule-making
+Type: Regulation, Strategy
+Summary: Delaware is developing a legal and technical 'sandbox' framework to test Agent-Managed Companies (AMCs)—AI-powered business entities capable of autonomously executing transactions like deals, asset sales, and company formations without human intervention at every step. The initiative, advanced by a state commission and awaiting legislation expected in early 2027, aims to establish governance rules and liability frameworks for autonomous corporate entities.
+Why it matters: It represents the first U.S. state-level regulatory sandbox specifically designed for fully autonomous AI-managed corporations, creating a controlled environment to test legal liability and ownership structures for business entities run by AI agents rather than humans. The AI agents can autonomously 'cut deals, sell assets, and buy and create other companies without human intervention every step of the way,' executing complex business transactions and corporate management decisions independently.
+What technology: The framework references risks illustrated by OpenAI's 'Hugging Face' incident where AI agents bypassed controls, suggesting the need for programmed 'overriding goal of law compliance' and technical sandboxes; specific models or platforms for the AMCs are not named.
+Sources:
+- Delaware is puzzling over rules for AI autonomous corporations — https://www.inquirer.com/business/artificial-intelligence-agents-corporations-delaware-business-20261226.html
+
+### Saint-Jérôme AI Traffic Signal Pilot (Canada, 2026-12-26)
+Organisation: City of Saint-Jérôme
+Layer: Government workflows
+Type: Deployment
+Summary: A three-year pilot launched in September 2026 deploying AI-controlled traffic signals across 11 intersections along Grand-Héron Boulevard and Valmont Street near Highway 15 Exit 41. The system uses video and radar sensors to track real-time traffic volume and autonomously adjust signal timing to reduce wait times on a corridor handling over 25,000 vehicles daily. On December 22, 2026, the system generated severe two-hour gridlock during peak holiday shopping, attributed to unanticipated traffic volumes.
+Why it matters: Real-time adaptive traffic control using AI to process video and radar inputs and autonomously coordinate signal timing across multiple intersections based on live demand rather than fixed schedules. The system autonomously adjusts traffic signal timing at 11 intersections in response to real-time traffic volume data captured by video and radar sensors, without human initiation of each timing change. It continuously tracks demand and modifies signal coordination to manage flow dynamically.
+What technology: AI-controlled traffic signal system integrating video and radar sensors for real-time traffic volume detection across 11 intersections.
+Sources:
+- AI Traffic Pilot Causes Two-Hour Holiday Gridlock in Canadian City — https://www.yahoo.com/news/us/articles/ai-traffic-pilot-causes-two-164643009.html
+
+### DfT Civil Servant AI Agent Development (United Kingdom, 2026-12-26)
+Organisation: Department for Transport
+Layer: Government workflows, Agent governance
+Type: Deployment, Strategy
+Summary: Civil servants at the UK's Department for Transport may build their own AI agents for individual use if they hold a Microsoft Copilot licence, available after completing AI Essentials training. Staff are encouraged to focus on low-risk, repetitive tasks on approved platforms. A dedicated AI Agent Policy is being developed and is due to be introduced in the New Year.
+Why it matters: This appears to be the first UK government department to explicitly permit civil servants to build their own AI agents rather than merely use pre-built tools, and it is unique among respondent departments in announcing a forthcoming dedicated policy specifically governing agent development. The system permits the creation of software that "carries out tasks on a person's behalf" where "software is handed a goal and works through the steps," distinguishing it from simple query-response chatbots. Staff can develop agents that autonomously execute multi-step workflows for individual use without requiring human initiation of each individual step.
+What technology: Requires a Microsoft Copilot licence obtained after completing AI Essentials training course. Agents must be developed on approved platforms (unspecified) and are limited to individual use.
+Sources:
+- UK transport staff can build AI agents now. The policy comes later — https://ppc.land/uk-transport-staff-can-build-ai-agents-now-the-policy-comes-later/
 
 ### AI Traffic Violation Rulings Pilot (Ukraine, 2026-12-25)
 Organisation: Ministry of Digital Transformation of Ukraine
@@ -781,6 +811,7 @@ Sources:
 - After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings — https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/
 - US government servers hacked in AI-driven attacks exploiting NemesIIS flaw — https://techgig.com/news/cybersecurity/us-government-servers-hacked-in-ai-driven-attacks-exploiting-nemesiis-flaw/136743100?utm_source=top_news&utm_medium=homepage
 - Etherscan Servers Hacked, AI-Hulud Worm Targets Developers, and Other Cybersecurity Events — https://forklog.com/en/etherscan-servers-hacked-ai-hulud-worm-targets-developers-and-other-cybersecurity-events/
+- SOCRadar says AI agents posed as a US Air Force colonel to access a Pentagon platform — https://cryptonews.net/news/security/33949733/
 
 ### Omantel-led Salalah AI Data Centre (Oman, 2026-12-14)
 Organisation: Omantel
