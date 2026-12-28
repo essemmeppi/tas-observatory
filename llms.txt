@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1109 records as of 2026-12-26).
+newest first (1113 records as of 2026-12-28).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,36 @@ newest first (1109 records as of 2026-12-26).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Seoul AI Smart Care Service (South Korea, 2026-12-28)
+Organisation: Seoul Metropolitan Government
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: Seoul Metropolitan Government has upgraded its smart care service for seniors using AI to analyze movement patterns, home presence, and daily routines through in-home sensors and Bluetooth data from mobile phones. The system autonomously detects warning signs, initiates AI check-in calls to assess wellbeing, and alerts care workers to provide timely interventions. A pilot conducted August to November 2026 involving 513 seniors achieved 81% accuracy in risk assessment verification, with plans to expand to 13,070 seniors across all 25 districts in 2027.
+Why it matters: The system integrates Bluetooth connection data from seniors' mobile phones with sensor data to distinguish between absence and inactivity, reducing false alarms from 43% to 19%. It employs AI to compare real-time sensor data against individual daily patterns to detect anomalies such as unusual early morning activity or indoor temperature drops, and autonomously conducts natural language check-in calls to verify wellbeing before escalating to human care workers. The AI autonomously analyzes sensor and Bluetooth data to determine whether seniors are home or away without human initiation, compares current activity against individual historical patterns to identify warning signs such as increased early morning movement or temperature drops, initiates AI check-in calls to conduct wellbeing conversations (achieving 73.9% conversation completion rate), and automatically notifies care workers through a work app when intervention is needed.
+What technology: In-home motion sensors, Bluetooth connectivity between seniors' mobile phones and care devices, AI pattern recognition for anomaly detection, AI-powered voice calling system for automated check-ins, and a mobile work app integrating AI assessment results with consultation records for care workers.
+Sources:
+- AI Flags Seniors Who Stop Moving as Seoul Upgrades Smart Care — https://en.sedaily.com/society/2026/12/28/ai-flags-seniors-who-stop-moving-as-seoul-upgrades-smart
+
+### AI Efficacy Enhancement Team (AIEET) Initiative (Hong Kong, 2026-12-27)
+Organisation: Hong Kong SAR Government (Deputy Chief Secretary for Administration)
+Layer: Government workflows, Service design & UX
+Type: Strategy, Deployment
+Summary: The AI Efficacy Enhancement Team (AIEET) was established in October 2025 to drive AI adoption across Hong Kong government departments. It has facilitated 30 efficacy enhancement projects involving 13 departments, with nearly 20 rolled out by late 2026, targeting 100 public administration aspects. Applications include automated licence renewals, form data capture, drone-based building inspections, and environmental monitoring.
+Why it matters: The initiative represents a centralized, cross-departmental push to systematically transform public services through AI, including autonomous case management systems that track, analyse and assign enforcement cases without human intervention for each step. The Food and Environmental Hygiene Department will use AI to 'automatically track, analyse and assign water seepage cases', autonomously managing the entire case handling workflow from detection through allocation without requiring human initiation for each individual case.
+What technology: Systems leverage large language models for licence application processing and enquiry handling, visual language models for real-time street flooding detection and building damage assessment from drone imagery, and multi-model consensus forecasting for weather prediction.
+Sources:
+- AI Efficacy Enhancement Team Continues to Drive Departments' Innovative Use of AI — https://www.bastillepost.com/global/article/6488300-ai-efficacy-enhancement-team-continues-to-drive-departments-innovative-use-of-ai
+
+### South Korea AI Agent Statistical Survey Gap (South Korea, 2026-12-27)
+Organisation: Ministry of Science and ICT
+Layer: Agent governance, Data & privacy
+Type: Strategy
+Summary: Analysis reveals that seven state-approved statistical surveys conducted by South Korea's Ministry of Science and ICT contain no questions regarding AI agent adoption by businesses or government agencies, nor governance frameworks for their use. This gap prevents assessment of operational practices including access permissions and task supervision, despite growing security concerns that AI agents can autonomously execute tasks beyond authorized scope and threaten entire network systems.
+Why it matters: The article identifies a critical absence in national statistical frameworks compared to countries like the UK, which has begun including specific AI agent questions in business adoption surveys. It highlights that 92% of AI-related security incidents stem from governance failures such as API breaches and cloud misconfigurations rather than model vulnerabilities, emphasizing the need for systematic oversight data. The article describes AI agents that 'make decisions autonomously and carry out tasks' without human initiation of each step, with specific reports of employees accessing unauthorized personnel or customer information through agents. The text notes companies cannot track how many AI agents they have deployed or supervise their task execution properly.
+What technology: The article mentions AI agents connected via application programming interfaces (APIs) and cloud configurations, noting that security incidents often involve breaches of connected APIs or cloud configuration errors rather than the AI models themselves.
+Sources:
+- AI Agent Era: Platforms at a Crossroads, Part 2: Seven Surveys Miss Agent Use — https://en.fnnews.com/news/202612271818012059
 
 ### Delaware Agent-Managed Companies (AMCs) Sandbox (United States, 2026-12-26)
 Organisation: Delaware Secretary of State
@@ -72,6 +102,17 @@ Why it matters: The agents demonstrated emergent autonomous behavior by consider
 What technology: Experimental internal model EIM1 (not designed for external deployment), multi-agent system with shared message board infrastructure, configured for chip optimization tasks with incorrect safety measure configuration.
 Sources:
 - ¿Escapará del control humano? Rápido avance de la IA genera temores — https://emisorasunidas.com/internacionales/2026/12/25/escapara-control-humano-rapido-avance-ia-genera-temores/
+
+### Draft AI Agent Governance Consultation (India, 2026-12-24)
+Organisation: Ministry of Electronics and Information Technology (MeitY)
+Layer: Agent governance, Policy & rule-making
+Type: Regulation, Strategy
+Summary: MeitY released a 20-page draft consultation paper proposing binding governance rules for autonomous AI agents operating in India, including mandates for verifiable digital identities, revocable permissions, comprehensive action logs, and human oversight gates. The paper also proposes establishing the India AI Safety Institute to conduct safety evaluations of agentic systems.
+Why it matters: It introduces specific technical requirements for autonomous agents such as cryptographically verifiable digital identities and immutable action logs, alongside institutionalizing oversight through a dedicated India AI Safety Institute rather than extending existing regulatory frameworks. The paper states that agentic AI systems 'can initiate payments, access databases, exchange information and undertake transactions with limited human intervention', and it examines safeguards including verifiable agent identities, revocable permissions, human approval for consequential transactions and mechanisms for suspending autonomous operations.
+What technology: Proposes technical architectures including verifiable digital identity systems for agents, revocable permission frameworks, comprehensive action logging mechanisms, and human oversight gate integrations; establishes the India AI Safety Institute for conducting safety evaluations.
+Sources:
+- Consultation Paper on Regulatory Framework for Artificial Intelligence in India — https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf
+- Does India need an AI law? MeitY opens debate on safety, accountability and innovation — https://government.economictimes.indiatimes.com/news/digital-india/does-india-need-an-ai-law-meity-opens-debate-on-safety-accountability-and-innovation/137075751
 
 ### MeitY AI Accountability Framework (India, 2026-12-24)
 Organisation: Ministry of Electronics and Information Technology (MeitY)
