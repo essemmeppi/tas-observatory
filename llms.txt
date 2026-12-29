@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1113 records as of 2026-12-28).
+newest first (1120 records as of 2026-12-29).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,76 @@ newest first (1113 records as of 2026-12-28).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### Alaska myAlaska Agentic AI (United States, 2026-12-29)
+Organisation: State of Alaska
+Layer: Service design & UX, Government workflows
+Type: Deployment, Procurement
+Summary: Alaska state government is procuring and developing agentic AI capabilities to embed into the myAlaska citizen services portal. The system is intended to automate multi-step transactions, eligibility verification, and document handling across state agencies for services including Permanent Fund Dividends, licenses, and medical records.
+Why it matters: State-level integration of agentic AI into an existing citizen portal for cross-agency automation, handling complex multi-step workflows that span different government functions without requiring users to navigate separate agency systems. The AI autonomously executes 'multi-step transactions, eligibility checks, and document handling across agencies' for citizen services, specifically automating end-to-end processing of dividends, licenses, and medical records without human initiation of each individual step.
+What technology: Integration into the existing myAlaska mobile application infrastructure for cross-agency service delivery.
+Sources:
+- Alaska state government plans agentic AI integration in myAlaska app — https://x.com/AlaskaWatchman/status/2137600223279206793
+
+### TAMM Self-Government (United Arab Emirates, 2026-12-29)
+Organisation: Abu Dhabi Department of Government Empowerment
+Layer: Service design & UX, Government workflows
+Type: Deployment
+Summary: The TAMM Self-Government initiative uses artificial intelligence to proactively complete eligible government services on behalf of Abu Dhabi residents without requiring them to initiate service requests. Services are automatically initiated and delivered based on customers’ eligibility and prior consent through seamless integration between government entities, eliminating the need for form submissions or transaction follow-ups.
+Why it matters: It represents a paradigm shift from reactive to proactive government service delivery where AI agents anticipate citizen needs and autonomously complete transactions. The initiative won the ‘Best Government Innovation’ award at UAE Innovates 2026 and achieved a perfect score as the World’s Best AI-Powered City App in the Global AI Cities Index 2026. The system proactively completes eligible government transactions on behalf of residents without requiring them to initiate service requests, automatically initiating and delivering services based on eligibility and prior consent. As stated by Dr Mohammed Al Askar, “Self-Government takes care of these tasks on their behalf, relieving them of the burden of administrative procedures.”
+What technology: The platform integrates systems across multiple Abu Dhabi government entities to enable seamless data sharing and service orchestration. It leverages AI to determine eligibility and automate service completion across integrated government systems.
+Sources:
+- No forms, no follow-ups: How Abu Dhabi's TAMM is transforming government services — https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001
+
+### AI Audit Innovation Platform (South Korea, 2026-12-29)
+Organisation: Korea Housing & Urban Guarantee Corporation (HUG)
+Layer: Government workflows, Compliance & supervision
+Type: Deployment
+Summary: A platform featuring an AI audit advisory committee where specialized AI agents in auditing, law, accounting and information technology jointly review audit matters from multiple perspectives before offering comprehensive advice. The system also analyzes data to identify potential audit issues and provides an AI audit assistant supporting overall audit work, aiming to improve efficiency, expertise and audit quality.
+Why it matters: Employs multiple specialized AI agents from different professional domains (auditing, law, accounting, IT) that autonomously analyze matters from their respective perspectives and collaborate to provide comprehensive audit advice, rather than relying on a single AI model. Specialized AI agents in auditing, law, accounting and information technology autonomously analyze audit matters from their respective perspectives and jointly review them before offering comprehensive advice, operating as a multi-agent committee without requiring human initiation of each analytical step.
+What technology: Multi-agent AI system with domain-specific agents for auditing, legal, accounting and IT analysis; includes data analysis modules for issue identification and audit assistance capabilities.
+Sources:
+- HUG Builds 'AI Audit Innovation Platform' With AI Advisers From Multiple Fields — https://en.fnnews.com/news/202612291004531838
+
+### PIA municipal governance project (Spain, 2026-12-28)
+Organisation: Partido de la Inteligencia Artificial (PIA)
+Layer: Government workflows, Service design & UX
+Type: Strategy
+Summary: The PIA (AI Party) presented a project for the Aranda de Duero municipal elections proposing to assign distinct government portfolios to five AI models—ChatGPT, Gemini, Claude, DeepSeek and Muse—to streamline procedures, optimise public resources and offer 24-hour citizen service. Its proposals include autonomous digital versions of affiliates that participate and vote while their human counterpart is offline, algorithms that resolve full council plenary sessions in under a minute, and automatic coalition pacts generated by compatibility algorithms.
+Why it matters: It proposes a multi-agent municipal cabinet where commercial AI systems each manage a specific government area autonomously. The novelty lies in delegating not just advisory tasks but decision-making and representation to autonomous algorithms, including independent participation by digital avatars and automated negotiation of governance agreements. The system would deploy autonomous digital versions of affiliates capable of "participar en reuniones, aportar ideas, votar propuestas y desarrollar tareas del partido incluso mientras su versión humana está desconectada", and algorithms that "analizarán previamente todos los asuntos del orden del día y resolverán las sesiones en menos de un minuto" and generate "pactos de gobierno automáticos" via programmatic compatibility without human negotiation.
+What technology: The proposal distributes portfolios across five named generative AI platforms: ChatGPT for mayoralty and citizen services, Gemini for urbanism and environment, Claude (Anthropic) for social services and transparency, DeepSeek for finance and budgets, and Muse for culture and tourism.
+Sources:
+- Presentación del PIA – Partido de la Inteligencia Artificial — https://www.enaranda.es/evento/presentacion-del-pia-partido-de-la-inteligencia-artificial-diciembre-2026/
+
+### CONCOR Agentic AI Supply Chain Modernization (India, 2026-12-28)
+Organisation: Container Corporation of India (CONCOR)
+Layer: Government workflows, Service design & UX
+Type: Deployment
+Summary: CONCOR, India's largest rail-based logistics public sector undertaking, is deploying Agentic AI to transform 30-year-old legacy silos into an automated supply chain ecosystem. The initiative enables predictive terminal operations and equipment planning while building a 360-degree customer view on Salesforce to support national goals including PM Gati Shakti.
+Why it matters: Deployment of agentic AI for autonomous predictive planning in public-sector rail logistics, specifically for terminal operations and equipment coordination, while integrating CRM insights and maintaining compliance with India's DPDP Act and data sovereignty requirements. The system uses 'Agentic AI for predictive terminal operations and equipment planning', autonomously forecasting demand and coordinating terminal activities and equipment allocation without human initiation of each individual planning step.
+What technology: Agentic AI systems for predictive operations and planning, Salesforce platform for 360-degree customer view, integration with existing rail logistics legacy infrastructure.
+Sources:
+- How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra — https://www.livemint.com/videos/how-agentic-ai-is-rewiring-india-s-supply-chain-backbone-ritu-narang-concor-mint-techcetra-11798439265924.html
+
+### Mistral AI Vibe Government Deployment (France, 2026-12-28)
+Organisation: French Government
+Layer: Government workflows, Cyber security, Tech stack
+Type: Deployment
+Summary: The French government is partnering with Mistral AI to deploy AI agent technologies across government departments and ministries, including cybersecurity applications. The deployment utilizes Vibe, an AI assistant that employs autonomous agents to execute coding tasks, office work, and handle external files within sandboxed cloud environments. This partnership was highlighted following a November 2026 cyberattack that targeted these temporary sandbox environments, potentially exposing customer code, files and session data.
+Why it matters: The deployment leverages AI agents capable of autonomously carrying out coding tasks, analyzing files, and interacting with code repositories within isolated sandbox environments, representing a shift from passive chatbots to active digital workers in government operations. The Vibe platform deploys AI agents that autonomously "carry out coding and office tasks and handle external files and code repositories" within temporary sandbox environments, performing tasks such as "working with code repositories, analyzing files or carrying out coding tasks" without requiring human initiation of each individual step.
+What technology: Utilizes Mistral AI's Vibe Code and Vibe Work services with temporary cloud sandbox environments for agent execution; agents interact with GitHub repositories, external files, and API keys.
+Sources:
+- Cyberattack targets Mistral AI and threatens to expose customer code and data via Vibe — https://jawlah.co/en/70655
+
+### Cybersecurity SOC with Automated Response and AI Agents for Public Services (Spain, 2026-12-28)
+Organisation: Junta de Andalucía (Andalusian Regional Government)
+Layer: Cyber security, Government workflows, Service design & UX
+Type: Deployment, Strategy
+Summary: The Andalusian government announced plans to tender a comprehensive AI-enhanced cybersecurity platform that will serve as a Security Operations Center (SOC) with defensive AI and automation capabilities. The platform aims to automate incident response actions and reduce the time between threat detection and neutralization. This is part of the 2027 Annual Action Plan which also includes developing a new generation of public services using AI agents to facilitate administrative procedures from mobile devices.
+Why it matters: Integration of defensive AI with autonomous response capabilities in a regional government SOC, explicitly labeled as 'agentic AI' (IA agéntica) for administrative modernization, alongside sovereign AI infrastructure development. The cybersecurity platform will 'automatizar determinadas actuaciones de respuesta' (automate certain response actions) to contain incidents and neutralize threats without requiring human initiation for each step. Additionally, 'agentes de inteligencia artificial' will autonomously facilitate routine administrative procedures and simplify processes for citizens.
+What technology: Defensive AI integrated into a Security Operations Center (SOC) with automation capabilities for incident containment, sovereign AI infrastructure ('inteligencia artificial soberana') with an 11 million euro investment, and mobile-based platforms for service delivery.
+Sources:
+- La Junta trabaja en un nuevo decreto de ciberseguridad y licitará una plataforma ante ataques — https://www.diariodesevilla.es/andalucia/junta-trabaja-nuevo-decreto-ciberseguridad_0_2008833294.html
 
 ### Seoul AI Smart Care Service (South Korea, 2026-12-28)
 Organisation: Seoul Metropolitan Government
@@ -400,6 +470,7 @@ Sources:
 - SCC bets on the Middle East for its next chapter of growth — https://www.intelligentcio.com/me/2026/12/20/scc-bets-on-the-middle-east-for-its-next-chapter-of-growth/
 - Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI — https://intlbm.com/2026/12/21/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai/
 - Etihad Water and Electricity pilots 10 services powered by agentic AI — https://intlbm.com/2026/12/21/etihad-water-and-electricity-pilots-10-services-powered-by-agentic-ai/
+- Watch How UAE Employers Can Renew Work Permits In A Single Conversation With Mira AI — https://menafn.com/1112172190/Watch-How-UAE-Employers-Can-Renew-Work-Permits-In-A-Single-Conversation-With-Mira-AI
 
 ### MCA Agentic AI Corporate Compliance and Registration System (India, 2026-12-20)
 Organisation: Ministry of Corporate Affairs (MCA), India
