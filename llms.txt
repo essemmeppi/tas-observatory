@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1120 records as of 2026-12-29).
+newest first (1127 records as of 2026-12-30).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,77 @@ newest first (1120 records as of 2026-12-29).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### UAE Federal AI Agent Service Target (United Arab Emirates, 2026-12-30)
+Organisation: UAE Government
+Layer: Service design & UX, People & culture
+Type: Strategy
+Summary: The UAE Government has announced a target to deliver 50% of federal services using AI agents within two years, alongside a commitment to train 80,000 federal employees in agentic AI. The initiative aims to accelerate automation across public sector operations and transform service delivery.
+Why it matters: It sets a specific quantitative target (50% of services) for AI agent deployment at the federal level within a compressed two-year timeline, paired with large-scale workforce upskilling of 80,000 employees. The policy explicitly targets delivering half of all federal services using AI agents, meaning the systems would autonomously handle service execution and citizen interactions without human initiation of each individual transaction or workflow step.
+What technology: Not specified in the source.
+Sources:
+- UAE Government Sets Target for AI Agents in Federal Services — https://x.com/SanjayDukle/status/2137851580602814830
+
+### AI Agent Financial Transaction Pilot (South Korea, 2026-12-30)
+Organisation: Financial Services Commission (FSC)
+Layer: Service design & UX, Agent governance
+Type: Deployment, Regulation
+Summary: South Korea's Financial Services Commission will pilot AI agents capable of conducting autonomous financial transactions on behalf of consumers starting in Q1 2027. The phased program begins with lower-risk services including account transfers, payments, and personal financial management, then expands to financial product recommendations and sign-ups for deposits and insurance, operating within a regulatory sandbox.
+Why it matters: The initiative introduces a strict separation between general AI agents (product search) and financial AI agents (transaction execution), restricting the former's access to sensitive data. It also enables autonomous execution of financial actions based on preset consumer conditions, such as automatically applying for loan refinancing when interest burdens drop to specified levels. The AI agents can autonomously execute financial transactions including transferring funds between accounts, making commercial payments up to set limits, and applying for loan refinancing when interest burdens fall to consumer-preset levels. They operate under delegated authority to move surplus funds into money market accounts and sign up for financial products, though they must obtain explicit consumer approval before executing each individual transaction.
+What technology: The system utilizes the K-Agent Payment Protocol developed by the Korea Financial Telecommunications and Clearings Institute, which separates general and financial agent roles. It employs standardized data formats to record AI actions and decision bases, and includes a registration and authentication management system to block financial agents immediately if incidents occur.
+Sources:
+- South Korea to pilot AI agents for financial transactions in Q1 next year — https://mbiz.heraldcorp.com/article/10983713
+
+### Serpro Agents (Brazil, 2026-12-29)
+Organisation: Serpro
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: Serpro Agents is an AI agent platform developed by Brazil's state-owned digital intelligence company Serpro, designed to execute sequential tasks autonomously from a defined objective. It operates within a broader sovereign AI ecosystem that includes the AIBio biometric platform, the IA Brasil generative AI infrastructure with 16 large language models, and specialized assistants for public servants and citizens, all hosted in government datacenters.
+Why it matters: It represents one of the largest sovereign government AI platforms, processing 50 million monthly biometric transactions and over 60 billion tokens on national infrastructure that does not expose citizen data to external environments. The agentic component introduces programs that independently chain tasks to achieve objectives, reducing reliance on foreign technology providers. The Serpro Agents programs "executam tarefas em sequência, a partir de um objetivo definido" (execute tasks in sequence, from a defined objective), carrying out multi-step workflows without requiring a human to initiate each individual step.
+What technology: The platform runs on Serpro's IA Brasil infrastructure featuring 16 large language models installed in government datacenters, alongside the AIBio biometric platform with over 379 million facial records and 2 billion fingerprints, using synthetic data for controlled testing environments.
+Sources:
+- Um dos líderes de tecnologia mais citados pelo ChatGPT conta como o Serpro põe a IA a serviço do cidadão — https://www.serpro.gov.br/menu/noticias/noticias-2026/serpro-ia-para-governo-cidadao
+
+### White House Super Intelligence Force AI Enforcement Memorandum (United States, 2026-12-29)
+Organisation: White House Super Intelligence Force
+Layer: Agent governance, Compliance & supervision, Policy & rule-making
+Type: Regulation, Strategy
+Summary: On December 22, 2026, the White House Super Intelligence Force issued a memorandum directing federal agencies to apply existing criminal, civil, and regulatory authorities to misconduct involving AI development and deployment. The directive establishes a whole-of-government approach to enforcement, clarifying that companies remain liable for unlawful acts committed or facilitated by AI systems, including autonomous agents used for billing, customer service, and back-office tasks.
+Why it matters: It explicitly extends legal liability to unlawful acts committed by agentic AI systems, establishing that 'AI did it' is not a valid defense and that willful blindness to autonomous system misconduct can satisfy knowledge requirements for criminal violations. The memorandum coordinates enforcement across agencies beyond DOJ and SEC, including the FTC, Treasury, Department of War, and FCC. The memorandum specifically addresses 'agentic [AI] systems' and confirms that existing laws reach unlawful acts 'committed or facilitated through [AI], including in cases involving agentic [AI] systems,' covering autonomous agents deployed for 'billing, customer service, and back-office tasks' where the AI acts without human initiation of each step.
+What technology: The memorandum references AI voice technologies, ChatGPT (as an example of misuse for fabricating records), and broadly covers Super Intelligence (SI) systems, but does not specify particular models or technical architectures for government use.
+Sources:
+- White House Super Intelligence Force Directs Federal Agencies to Use Existing Authorities Against AI-Related Misconduct — https://www.mcguirewoods.com/client-resources/alerts/2026/12/white-house-super-intelligence-force-directs-federal-agencies-to-use-existing-authorities-against-ai-related-misconduct/
+
+### FCA AI Agent Oversight and Consumer Warning (United Kingdom, 2026-12-29)
+Organisation: Financial Conduct Authority (FCA)
+Layer: Compliance & supervision, Agent governance
+Type: Regulation
+Summary: The UK Financial Conduct Authority published a study revealing that one in eight adults would allow an AI agent to invest £100 on their behalf without a transaction process. The FCA issued warnings urging consumers to define clear boundaries before authorizing AI agents to act for them, and cautioned technology companies that regulatory measures will follow if their AI agents cross into providing regulated financial services.
+Why it matters: First major regulatory warning specifically distinguishing between requesting AI assistance versus authorizing AI to autonomously execute financial transactions, backed by survey data showing 33% of 18-24 year olds already use personal AI assistants. The FCA reports that AI agents are "in der Lage, autonom zu arbeiten" (able to work autonomously) to help users with everyday tasks, specifically citing the capability to invest £100 "in seinem Namen anzulegen, ohne dass ein Transaktionsprozess stattfindet" (in the user's name without a transaction process taking place), requiring users to define boundaries before task execution.
+What technology: References OpenAI's ChatGPT Dots (proactive assistants) and Meta's Muse as examples of personal AI assistants capable of autonomous financial task execution on behalf of users.
+Sources:
+- Künstliche Intelligenz: Großbritannien warnt vor der Weitergabe von Bankinformationen an KI-Akteure. — https://www.vietnam.vn/de/tri-tue-nhan-tao-anh-canh-bao-khong-chia-se-thong-tin-ngan-hang-voi-cac-tac-nhan-ai
+- UK watchdog warns against sharing bank details with AI agents — https://clb.org.hk/en/artificial-intelligence/UK-watchdog-warns-against-sharing-bank-details-with-AI-agent-e39f7a
+
+### Etisalat National AI Programme (United Arab Emirates, 2026-12-29)
+Organisation: etisalat UAE
+Layer: People & culture
+Type: Strategy
+Summary: A 12-month training and employment initiative to develop Emirati graduates into specialists in agentic artificial intelligence. The programme combines academic instruction, specialized training, and practical experience through live projects at etisalat UAE’s internal Software Factory, aiming to integrate AI agents into real business operations for enterprise, government, and SMB clients.
+Why it matters: It is a national workforce programme specifically structured around the complete agentic AI lifecycle, offering four specialized pathways (Agent Engineering, Business Analysis, AgentOps, and Platform Management). The initiative uniquely requires participants to develop production-ready AI agents for live business applications within a Software Factory environment.
+What technology: The curriculum covers generative AI, large language models (LLMs), and agentic AI fundamentals, delivered through etisalat UAE’s internal Software Factory. Participants specialize in one of four pathways covering design, business process redesign, operations management, and platform configuration of agentic AI systems.
+Sources:
+- MENA Broadcast, Media Technology & Satellite News — https://www.broadcastprome.com/news/satellite/etisalat-introduces-12-month-agentic-ai-training-programme-in-uae/
+
+### Federal Cybersecurity Action Plan (AI Defense) (Canada, 2026-12-29)
+Organisation: Government of Canada
+Layer: Cyber security
+Type: Strategy, Deployment
+Summary: The Canadian federal government has rolled out a new cybersecurity action plan responding to a surge in malicious AI agent use by cybercriminals. The plan deploys AI to autonomously find and fix vulnerabilities in federal software and defend government networks at machine speed, while encouraging provinces to mandate critical infrastructure cybersecurity programs.
+Why it matters: The initiative shifts cyber defense from human-response times to autonomous machine-speed protection, using AI agents to counter AI-driven attacks that have reduced the median time from system access to harm from days to minutes. The system deploys AI agents that autonomously "find and fix vulnerabilities in federal software" and operate tools to "defend networks at machine speed" without human initiation of each step, countering AI agents used by criminals to "automate the discovery and exploitation of software vulnerabilities."
+What technology: AI agents capable of automated vulnerability discovery, patching, and network defense operating at machine speed; specific models or platforms not disclosed.
+Sources:
+- Experts warn B.C. is a prime target for cybercriminals as malicious AI use ramps up — https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177
 
 ### Alaska myAlaska Agentic AI (United States, 2026-12-29)
 Organisation: State of Alaska
@@ -8361,13 +8432,14 @@ Sources:
 
 ### Agentic AI Addendum to the AI Technical Standard (Australia, 2026-08-29)
 Organisation: Australian Digital Transformation Agency (DTA)
-Layer: Agent governance, Policy & rule-making
+Layer: Agent governance, Policy & rule-making, Cyber security
 Type: Regulation
 Summary: The DTA issued an addendum to the Australian Government AI technical standard that guides agencies on designing, deploying and overseeing autonomous AI systems. It mandates human accountability and safeguards for agentic AI used across Australian Government bodies.
 Why it matters: This is the first DTA technical guidance explicitly focused on agentic AI, extending the existing AI technical standard to cover autonomous systems with specific accountability and safeguard requirements. The source describes the addendum as governing 'autonomous AI systems' and 'Agentic AI' that agencies must design, deploy and oversee, indicating these systems operate with agency and require human accountability and safeguards for their autonomous actions.
 What technology: The guidance is issued as an addendum to the existing Australian Government AI technical standard; no specific models, platforms or integration architectures are named.
 Sources:
 - Trustworthy AI agents: New technical guidance — https://www.dta.gov.au/articles/trustworthy-ai-agents-new-technical-guidance
+- Top Five Trends For Australian Government Legal Practice In 2027 — https://www.legal500.com/intelligence/australia/government-public-sector/top-five-trends-for-australian-government-legal-practice-in-2027
 
 ### National Strategy for Critical Entity Resilience (Italy, 2026-08-28)
 Organisation: Italian Government
