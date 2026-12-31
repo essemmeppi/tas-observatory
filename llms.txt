@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1127 records as of 2026-12-30).
+newest first (1135 records as of 2026-12-31).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,79 @@ newest first (1127 records as of 2026-12-30).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### K-Moonshot AI Scientist Mission Strategy Roadmap (South Korea, 2026-12-31)
+Organisation: Government of South Korea
+Layer: Government workflows
+Type: Strategy
+Summary: The government approved a roadmap to invest 75.9 billion won next year toward realizing an autonomous AI scientist by 2035 that can formulate its own hypotheses and conduct experiments. The initiative builds on emerging research infrastructure such as UNIST's autonomous laboratories and Korea University's Maestro system, which uses AI to design high-performance catalysts and has reduced experimental search iterations dramatically.
+Why it matters: It is a national, government-backed roadmap explicitly targeting a fully autonomous scientific research agent capable of independent hypothesis generation and experimental execution by 2035, moving beyond AI-assisted analysis to self-directed laboratory science. The roadmap targets an "autonomous research AI scientist" that "formulates its own hypotheses and conducts experiments" without human initiation of each step, and UNIST already operates "autonomous laboratories" where AI and robots perform experiments collaboratively.
+What technology: The strategy combines AI with robotics for laboratory automation; cited systems include Korea University's "Maestro" for catalyst design and UNIST's autonomous labs, with one government research team using AI to cut experimental searches from 20 to between three and five.
+Sources:
+- Government to Invest 4.6 Trillion Won in Frontier AI Firm Launching July 2027 — https://en.sedaily.com/society/2026/12/31/government-to-invest-46-trillion-won-in-frontier-ai-firm
+
+### France 2030 AI Cybersecurity Defense Initiative (France, 2026-12-30)
+Organisation: French Government (ANSSI)
+Layer: Cyber security, Tech stack
+Type: Strategy, Deployment
+Summary: The French government is mobilizing €130 million under the France 2030 investment plan to deploy sovereign AI solutions for automating cyberattack detection and security flaw correction across state systems. This initiative accompanies a strategic pivot prioritizing cybersecurity over new digital developments, with binding budget targets requiring ministries to allocate 5% of digital budgets to security by 2027 (rising to 10% by 2030).
+Why it matters: Represents a shift to AI-driven autonomous cyber defense using sovereign European models (including Mistral) to both detect and automatically remediate security vulnerabilities, rather than relying solely on manual intervention or rule-based systems. The system is explicitly designed to "automatiser la détection des attaques et la correction des failles de sécurité" (automate attack detection and security flaw correction), enabling autonomous monitoring and remediation of cybersecurity threats without requiring human initiation for each individual detection or correction action.
+What technology: Development of sovereign AI solutions in partnership with French and European companies including Mistral AI, funded through the France 2030 framework, focusing on automated threat detection and vulnerability patching.
+Sources:
+- "La France fait face à une vague de cyberattaques" : le Premier ministre dévoile des mesures — https://kulturegeek.fr/news-367046/france-face-vague-cyberattaques-premier-ministre-devoile-mesures
+- Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu — https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964
+- 'Won't hesitate': France may shut down digital services to tackle unprecedented AI-powered cyberattacks — https://m.economictimes.com/news/international/world-news/wont-hesitate-france-may-shut-down-digital-services-to-tackle-unprecedented-ai-powered-cyberattacks/articleshow/137177923.cms
+- French Prime Minister Warns AI Has Industrialized Cyberattacks, €130 Million Committed to Automated Defense — https://finance.biggo.com/news/68f35e2f-373c-4075-9e86-8127e0b022ca
+
+### BOOST2 (Italy, 2026-12-30)
+Organisation: Fincantieri
+Layer: Government workflows
+Type: Deployment
+Summary: Fincantieri's BOOST2 program integrates collaborative robotics, Physical AI and digital twin technologies across 13 shipyards, involving over 450 employees and nearly €100 million in investments planned for 2026-2030. Rather than replacing technicians, the initiative uses their expertise to train robots that autonomously handle repetitive inspection rounds while humans focus on diagnosis and exception management.
+Why it matters: The program explicitly treats veteran technicians' know-how as training data for robots and redefines the technician's role from executor to supervisor of mixed human-machine maintenance teams. The ANYmal quadruped robot autonomously checks over 450 points every night at the Vigier Ciment plant, and through SAP integration receives work orders like any team member to execute more than 120,000 autonomous inspections per month across over 50 companies, without a human initiating each individual step.
+What technology: ANYmal quadruped robots by ANYbotics integrated with SAP maintenance management systems; Physical AI and digital twin technologies; extended reality interfaces for remote supervision; and a Siemens/Roboverse Reply platform coordinating heterogeneous robots and drones.
+Sources:
+- Physical AI, i robot si prendono le ispezioni e ai tecnici resta il lavoro più difficile — https://www.agendadigitale.eu/intelligenza-artificiale-ai/physical-ai-i-robot-si-prendono-le-ispezioni-e-ai-tecnici-resta-il-lavoro-piu-difficile/
+
+### Next-generation Port Operations based on Agentic AI (South Korea, 2026-12-30)
+Organisation: Ministry of Oceans and Fisheries
+Layer: Government workflows
+Type: Deployment
+Summary: South Korea is developing a system that deploys specialized AI agents across different port operational zones (berths and yards) to share information and optimize operations. When disruptions such as vessel delays or equipment failures occur, the agents autonomously propose optimized operational plans in real time to maximize the productivity of the entire port facility. The Ministry of Oceans and Fisheries will provide up to 26.11 billion won ($19.6 million) over four years starting in 2027.
+Why it matters: Unlike conventional port systems that follow preset commands, this uses agentic AI that perceives situations and acts on its own judgment, moving beyond automating individual equipment to system-wide optimization through autonomous agent coordination. The AI agents "perceive a given situation and acts on its own judgment" rather than following preset commands. When unexpected events occur, they autonomously "share information with one another" and "propose an optimized operational plan in real time" for the entire port without requiring human initiation of each step.
+What technology: The system uses specialized AI agents for specific operational zones including berths and yards that exchange information to coordinate responses; specific models or platforms are not detailed.
+Sources:
+- When ships are late or equipment fails, AI will redraw port operations in real time — https://biz.heraldcorp.com/article/10984657
+
+### RBI Financial Stability Report 2026 - AI Adoption Survey (India, 2026-12-30)
+Organisation: Reserve Bank of India
+Layer: Compliance & supervision, Cyber security, Agent governance
+Type: Regulation, Strategy
+Summary: The Reserve Bank of India's Financial Stability Report December 2026 surveyed 26 banks and NBFCs regarding AI adoption and cyber resilience. It found widespread AI deployment (88% using Generative AI and 54% using agentic AI) alongside emerging risks, with 70% of institutions detecting AI-enabled cyberattack attempts and significant gaps in cyber insurance coverage for AI-related incidents.
+Why it matters: First central bank survey in India to quantify agentic AI adoption (54%) across the banking sector and document specific AI-enabled cyber threats including deepfake impersonation causing financial losses, while identifying critical third-party concentration risks among global technology providers. The report notes that 54% of surveyed institutions use 'agentic AI,' with 96% of these systems serving 'decision-support functions,' but does not specify concrete autonomous task execution, self-directed workflows, or independent decision-making capabilities beyond this categorization.
+What technology: Survey found nearly 80% of AI systems were built in-house and 96% served decision-support functions; three global technology firms accounted for nearly two-thirds of AI provider relationships across cloud services, foundation models, and integration platforms; reported unintended outcomes include hallucinated outputs (84.6%) and model performance deterioration (69.2%).
+Sources:
+- Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report — https://www.indiagazette.com/news/279533596/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report
+
+### Emergency Guidelines for Telephone Consultations With AI Agents (South Korea, 2026-12-30)
+Organisation: Ministry of the Interior and Safety (South Korea)
+Layer: Agent governance, Service design & UX
+Type: Regulation
+Summary: The South Korean government issued binding guidelines establishing common standards for public sector counselors handling inbound telephone consultations initiated by AI agents. The framework sets specific thresholds for when counselors may terminate calls with autonomous AI assistants that make calls themselves to handle user inquiries, aiming to reduce administrative waste from repeated complaints and protect counselor wellbeing from AI-mimicked emotional expressions.
+Why it matters: First establishment of legal protections for counselors ending calls with AI agents, including exclusion of AI-call completion rates from performance evaluations and contractual shields for private call center operators. It creates the first specific thresholds for terminating AI-initiated calls in the public sector. AI assistants autonomously "carry out tasks for users and makes calls itself to handle various inquiries," initiating calls to government ministries without humans dialing each time. Operators must verify that AI has not "exceeded the scope of authority delegated by users," and counselors must determine whether callers are AI, whom they represent, and their purpose.
+What technology: Telephone consultation infrastructure integrated with the e-People complaint management system, with fallback routing to websites and chatbots. Guidelines cover voice-based AI capable of mimicking human emotional expressions and informal speech.
+Sources:
+- South Korea Lets Counselors Hang Up After AI's Third Call on Same Complaint — https://www.mk.co.kr/en/economy/12246342
+
+### KAERI AI Agent Portal (South Korea, 2026-12-30)
+Organisation: Korea Atomic Energy Research Institute (KAERI)
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: KAERI has launched an on-premises integrated AI agent platform to support both nuclear research and administrative work. The system utilizes AtomicGPT, a specialized large language model for the nuclear field, to perform tasks ranging from drafting documents and emails to developing reactor safety simulation codes and generating CAD drawings. It operates entirely on the institute's internal network to ensure sensitive research data remains secure.
+Why it matters: This is the first government-funded research institute in South Korea to build an on-premises AI agent platform using its own servers, ensuring no data leaves the internal network. It moves beyond simple Q&A capabilities to autonomously execute complex research and administrative tasks, including specialized nuclear code development. The AI agents autonomously "carry out actual work tasks" including drafting official documents, emails and meeting minutes, summarizing documents, analyzing data, producing graphs and presentation materials, generating CAD drawings, and supporting the development of nuclear-specific simulation programs such as CUPID and PRAGMA. Staff can also build and share customized AI agents that reflect their individual research know-how without human initiation of each sub-task.
+What technology: Built on AtomicGPT, a sovereign LLM specialized for the nuclear field developed by KAERI in 2024. Deployed on-premises using the institute's own servers and computing equipment with an internal network architecture. During an 11-day pilot, the system processed approximately 300 million tokens daily.
+Sources:
+- Korea Atomic Energy Research Institute launches AI agent platform, a first among government research institutes — https://mbiz.heraldcorp.com/article/10984551
 
 ### UAE Federal AI Agent Service Target (United Arab Emirates, 2026-12-30)
 Organisation: UAE Government
@@ -31,6 +104,16 @@ Why it matters: The initiative introduces a strict separation between general AI
 What technology: The system utilizes the K-Agent Payment Protocol developed by the Korea Financial Telecommunications and Clearings Institute, which separates general and financial agent roles. It employs standardized data formats to record AI actions and decision bases, and includes a registration and authentication management system to block financial agents immediately if incidents occur.
 Sources:
 - South Korea to pilot AI agents for financial transactions in Q1 next year — https://mbiz.heraldcorp.com/article/10983713
+
+### State Department Agentic AI Implementation (United States, 2026-12-29)
+Organisation: U.S. Department of State
+Layer: Government workflows, Public finance
+Type: Deployment
+Summary: The State Department is deploying agentic AI through a $17.3 million Technology Modernization Fund investment to automate routine administrative tasks across its 450+ technology systems supporting 80,000 users. The system is projected to save more than 100,000 hours annually by autonomously navigating multiple applications to perform tasks like checking visa status and submitting travel requests that currently require accessing 15 or more separate systems.
+Why it matters: The initiative demonstrates how federal agencies can deploy AI agents to handle complex administrative workflows without replacing existing legacy infrastructure, focusing on autonomous investigation of operational exceptions and cross-system orchestration. The system autonomously navigates 15 or more applications to perform routine activities such as checking visa status or submitting travel requests without human initiation of each step. It investigates operational exceptions—including unmatched expenditures, duplicate invoices, and application failures—before escalating to human engineers, conducting "much of this investigation before an engineer intervenes."
+What technology: The implementation integrates with the department's existing 450+ technology systems through a $17.3 million Technology Modernization Fund investment, operating across help desk and policy team workflows without requiring legacy system replacement.
+Sources:
+- The invisible workforce: Where federal agencies should put AI agents to work — https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/
 
 ### Serpro Agents (Brazil, 2026-12-29)
 Organisation: Serpro
@@ -254,6 +337,7 @@ What technology: Proposes technical architectures including verifiable digital i
 Sources:
 - Consultation Paper on Regulatory Framework for Artificial Intelligence in India — https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf
 - Does India need an AI law? MeitY opens debate on safety, accountability and innovation — https://government.economictimes.indiatimes.com/news/digital-india/does-india-need-an-ai-law-meity-opens-debate-on-safety-accountability-and-innovation/137075751
+- Will AI companies face mandatory safety tests in India? IT ministry paper raises questions on model liabi — https://timesofindia.indiatimes.com/technology/aiq/will-ai-companies-face-mandatory-safety-tests-in-india-it-ministry-paper-raises-questions-on-model-liability-deepfakes-and-ai-agents/articleshow/137150483.cms
 
 ### MeitY AI Accountability Framework (India, 2026-12-24)
 Organisation: Ministry of Electronics and Information Technology (MeitY)
