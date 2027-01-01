@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1135 records as of 2026-12-31).
+newest first (1137 records as of 2026-12-31).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,16 @@ newest first (1135 records as of 2026-12-31).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### NIH AI Research Fraud Detection Initiative (United States, 2026-12-31)
+Organisation: National Institutes of Health (NIH)
+Layer: Compliance & supervision, Agent governance
+Type: Deployment, Regulation
+Summary: The NIH is partnering with the Office of Research Integrity, HHS, and the Justice Department to deploy AI agents that systematically scan peer-reviewed scientific literature to detect research fraud, misconduct, and faulty data. The initiative aims to sanction investigators and institutions defrauding taxpayers and patients, following AI audits that identified hundreds of problematic papers with manipulated images and data.
+Why it matters: Uses autonomous AI agents to conduct large-scale audits of scientific literature—scanning tens of thousands of full-text papers to detect image manipulation and data fabrication that traditional peer review misses, enabling evidence-based enforcement actions against research misconduct. AI agents named Neon, Opus, and Astra autonomously scanned 61,224 full-text Parkinson’s papers and confirmed 189 problematic papers containing flipped, stretched, or duplicated images, identifying that these fraudulent papers had been cited 8,481 times without human review of each individual paper.
+What technology: AI agents Neon, Opus, and Astra perform automated scanning and analysis of full-text scientific papers to detect image manipulation and data anomalies; integrated with citation tracking to assess impact of identified fraudulent research.
+Sources:
+- Will Government Take AI-Detected Science Fraud Seriously? - Walter Bradley Center for Natural and Artificial Intelligence — https://mindmatters.ai/2026/12/will-government-take-ai-detected-science-fraud-seriously/
 
 ### K-Moonshot AI Scientist Mission Strategy Roadmap (South Korea, 2026-12-31)
 Organisation: Government of South Korea
@@ -196,6 +206,16 @@ What technology: Multi-agent AI system with domain-specific agents for auditing,
 Sources:
 - HUG Builds 'AI Audit Innovation Platform' With AI Advisers From Multiple Fields — https://en.fnnews.com/news/202612291004531838
 
+### GENAI Platform (Japan, 2026-12-28)
+Organisation: Digital Agency (Japan)
+Layer: Government workflows, Tech stack, Agent governance
+Type: Deployment, Procurement
+Summary: The GENAI Platform is a centralized government initiative providing AI agent environments and generative AI tools to approximately 180,000 civil servants across Japan. It includes utilization reporting mechanisms and emphasizes safe deployment practices alongside AI sovereignty through domestic infrastructure. A December 2026 procurement notice seeks foundation models to support the platform's continued operation.
+Why it matters: It represents one of the largest-scale centralized deployments of AI agent environments for civil servants, explicitly prioritizing AI sovereignty through domestic foundation model procurement rather than reliance on foreign providers. The platform specifically provides "AI agent environments" for civil servants, enabling autonomous task execution and workflow automation without requiring human initiation of each individual step.
+What technology: Built on foundation models procured to ensure AI sovereignty, with infrastructure supporting safe deployment across government networks.
+Sources:
+- ガバメントAI 源内 — https://www.digital.go.jp/policies/genai
+
 ### PIA municipal governance project (Spain, 2026-12-28)
 Organisation: Partido de la Inteligencia Artificial (PIA)
 Layer: Government workflows, Service design & UX
@@ -248,13 +268,14 @@ Sources:
 
 ### AI Efficacy Enhancement Team (AIEET) Initiative (Hong Kong, 2026-12-27)
 Organisation: Hong Kong SAR Government (Deputy Chief Secretary for Administration)
-Layer: Government workflows, Service design & UX
+Layer: Government workflows, Service design & UX, Cyber security
 Type: Strategy, Deployment
 Summary: The AI Efficacy Enhancement Team (AIEET) was established in October 2025 to drive AI adoption across Hong Kong government departments. It has facilitated 30 efficacy enhancement projects involving 13 departments, with nearly 20 rolled out by late 2026, targeting 100 public administration aspects. Applications include automated licence renewals, form data capture, drone-based building inspections, and environmental monitoring.
 Why it matters: The initiative represents a centralized, cross-departmental push to systematically transform public services through AI, including autonomous case management systems that track, analyse and assign enforcement cases without human intervention for each step. The Food and Environmental Hygiene Department will use AI to 'automatically track, analyse and assign water seepage cases', autonomously managing the entire case handling workflow from detection through allocation without requiring human initiation for each individual case.
 What technology: Systems leverage large language models for licence application processing and enquiry handling, visual language models for real-time street flooding detection and building damage assessment from drone imagery, and multi-model consensus forecasting for weather prediction.
 Sources:
 - AI Efficacy Enhancement Team Continues to Drive Departments' Innovative Use of AI — https://www.bastillepost.com/global/article/6488300-ai-efficacy-enhancement-team-continues-to-drive-departments-innovative-use-of-ai
+- A Christmas wave of AI-enabled cyberattacks hits Asia’s banks, hospitals, and airports — https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/
 
 ### South Korea AI Agent Statistical Survey Gap (South Korea, 2026-12-27)
 Organisation: Ministry of Science and ICT
@@ -815,13 +836,14 @@ Sources:
 
 ### AI-powered Autonomous Cybersecurity Defense System (South Korea, 2026-12-18)
 Organisation: South Korean government (Ministry of Science and ICT and Personal Information Protection Commission)
-Layer: Cyber security, Compliance & supervision
+Layer: Cyber security, Compliance & supervision, Government workflows
 Type: Deployment, Regulation
-Summary: South Korea plans to deploy a homegrown AI cybersecurity model by January 2027 to establish an active defense system against AI-powered hacking. The system will autonomously identify security vulnerabilities, conduct simulated hacking tests, and implement real-time threat detection and blocking capabilities. The initiative includes expanding AI-based security inspections to critical infrastructure, increasing penalties for cybercrimes, and introducing fine reduction incentives for companies with proactive security measures.
-Why it matters: The approach shifts from reactive to proactive defense using AI that independently identifies vulnerabilities and autonomously blocks threats in real-time without human initiation of each response. It combines technical autonomous capabilities with a novel accountability framework that reduces fines for prepared organizations while imposing stricter criminal penalties and executive liability for negligence. The AI system will "independently identify and inspect security vulnerabilities" and utilize "autonomous defense and recovery technologies to detect and block hacking threats in real time," enabling continuous monitoring and immediate response without requiring human approval for each individual threat detection or blocking action.
-What technology: The system employs a sovereign/homegrown AI model specialized in cybersecurity, featuring autonomous vulnerability inspection, simulated hacking verification, and real-time threat detection and blocking capabilities; it will be piloted at major information and communications infrastructure facilities and ISMS-certified companies before broader deployment.
+Summary: South Korea plans to deploy a homegrown AI cybersecurity model by January 2027 to establish an active defense system against AI-powered hacking. The system will autonomously identify security vulnerabilities, conduct simulated hacking tests, and implement real-time threat detection and blocking capabilities. The initiative also expands AI-based security inspections to critical infrastructure, increases penalties for cybercrimes, and introduces fine-reduction incentives for companies with proactive security measures.
+Why it matters: The approach shifts from reactive to proactive defense using AI that independently identifies vulnerabilities and autonomously blocks threats in real time without human initiation of each response. It pairs technical autonomous capabilities with a novel accountability framework that reduces fines for prepared organizations while imposing stricter criminal penalties and executive liability for negligence. The AI system will "independently identify and inspect security vulnerabilities" and utilize "autonomous defense and recovery technologies to detect and block hacking threats in real time," enabling continuous monitoring and immediate response without requiring human approval for each individual threat detection or blocking action.
+What technology: The system employs a sovereign, homegrown AI model specialized in cybersecurity, featuring autonomous vulnerability inspection, simulated hacking verification, and real-time threat detection and blocking. It will be piloted at major information and communications infrastructure facilities and ISMS-certified companies before broader deployment.
 Sources:
 - Government to deploy homegrown AI security model in January to fight AI-powered hacking — https://www.mt.co.kr/en/tech/2026/12/18/2026121808400755980
+- South Korea Government to Deploy 1,400 AI Robots Including Humanoids in Public Sector — https://view.asiae.co.kr/en/article/2026122917263847029
 
 ### Frontier AI Safety Standards and AI Safety Regulator (Australia, 2026-12-18)
 Organisation: Australian Government
