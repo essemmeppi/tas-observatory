@@ -46,6 +46,7 @@ Format: `date (period): what the Briefing said — record ids`.
 ## Agents that buy and pay
 - 2026-11-20 (weekly): agents spend money for people; who pays when the agent goes too far? — 3a2f6bf8fd7f, d3d531c23cce, 8664d0664f64
 - 2026-11-27 (monthly): rules for agents that buy and pay — 0c1a7f1c42d7
+- 2027-01-01 (weekly): financial regulators act — Korea FSC pilots payment agents, FCA warning, RBI survey (54% of banks use agentic AI); who checks each payment? — 51e9ef03cc4a, e657505e05e4, e10fd70399ae
 
 ## Civil servants build their own agents
 - 2026-10-23 (weekly, bullet): South Korea challenge for staff-built tools — ded7864f0321
@@ -53,6 +54,7 @@ Format: `date (period): what the Briefing said — record ids`.
 - 2026-12-11 (weekly, bullet): Paraná, 1,300 agents in one month — c0fc1d5dc0f9
 - 2026-12-18 (weekly): three more cases; New Zealand shows the control gap — 579b9064a50a, 80f06c756922, a1dbbad7f671
 - 2026-12-25 (monthly, bullet): Paraná, Singapore, South Jeolla-Gwangju, New Zealand — c0fc1d5dc0f9, 579b9064a50a, 80f06c756922, a1dbbad7f671
+- 2027-01-01 (weekly, bullet): UK DfT and MOD let trained staff build agents; DfT agent policy due — a291a1e7d6fa, 693108afb292
 
 ## Agentic flooding of public services
 - 2026-12-11 (weekly): CFPB complaints up 20 times, agents file for users; who checks that a request from an agent is real? — 6e3c405f958d
