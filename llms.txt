@@ -3,7 +3,7 @@
 > A daily record of agentic AI entering government — deployments, strategies, and laws across the world, mapped to the Agentic State framework.
 
 This file is the full public dataset, regenerated on every daily run,
-newest first (1137 records as of 2026-12-31).
+newest first (1139 records as of 2027-01-01).
 
 - Site: https://observatory.agenticstate.org
 - The framework: https://agenticstate.org/paper
@@ -11,6 +11,26 @@ newest first (1137 records as of 2026-12-31).
 - Feedback: hello@agenticstate.org
 
 ## Records
+
+### AI-Integrated Labor and Employment Information System (Vietnam, 2027-01-01)
+Organisation: Ministry of Home Affairs (Vietnam)
+Layer: Government workflows, Tech stack
+Type: Deployment
+Summary: The Ministry of Home Affairs is consolidating four specialized databases and the national job portal into a unified Labor and Employment Information System for 2027–2031. The platform links population and insurance data and deploys AI to forecast personnel demand and match labor supply and demand in real-time, aiming to boost productivity and support national GDP growth targets of at least 10%.
+Why it matters: Creation of a unified national employment data ecosystem that uses AI for real-time matching of labor supply and demand across integrated population, insurance, and employment databases, shifting from static reporting to dynamic, predictive workforce orchestration. The system uses AI to autonomously forecast personnel needs and match labor supply and demand in real-time ('Angebot und Nachfrage in Echtzeit zusammenzuführen') without human intervention for each individual transaction, coordinating data flows across merged databases to execute labor market pairings.
+What technology: Consolidation of four specialized databases and the national job portal; integration of population and insurance data layers; AI models for predictive workforce analytics and real-time supply-demand matching.
+Sources:
+- Aufbauend auf den Erfolgen der Verwaltungsreform werden neue Impulse für die Entwicklung geschaffen. — https://www.vietnam.vn/de/phat-huy-thanh-qua-cai-cach-bo-may-tao-dong-luc-phat-trien-moi
+
+### Virginia AI Cyberattack State of Emergency (United States, 2027-01-01)
+Organisation: Commonwealth of Virginia
+Layer: Crisis response, Cyber security, Agent governance
+Type: Regulation
+Summary: Virginia Governor Abigail Spanberger declared a 45-day state of emergency authorizing up to $12 million in emergency funding and activating the Virginia National Guard to respond to escalating AI-fuelled cyberattacks targeting state unemployment systems, social services, and external vendors. The declaration allows agencies to bypass normal procurement procedures and waive certain state regulations to rapidly acquire cybersecurity services and technology.
+Why it matters: It is one of at least five US states to declare a state of emergency specifically over AI-driven cyberattacks in a single month, formally recognizing that AI-powered attack frameworks can automate entire intrusion chains with minimal human intervention, rendering existing response capabilities insufficient. AI-powered penetration testing frameworks such as ARTEX and Cairn use AI agents to automate reconnaissance, vulnerability discovery, exploitation, privilege escalation and data theft with minimal human intervention, with some intrusions moving from initial targeting to privileged access in less than three hours.
+What technology: Targets include .NET-related systems, Virginia Case Management System, CommonHelp applications, and the Go Outdoors Virginia website; threats involve AI frameworks ARTEX and Cairn used by nation-state and other threat actors.
+Sources:
+- Virginia declares state of emergency as AI-fuelled cyberattacks hit state agencies — https://www.arageek.com/en/virginia-declares-state-of-emergency-as-ai-fuelled-cyberattacks-hit-state-agencies
 
 ### NIH AI Research Fraud Detection Initiative (United States, 2026-12-31)
 Organisation: National Institutes of Health (NIH)
